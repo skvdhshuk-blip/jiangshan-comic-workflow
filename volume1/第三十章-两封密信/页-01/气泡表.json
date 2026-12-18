@@ -1,0 +1,80 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "范文程密信送到。\n王不悔验过火漆，\n展开细读，眉头紧锁。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 260,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "王不悔",
+      "text": "一箭双雕！\n借萨尔虎部\n除掉托尔恭\n逼旅顺自乱",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 300,
+      "face": [
+        696,
+        337,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          745,
+          407
+        ]
+      }
+    },
+    {
+      "speaker": "旁白",
+      "text": "第二封信来自胡全：\n他自称奉范府密令而来，\n东林党也插手辽东了。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 280,
+      "x": 24,
+      "y": 1406,
+      "align": "left"
+    },
+    {
+      "speaker": "王不悔",
+      "text": "备马！\n我要去见\n阿巴泰。",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 920,
+      "y": 900,
+      "face": [
+        696,
+        983,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          745,
+          1052
+        ]
+      }
+    }
+  ]
+}

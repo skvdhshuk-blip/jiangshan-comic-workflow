@@ -1,0 +1,71 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "盛京，金廷大殿。\n洪台吉得知阿巴泰\n已擅自启程出征。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 260,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "旁白",
+      "text": "三千精兵，\n一百二十艘战船，\n声势浩大。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 260,
+      "x": 864,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "多铎",
+      "text": "阿巴泰已率\n主力水师\n离开金州。",
+      "style": "bare",
+      "size": 26,
+      "max_w": 160,
+      "x": 8,
+      "y": 783,
+      "w": 187,
+      "h": 162,
+      "align": "center"
+    },
+    {
+      "speaker": "洪台吉",
+      "text": "这努尔夏，\n竟不等朝议\n就调兵！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 1379,
+      "face": [
+        783,
+        1228,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          832,
+          1297
+        ]
+      }
+    }
+  ]
+}

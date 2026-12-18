@@ -1,0 +1,66 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "黄昏，皮岛\n军营忙碌。\n中军帐内，\n王不悔伏在\n沙盘前部署\n夜袭。",
+      "style": "bare",
+      "size": 21,
+      "max_w": 110,
+      "x": 2,
+      "y": 8,
+      "w": 129,
+      "h": 222,
+      "align": "center"
+    },
+    {
+      "speaker": "旁白",
+      "text": "斥候急报：\n复州方向\n大队人马\n扑向旅顺！",
+      "style": "bare",
+      "size": 20,
+      "max_w": 100,
+      "x": 970,
+      "y": 8,
+      "w": 117,
+      "h": 222,
+      "align": "center"
+    },
+    {
+      "speaker": "李怀信",
+      "text": "末将领命！\n西门外设伏\n接应开门！",
+      "style": "bare",
+      "size": 26,
+      "max_w": 154,
+      "x": 1,
+      "y": 729,
+      "w": 180,
+      "h": 157,
+      "align": "center"
+    },
+    {
+      "speaker": "王不悔",
+      "text": "果然来了！\n洪台吉亲来\n旅顺处置！",
+      "style": "bare",
+      "size": 22,
+      "max_w": 113,
+      "x": 955,
+      "y": 1348,
+      "w": 132,
+      "h": 181,
+      "align": "center"
+    }
+  ]
+}

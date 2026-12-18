@@ -1,0 +1,71 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "甲板刀光纵横，王不悔越战越勇。\n阿巴泰力怯欲逃，被一刀劈倒生擒。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 380,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "王不悔",
+      "text": "阿巴泰，\n投降不杀！",
+      "style": "bare",
+      "size": 26,
+      "max_w": 154,
+      "x": 908,
+      "y": 0,
+      "w": 180,
+      "h": 93,
+      "align": "center"
+    },
+    {
+      "speaker": "旁白",
+      "text": "晨雾散去，旅顺水师见狼烟退走。\n斥候急报：\n朝鲜商船打着互市旗号靠近。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 360,
+      "x": 24,
+      "y": 900,
+      "align": "left"
+    },
+    {
+      "speaker": "王不悔",
+      "text": "传令下去，\n准备迎接贵客！",
+      "style": "round",
+      "size": 26,
+      "max_w": 240,
+      "x": 842,
+      "y": 1414,
+      "face": [
+        718,
+        1228,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          767,
+          1297
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "油灯下，两人俯看海图。\n暗礁浅滩，尽在胸中。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "李怀信",
+      "text": "义州在我东面，\n金军若从那里\n登陆……",
+      "style": "bare",
+      "size": 23,
+      "max_w": 163,
+      "x": 898,
+      "y": 33,
+      "w": 190,
+      "h": 134,
+      "align": "center"
+    },
+    {
+      "speaker": "王不悔",
+      "text": "不，义州不会有\n事。\n多铎若来策应，\n必经西海要道。",
+      "style": "bare",
+      "size": 23,
+      "max_w": 186,
+      "x": 870,
+      "y": 791,
+      "w": 217,
+      "h": 155,
+      "align": "center"
+    },
+    {
+      "speaker": "旁白",
+      "text": "这片海域，阿哈玛最为熟悉。\n借他之力，三路水师便各自分散。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 380,
+      "x": 24,
+      "y": 1434,
+      "align": "left"
+    }
+  ]
+}

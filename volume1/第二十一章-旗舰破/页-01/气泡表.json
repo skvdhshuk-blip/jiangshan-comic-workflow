@@ -1,0 +1,70 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "金军旗舰上，阿巴泰急得团团转。\n左翼早已被浓烟吞没，号令不通。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 360,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "满桂",
+      "text": "将军！我们中计了！\n这根本不是主航道，\n是宁军的圈套！",
+      "style": "round",
+      "size": 26,
+      "max_w": 280,
+      "x": 24,
+      "y": 900,
+      "face": [
+        326,
+        952,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          369,
+          1013
+        ]
+      }
+    },
+    {
+      "speaker": "阿巴泰",
+      "text": "闭嘴！本将带兵多年，\n轮不到你指手画脚！",
+      "style": "round",
+      "size": 26,
+      "max_w": 300,
+      "x": 764,
+      "y": 1414,
+      "face": [
+        761,
+        1228,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          810,
+          1297
+        ]
+      }
+    }
+  ]
+}

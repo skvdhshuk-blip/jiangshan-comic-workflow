@@ -1,0 +1,70 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "宁军斥候",
+      "text": "报！金廷斥候船\n出现在三山列岛！",
+      "style": "round",
+      "size": 26,
+      "max_w": 260,
+      "x": 24,
+      "y": 18,
+      "face": [
+        97,
+        245,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          141,
+          307
+        ]
+      }
+    },
+    {
+      "speaker": "王不悔",
+      "text": "不必在长山岛设伏。\n阿巴泰必走最近航道，\n正好经过獐子岛\n西面的暗礁群。",
+      "style": "round",
+      "size": 26,
+      "max_w": 300,
+      "x": 24,
+      "y": 600,
+      "face": [
+        435,
+        675,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          478,
+          737
+        ]
+      }
+    },
+    {
+      "speaker": "旁白",
+      "text": "号角长鸣，行动开始。\n獐子岛船场火光通明，\n十艘新战船正待启航。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 1406,
+      "align": "left"
+    }
+  ]
+}

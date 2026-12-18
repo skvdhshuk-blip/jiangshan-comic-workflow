@@ -1,0 +1,252 @@
+{
+  "no": 24,
+  "folder": "第二十四章-王京密谈",
+  "title": "王京密谈",
+  "summary": "王不悔抵王京，于麻芳阁向李倧献图定计，以阿巴泰书信令金兵止步平壤；李倧批准三条件，密谈至天明，汉江码头金使已至。",
+  "pages": [
+    {
+      "page": "P01",
+      "title_cn": "麻芳阁问计",
+      "layout_id": "SB-004",
+      "layout_name": "顶部大格开场",
+      "layout_en": "A 3-panel Chinese historical manhua comic page, 1 wide panel on top and 2 panels below (top-bottom layout), clean black ink panel borders with narrow white gutters.",
+      "setting_en": "inside the royal palace hall Mafang Pavilion in the Joseon capital on a winter morning, dark lacquered pillars, a raised dais with a blank folding screen painted with pine branches, cold daylight through paper lattice doors, a glowing charcoal brazier, court guards in dark blue uniforms along the walls.",
+      "setting_cn": "王京·麻芳阁大殿·冬日",
+      "panels": [
+        {
+          "pos": "top, wide establishing shot",
+          "desc": "Wide establishing shot inside the royal palace hall Mafang Pavilion: dark lacquered pillars recede toward a raised dais on the right, where King Injo of Joseon, a thin anxious Korean king in his thirties with a narrow face and a small beard, wearing a crimson royal robe with a golden dragon roundel and a black winged royal hat, sits stiffly upright on a carved throne, his face at the upper-right-center of the panel, eyes narrowed in worry; on the floor at the center-left Yi Huk, a nervous Korean court envoy in his forties with a thin face and a wispy mustache, wearing a blue Korean official's robe and a black winged official hat, kneels with his hands on the floor, his face at the lower-left-center of the panel, sweat on his brow, reporting in a low voice; guards in dark blue uniforms stand along the walls, a charcoal brazier glows, cold winter daylight slants across the polished floor from the lattice doors. Leave a clean pale area at the upper-left corner of the panel for a caption."
+        },
+        {
+          "pos": "bottom left, close-up",
+          "desc": "Close-up on the bottom-left panel: King Injo of Joseon, a thin anxious Korean king in his thirties with a narrow face and a small beard, wearing a crimson royal robe with a golden dragon roundel and a black winged royal hat, leans forward on the throne with his fingers gripping the carved armrest, his face at the center-left of the panel, brows drawn tight, eyes cold and suspicious, lips pressed into a thin line; a heartbeat before he sat motionless, now his shoulders stiffen as he weighs the terms; warm brazier glow from the lower right and cold daylight from the left model his narrow face; the blank painted folding screen and dark pillars blurred behind. Leave a clean pale area at the lower-left corner of the panel for a speech balloon."
+        },
+        {
+          "pos": "bottom right, medium shot",
+          "desc": "Medium shot on the bottom-right panel: King Injo of Joseon, a thin anxious Korean king in his thirties with a narrow face and a small beard, wearing a crimson royal robe with a golden dragon roundel and a black winged royal hat, sits deep in thought, then lifts one hand in a decisive gesture, his face at the lower-center of the panel, eyes sharpening with resolve, jaw set; a court attendant in a dark blue robe bows at the lower-left edge and hurries toward the door; the brazier glows, cold daylight from the tall lattice doors falls across the dais, dark pillars behind. Leave a clean pale area at the bottom-right corner of the panel for a speech balloon."
+        }
+      ],
+      "leave": "the upper-left corner of panel 1, the lower-left corner of panel 2, and the bottom-right corner of panel 3",
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "朝鲜王宫，麻芳阁。\n国王李倧召见李勖，\n细问王不悔所提条件。",
+          "size": 21,
+          "max_w": 260,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "李倧",
+          "style": "round",
+          "text": "王参将提的\n三个条件？",
+          "size": 26,
+          "max_w": 170,
+          "bare_box": [
+            0.0064,
+            0.8483,
+            0.159,
+            0.1465
+          ]
+        },
+        {
+          "speaker": "李倧",
+          "style": "round",
+          "text": "召东江镇\n王参将入殿",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-right",
+          "face": [
+            0.68,
+            0.82,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.72,
+            0.86
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P02",
+      "title_cn": "图穷计定",
+      "layout_id": "SB-033",
+      "layout_name": "左右对峙",
+      "layout_en": "A 3-panel Chinese historical manhua comic page with one tall panel on the left and two panels stacked on the right, dramatic diagonal gutters, clean black ink panel borders with narrow white gutters; the left panel is wide and tall, the two right panels are similar in size.",
+      "setting_en": "inside the Joseon royal palace hall in winter, a low table before the dais with an unrolled campaign map drawn in plain ink lines with no writing, cold daylight from the lattice doors meeting the warm glow of a brazier, incense smoke drifting between dark pillars.",
+      "setting_cn": "王京·麻芳阁·献图定计",
+      "panels": [
+        {
+          "pos": "left, tall panel, dramatic medium-wide shot",
+          "desc": "Tall shot filling the left panel: Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, the war robe worn and dusty, a captured purple jade belt at his waist, a plain dark sabre scabbard at his waist, leans over a low table with one finger on an unrolled map drawn in plain ink lines with no writing, his face at the upper-left-center, eyes bright and confident; across the table King Injo of Joseon, a thin anxious Korean king in his thirties with a narrow face and a small beard, wearing a crimson royal robe with a golden dragon roundel and a black winged royal hat, leans forward, his face at the upper-right-center, staring at the map, impressed; dark pillars, brazier glow, cold daylight, incense smoke. Leave a clean pale area at the upper-left corner for a caption and along the left edge above middle height for a speech balloon."
+        },
+        {
+          "pos": "top right, close-up",
+          "desc": "Close-up on the top-right panel: King Injo of Joseon, a thin anxious Korean king in his thirties with a narrow face and a small beard, wearing a crimson royal robe with a golden dragon roundel and a black winged royal hat, sits behind the table with both hands flat on the map, his face at the upper-center-right of the panel, brows knitted in worry, eyes lifting toward the left as he hesitates; one moment before he leaned over the map with interest, now doubt shadows his thin face; warm brazier light from the right and cold daylight from the left; dark pillars and the blank folding screen softly blurred behind. Leave a clean pale area at the lower-right corner of the panel for a speech balloon."
+        },
+        {
+          "pos": "bottom right, dramatic medium shot",
+          "desc": "Dramatic shot on the bottom-right panel: at the left edge a kneeling Ning scout in a worn grey-brown padded jacket and cloth cap bows low, one arm raised as he delivers urgent news; at the center-right King Injo of Joseon, a thin anxious Korean king in his thirties with a narrow face and a small beard, wearing a crimson royal robe with a golden dragon roundel and a black winged royal hat, half rises from his seat and slams his open palm on the table, his face at the lower-center of the panel, eyes wide with sudden delight, a triumphant smile breaking through his worry, maps and a tea cup jumping on the tabletop; warm brazier glow from below, cold daylight behind, dark pillars and guards in shadow. Leave a clean pale area at the bottom-right corner of the panel for a speech balloon."
+        }
+      ],
+      "leave": "the upper-left corner and the left edge above middle height of panel 1, the lower-right corner of panel 2, and the bottom-right corner of panel 3",
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "王不悔献图定计：\n水师海路断粮，\n又让阿巴泰修书金营。",
+          "size": 21,
+          "max_w": 260,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "王不悔",
+          "style": "round",
+          "text": "以逸待劳，\n断其粮道！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-left",
+          "face": [
+            0.2,
+            0.3,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.24,
+            0.34
+          ]
+        },
+        {
+          "speaker": "李倧",
+          "style": "round",
+          "text": "若放金兵\n长驱直入，\n百姓何辜？",
+          "size": 26,
+          "max_w": 170,
+          "slot": "mid-right",
+          "face": [
+            0.68,
+            0.34,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.72,
+            0.38
+          ]
+        },
+        {
+          "speaker": "李倧",
+          "style": "round",
+          "text": "好计！既保\n我朝，又不\n必动干戈！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-right",
+          "face": [
+            0.7,
+            0.78,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.74,
+            0.82
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P03",
+      "title_cn": "晨光新局",
+      "layout_id": "SB-006",
+      "layout_name": "上方双格压底",
+      "layout_en": "A 3-panel Chinese historical manhua comic page, 2 panels on top and 1 wide panel below (top-bottom layout), clean black ink panel borders with narrow white gutters.",
+      "setting_en": "at cold winter dawn outside the Joseon royal palace and on the Han River dock, pale gold sunrise over the grey river, guards in dark blue uniforms at the palace gates, moored warships and plain banners stirring in the sea wind.",
+      "setting_cn": "王京·宫门外至汉江码头·破晓",
+      "panels": [
+        {
+          "pos": "top left, medium shot",
+          "desc": "Dawn view on the top-left panel: outside the Joseon palace gates, bare trees, pale gold sky; Li Huaixin, a sturdy Chinese cavalry general in his thirties with a broad weathered face, thick dark eyebrows trimmed short, solid jaw with a trimmed beard, wearing steel lamellar armor over a dark red-brown padded coat and a steel helmet with a red tassel, hurries up the stone steps, cupping his hands to report, face at lower-center-left, brows knitted; Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, the war robe worn and dusty, a captured purple jade belt at his waist, a plain dark sabre scabbard at his waist, listens, hands behind his back, face at upper-right-center, calm and unreadable; gold dawn light from the right. Leave a clean pale area at the upper-left corner for a caption and along the left edge below it for a speech balloon."
+        },
+        {
+          "pos": "top right, close-up",
+          "desc": "Close-up on the top-right panel: Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, the war robe worn and dusty, a captured purple jade belt at his waist, a plain dark sabre scabbard at his waist, stands half turned toward the palace gate, his face at the upper-center-right of the panel, eyes glinting with cold amusement, the corner of his mouth curling in a faint dangerous smile; one instant before his expression was still, now a quiet laugh sharpens his gaze toward the distant river; cold gold dawn light from the right rims his cheek against the deep shadow of the palace wall, roofs and bare branches blurred behind. Leave a clean pale area at the lower-right corner of the panel for a speech balloon."
+        },
+        {
+          "pos": "bottom, wide sunrise shot",
+          "desc": "Sunrise panorama across the bottom panel: the Han River dock glows under a pale gold winter sunrise, moored warships flying plain dark red banners (empty cloth with no characters, no symbols, no patterns, no emblems) that snap in the sea wind; in the lower-right foreground Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, the war robe worn and dusty, a captured purple jade belt at his waist, a plain dark sabre scabbard at his waist, strides away toward the right with his head high, his face at the lower-center of the panel, lips curved in a quiet smile; Li Huaixin hurries after him; far off on the left a column of Jin horsemen under plain dark banners (empty cloth, no characters) approaches along the riverbank; cold wind, gold light on grey water. Leave a clean pale area at the bottom-right corner for a speech balloon."
+        }
+      ],
+      "leave": "the upper-left corner and the left edge below it of panel 1, the lower-right corner of panel 2, and the bottom-right corner of panel 3",
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "密谈至天明。\n王不悔步出麻芳阁，\n汉江码头金使已至。",
+          "size": 21,
+          "max_w": 260,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "李怀信",
+          "style": "round",
+          "text": "金使已到，\n要见阿巴泰\n降金商贾的\n名册已造好",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-left",
+          "face": [
+            0.26,
+            0.32,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.3,
+            0.36
+          ]
+        },
+        {
+          "speaker": "王不悔",
+          "style": "round",
+          "text": "让他们看看\n我们的战船\n看看练兵！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "mid-right",
+          "face": [
+            0.68,
+            0.34,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.72,
+            0.38
+          ]
+        },
+        {
+          "speaker": "王不悔",
+          "style": "round",
+          "text": "让他活着\n这位金国\n第一勇将\n是一张好牌",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-right",
+          "face": [
+            0.7,
+            0.76,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.74,
+            0.8
+          ]
+        }
+      ]
+    }
+  ]
+}

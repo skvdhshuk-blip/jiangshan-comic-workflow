@@ -1,0 +1,61 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "汉江码头，红衣大炮\n正对江面，水师列队。\n阿巴泰端坐椅中。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 260,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "阿巴图",
+      "text": "大哥！",
+      "style": "bare",
+      "size": 30,
+      "max_w": 163,
+      "x": 6,
+      "y": 1362,
+      "w": 190,
+      "h": 161,
+      "align": "center"
+    },
+    {
+      "speaker": "王不悔",
+      "text": "托尔恭果然\n派他来求情\n正中我下怀",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 1379,
+      "face": [
+        761,
+        1228,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          805,
+          1290
+        ]
+      }
+    }
+  ]
+}

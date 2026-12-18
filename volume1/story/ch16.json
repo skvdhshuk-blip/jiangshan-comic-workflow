@@ -1,0 +1,242 @@
+{
+  "no": 16,
+  "folder": "第十六章-暗室烛光",
+  "title": "暗室烛光",
+  "summary": "皮岛地牢，王不悔夜访阿哈玛，以毛帅旧恩与水师统领之位相许；李怀信急报金廷斥候船现身，阿哈玛终于点头，道出阿巴泰破绽。",
+  "pages": [
+    {
+      "page": "P01",
+      "title_cn": "地牢夜访",
+      "layout_id": "SB-004",
+      "layout_name": "顶部大格开场",
+      "layout_en": "A 3-panel Chinese historical manhua comic page, 1 wide panel on top and 2 panels below (top-bottom layout), clean black ink panel borders with narrow white gutters.",
+      "setting_en": "a dark damp stone prison cell under the west camp of Pi Island on a cold late-spring night, rough stone walls and a heavy iron grille, one guttering candle on a low stool casting dim warm light and long strange shadows.",
+      "setting_cn": "夜·皮岛西营地牢·烛火微弱",
+      "panels": [
+        {
+          "pos": "top, wide establishing shot",
+          "desc": "Wide establishing shot of the dark stone prison cell: rough damp walls, a heavy iron grille on the right, an open wooden door on the left; Ahama, Ahama, a huge rugged Jin general in his late thirties, thick eyebrows rising at the outer ends, deep-set narrow eyes, broad square jaw with short stubble, wearing heavy black iron lamellar armor with beast-head shoulder guards and a conical iron helmet, bound with rope, armor bloodstained and dented, sits hunched on a straw pallet against the far wall at the center-right, eyes dull; at the door on the left a prison guard in a worn grey-brown padded jacket and cloth cap bows low, lantern in hand; a single candle on a low stool flames in the center throwing long strange shadows, cold blue darkness in the corners. Leave a clean pale area at the upper-left corner of the panel for a caption."
+        },
+        {
+          "pos": "bottom left, medium shot",
+          "desc": "Medium shot at the open cell door: Wang Buhui, Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, war robe worn and dusty, a plain dark sabre scabbard at his waist, steps inside, hands folded in his sleeves, his face in the upper-center-left of the panel, eyes fixed on the prisoner; behind him at the left edge the guard holds a lantern low, the open wooden door and cold dark corridor beyond; the candlelit cell with damp stone walls and straw on the floor behind, warm candle glow from the right against cool shadows. Leave a clean pale area at the upper-left of the panel for a speech balloon."
+        },
+        {
+          "pos": "bottom right, close-up",
+          "desc": "Close-up inside the cell: Ahama, Ahama, a huge rugged Jin general in his late thirties, thick eyebrows rising at the outer ends, deep-set narrow eyes, broad square jaw with short stubble, wearing heavy black iron lamellar armor with beast-head shoulder guards and a conical iron helmet, bound with rope, armor bloodstained and dented, sits against the damp stone wall, his bowed head and face in the lower-center of the panel, cloudy eyes wavering with doubt and weariness as he looks up toward the left, lips pressed; dim candle light from the lower left carves deep shadows across his rough jaw and the beast-head shoulder guards; iron grille bars and dark stone blurred behind. Leave a clean pale area at the bottom-right corner of the panel for a speech balloon."
+        }
+      ],
+      "leave": "the upper-left corner of panel 1, the upper-left of panel 2, and the bottom-right corner of panel 3",
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "皮岛西营地牢，\n金廷水师统领阿哈玛\n已被关押一月。",
+          "size": 21,
+          "max_w": 260,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "王不悔",
+          "style": "round",
+          "text": "阿哈玛将军\n意下如何？",
+          "size": 26,
+          "max_w": 170,
+          "bare_box": [
+            0.0,
+            0.4502,
+            0.1847,
+            0.0885
+          ]
+        },
+        {
+          "speaker": "阿哈玛",
+          "style": "round",
+          "text": "王大人，\n你为何\n如此执着？",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-right",
+          "face": [
+            0.72,
+            0.78,
+            0.1,
+            0.1
+          ],
+          "tail_to": [
+            0.77,
+            0.83
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P02",
+      "title_cn": "旧伤与誓言",
+      "layout_id": "SB-033",
+      "layout_name": "左右对峙",
+      "layout_en": "A 3-panel Chinese historical manhua comic page with one tall panel on the left and two panels stacked on the right, dramatic diagonal gutters, clean black ink panel borders with narrow white gutters; the left panel is wide and tall, the two right panels are similar in size.",
+      "setting_en": "the dark damp stone prison cell deep in the night, one candle on a low wooden stool between two seated figures, warm flickering light on wet stone walls, long shadows in the corners, cold night air seeping through the iron grille.",
+      "setting_cn": "地牢内·烛火摇曳·旧事重提",
+      "panels": [
+        {
+          "pos": "left, tall panel, two-shot",
+          "desc": "Two-shot in the dark cell: left, Wang Buhui, Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, war robe worn and dusty, a plain dark sabre scabbard at his waist, sits leaning forward on a low stool, his face in the upper-left, eyes fixed on the prisoner; right, Ahama, Ahama, a huge rugged Jin general in his late thirties, thick eyebrows rising at the outer ends, deep-set narrow eyes, broad square jaw with short stubble, wearing heavy black iron lamellar armor with beast-head shoulder guards and a conical iron helmet, bound with rope, armor bloodstained, sits on a straw pallet against the wall, his face in the upper-right, looking back warily; a single candle on a stool flames between them, iron grille behind. Leave a clean pale area at the upper-left corner for a caption and along the left edge below it for a speech balloon."
+        },
+        {
+          "pos": "top right, close-up",
+          "desc": "Close-up on scarred arm and bowed face in the candle-lit cell: Ahama, Ahama, a huge rugged Jin general in his late thirties, thick eyebrows rising at the outer ends, deep-set narrow eyes, broad square jaw with short stubble, wearing heavy black iron lamellar armor with beast-head shoulder guards and a conical iron helmet, bound with rope, armor bloodstained and dented, sits in the center of the panel with head bowed, his face in the lower-center of the panel, eyes half closed and shadowed with doubt, while his large right hand unconsciously rubs a long pale old scar on his left forearm; a loose rope coil across his lap, warm candle glow from the lower left, deep darkness behind. Leave a clean pale area at the lower-right corner of the panel for a speech balloon."
+        },
+        {
+          "pos": "bottom right, close-up",
+          "desc": "Close-up at the candle side of the cell: Wang Buhui, Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, war robe worn and dusty, a plain dark sabre scabbard at his waist, leans forward with one hand pressed over his heart, his face in the lower-center of the panel, lit warm orange from below, eyes earnest and steady, speaking with quiet force; the blurred dark iron grille and a faint candle glow behind, cold blue shadows around the edges. Leave a clean pale area at the bottom-right corner of the panel for a speech balloon."
+        }
+      ],
+      "leave": "the upper-left corner and the left edge below it of panel 1, the lower-right corner of panel 2, and the bottom-right corner of panel 3",
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "王不悔提起旅顺旧事——\n当年毛帅救阿哈玛，\n早看出他心中不满。",
+          "size": 21,
+          "max_w": 280,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "王不悔",
+          "style": "round",
+          "text": "当年旅顺，\n毛帅为何\n救你？",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-left",
+          "face": [
+            0.22,
+            0.32,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.26,
+            0.36
+          ]
+        },
+        {
+          "speaker": "阿哈玛",
+          "style": "round",
+          "text": "你能给我\n什么？",
+          "size": 26,
+          "max_w": 170,
+          "bare_box": [
+            0.8557,
+            0.4173,
+            0.1388,
+            0.1022
+          ]
+        },
+        {
+          "speaker": "王不悔",
+          "style": "round",
+          "text": "真心投效，\n辽东水师\n统领之位，\n非你莫属！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-right",
+          "face": [
+            0.74,
+            0.76,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.785,
+            0.805
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P03",
+      "title_cn": "破绽初露",
+      "layout_id": "SB-027",
+      "layout_name": "动作分解",
+      "layout_en": "A 3-panel Chinese historical manhua comic page, 2 panels on top and 1 wide panel below (top-bottom layout), clean black ink panel borders with narrow white gutters.",
+      "setting_en": "the dark damp stone prison cell at deep night, a guttering candle throwing flickering warm light and long strange shadows across the rough walls, cold blue darkness pressing in from the corners, dust stirring in the draft.",
+      "setting_cn": "地牢·深夜·急促脚步声",
+      "panels": [
+        {
+          "pos": "top left, medium shot",
+          "desc": "Medium shot at the cell door: Li Huaixin, Li Huaixin, a sturdy Chinese cavalry general in his thirties with a broad weathered face, thick dark eyebrows trimmed short, solid jaw with a trimmed beard, wearing steel lamellar armor over a dark red-brown padded coat and a steel helmet with a red tassel, bursts through the open wooden door at the center-right of the panel, a small lantern raised in one hand, his face at the center of the panel, brow tight with urgency, mouth open in a shout; the dark corridor and a startled guard behind him; cold night wind swirls dust at the threshold, warm lantern glow against damp stone walls. Leave a clean pale stone wall at the upper-left of the panel for a speech balloon."
+        },
+        {
+          "pos": "top right, close-up two-shot",
+          "desc": "Close-up two-shot by candlelight: left, Wang Buhui, Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, war robe worn and dusty, a plain dark sabre scabbard at his waist, his face in the lower-left of the panel, holding the prisoner's gaze; right, Ahama, Ahama, a huge rugged Jin general in his late thirties, thick eyebrows rising at the outer ends, deep-set narrow eyes, broad square jaw with short stubble, wearing heavy black iron lamellar armor with beast-head shoulder guards and a conical iron helmet, bound with rope, armor bloodstained, his face in the lower-center-right of the panel, a strange flicker of resolve in his eyes; between them a candle flame bends in a draft, strange shadows leaping on the wall behind. Leave a clean pale area at the lower-right corner of the panel for a speech balloon."
+        },
+        {
+          "pos": "bottom, wide candle-lit shot",
+          "desc": "Wide shot across the cell: on the left Ahama, Ahama, a huge rugged Jin general in his late thirties, thick eyebrows rising at the outer ends, deep-set narrow eyes, broad square jaw with short stubble, wearing heavy black iron lamellar armor with beast-head shoulder guards and a conical iron helmet, bound with rope, armor bloodstained, sits upright on the pallet, slowly nodding, his face in the upper-left-center; on the right Wang Buhui, Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, war robe worn and dusty, a plain dark sabre scabbard at his waist, leans forward, his face in the upper-right-center, eyes bright; between them a candle flares tall, casting huge shadows on the wall, cold night beyond the open door. Leave clean pale areas at the upper-left for a speech balloon and at the bottom-right corner for a caption."
+        }
+      ],
+      "leave": "the upper-left of panel 1, the lower-right corner of panel 2, the upper-left and the bottom-right corner of panel 3",
+      "bubbles": [
+        {
+          "speaker": "李怀信",
+          "style": "round",
+          "text": "大人！\n长山岛外\n发现金廷\n斥候船！",
+          "size": 26,
+          "max_w": 170,
+          "bare_box": [
+            0.0181,
+            0.0192,
+            0.1664,
+            0.0872
+          ]
+        },
+        {
+          "speaker": "王不悔",
+          "style": "round",
+          "text": "看来，\n时间无多。",
+          "size": 26,
+          "max_w": 170,
+          "slot": "mid-right",
+          "face": [
+            0.62,
+            0.34,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.665,
+            0.385
+          ]
+        },
+        {
+          "speaker": "阿哈玛",
+          "style": "round",
+          "text": "也罢，\n既是天意。",
+          "size": 26,
+          "max_w": 170,
+          "bare_box": [
+            0.0312,
+            0.5163,
+            0.1608,
+            0.0788
+          ]
+        },
+        {
+          "speaker": "旁白",
+          "style": "bare",
+          "text": "金廷水师分\n三路，主力\n尽在阿巴泰\n手中……",
+          "size": 21,
+          "max_w": 280,
+          "align": "left",
+          "bare_box": [
+            0.8392,
+            0.8724,
+            0.1461,
+            0.0977
+          ]
+        }
+      ]
+    }
+  ]
+}

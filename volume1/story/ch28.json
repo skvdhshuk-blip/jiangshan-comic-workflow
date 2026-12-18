@@ -1,0 +1,246 @@
+{
+  "no": 28,
+  "folder": "第二十八章-夜探旅顺",
+  "title": "夜探旅顺",
+  "summary": "王不悔与李怀信扮渔民夜探旅顺港，窥见新修炮台与科尔沁铁骑；夜遇搜船急撤，回岛后定计请登州商人，金廷斥候却已逼近。",
+  "pages": [
+    {
+      "page": "P01",
+      "title_cn": "暮海渔舟 · 守兵盘查",
+      "layout_id": "SB-004",
+      "layout_name": "顶部大格开场",
+      "layout_en": "A 3-panel Chinese historical manhua comic page, 1 wide panel on top and 2 panels below (top-bottom layout), clean black ink panel borders with narrow white gutters.",
+      "setting_en": "Dusk over the cold grey winter sea off Lushun, thin mist drifting on the water, pale fading light on the harbour walls; the fortified port of Lushun with stone walls, gate tower and moored small warships, cold grey-blue dusk.",
+      "setting_cn": "黄昏·旅顺港口外海·薄雾",
+      "panels": [
+        {
+          "pos": "top, wide establishing shot",
+          "desc": "Dusk on the grey winter sea: a weathered fishing boat with a patched sail rocks toward Lushun harbour through thin mist; at the bow stands Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, a plain dark sabre scabbard at his waist, a coarse straw rain cape over his shoulders, eyes on the shore; at the stern Li Huaixin, a sturdy Chinese cavalry general in his thirties with a broad weathered face, thick dark eyebrows trimmed short, solid jaw with a trimmed beard, wearing steel lamellar armor over a dark red-brown padded coat and a steel helmet with a red tassel, disguised in a ragged brown fisherman's jacket and cloth headscarf, working a sculling oar; ahead rise the walls and gate tower of Lushun on a narrow neck, moored small warships, steep hills. Leave a clean pale sky at the top-left corner for a caption."
+        },
+        {
+          "pos": "bottom left, medium shot",
+          "desc": "On the fishing boat's deck: on the left edge Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, a plain dark sabre scabbard at his waist, a coarse straw rain cape over his shoulders, stands at the bow watching the harbour; at the right-center Li Huaixin, a sturdy Chinese cavalry general in his thirties with a broad weathered face, thick dark eyebrows trimmed short, solid jaw with a trimmed beard, wearing steel lamellar armor over a dark red-brown padded coat and a steel helmet with a red tassel, disguised in a ragged brown fisherman's jacket and cloth headscarf, leans close, cupping a hand to whisper, his face in the right-center of the panel; patched sail and rope behind, cold mist on the grey sea. Leave a clean dark area at the left edge and lower-left of the panel for a speech balloon."
+        },
+        {
+          "pos": "bottom right, medium shot",
+          "desc": "At the stone quay of Lushun harbour in the dusk: on the right-center of the panel a Jin guard in a dark short jacket, leather vest and conical iron helmet stands at the dock edge, levelling his spear toward the newcomers, suspicious and stern, his face in the lower-right area of the panel; on the left a young Ning boatman in patched clothes holds up a wet basket of fish, and the sleeve and hand of Li Huaixin reach out of the left foreground offering a small pouch of silver; behind them stone steps, mooring posts, moored small warships and the grey city wall rise into cold mist; a faint torch on a post flickers orange against the blue dusk. Leave a clean dark area at the lower-right corner of the panel for a speech balloon."
+        }
+      ],
+      "leave": "the top-left corner of panel 1, the lower-left of panel 2, and the lower-right corner of panel 3",
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "天色渐暗，海雾微起。\n一艘渔船摇摇晃晃\n驶向旅顺港口。",
+          "size": 21,
+          "max_w": 260,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "李怀信",
+          "style": "round",
+          "text": "大人，\n前面就是\n旅顺港了。",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-left",
+          "face": [
+            0.3,
+            0.6,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.345,
+            0.645
+          ]
+        },
+        {
+          "speaker": "金军守兵",
+          "style": "round",
+          "text": "站住！\n如今戒严，\n不准靠岸！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-right",
+          "face": [
+            0.66,
+            0.8,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.705,
+            0.845
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P02",
+      "title_cn": "港内布防 · 铁骑掠过",
+      "layout_id": "SB-027",
+      "layout_name": "动作分解",
+      "layout_en": "A 3-panel Chinese historical manhua comic page, 2 panels on top and 1 wide panel below (top-bottom layout), clean black ink panel borders with narrow white gutters.",
+      "setting_en": "Lushun harbour in the fading dusk, cold mist over grey water, stone quay and city wall; a dozen small warships moored at the docks, a new stone gun battery on the headland, dust kicked up by galloping Korchin horsemen along the waterfront road, torches flickering.",
+      "setting_cn": "旅顺港内·黄昏·暗查布防",
+      "panels": [
+        {
+          "pos": "top left, medium shot",
+          "desc": "On the stone quay of Lushun harbour in the dusk: on the left-center of the panel Li Huaixin, a sturdy Chinese cavalry general in his thirties with a broad weathered face, thick dark eyebrows trimmed short, solid jaw with a trimmed beard, wearing steel lamellar armor over a dark red-brown padded coat and a steel helmet with a red tassel, now disguised in a ragged brown fisherman's jacket and a faded cloth headscarf, his face in the upper-middle area of the panel, crouches beside a stack of fish baskets and points toward the distant headland; in the harbour below only a dozen small warships lie moored at the docks, no large warships in sight; on the headland beyond, a new stone gun battery with dark cannon embrasures overlooks the water; the grey city wall and gate tower of Lushun rise behind in the cold mist. Leave a clean pale sky area at the top-left corner and the upper-left of the panel for a caption and a speech balloon."
+        },
+        {
+          "pos": "top right, medium shot",
+          "desc": "On the waterfront road below the city wall at dusk: a troop of Korchin cavalry in fur-trimmed helmets and leather armor gallops past in a cloud of dust, short bows and lances swinging at their saddles; in the left foreground of the panel Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, a plain dark sabre scabbard at his waist, a coarse straw rain cape over his shoulders, stands half-hidden behind a stack of crates, his face in the center-left area of the panel, eyes narrowed as he watches them thunder past; dust and cold mist swirl, the grey city wall rising behind. Leave a clean dark area at the lower-right of the panel for a speech balloon."
+        },
+        {
+          "pos": "bottom, wide dramatic shot",
+          "desc": "A wide panoramic shot along the waterfront road below the walls of Lushun at dusk: on the left foreground Li Huaixin, a sturdy Chinese cavalry general in his thirties with a broad weathered face, thick dark eyebrows trimmed short, solid jaw with a trimmed beard, wearing steel lamellar armor over a dark red-brown padded coat and a steel helmet with a red tassel, now disguised in a ragged brown fisherman's jacket and a faded cloth headscarf, his face in the left-center area of the panel, half turned toward the right, one hand raised as he explains; across the middle distance a column of Korchin cavalry thunders along the road toward the city, kicking up a long trail of dust; on the right the west gate tower rises over the wall, a sentry horn blaring from the parapet, a few gate guards leaning lazily on their spears, one yawning and one half-asleep against the wall, the gate standing loosely ajar; cold grey-blue dusk, mist, flickering torches. Leave a clean pale dust-and-sky area at the lower-left of the panel for a speech balloon."
+        }
+      ],
+      "leave": "the top-left corner and upper-left of panel 1, the lower-right of panel 2, and the lower-left of panel 3",
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "bare",
+          "text": "港内只泊十数\n小船，金军主力\n已撤；新修炮台\n却多了不少。",
+          "size": 21,
+          "max_w": 300,
+          "align": "left",
+          "bare_box": [
+            0.0165,
+            0.0117,
+            0.1599,
+            0.1061
+          ]
+        },
+        {
+          "speaker": "李怀信",
+          "style": "round",
+          "text": "新修炮台，\n比半年前\n多了不少。",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-left",
+          "face": [
+            0.26,
+            0.22,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.305,
+            0.265
+          ]
+        },
+        {
+          "speaker": "王不悔",
+          "style": "round",
+          "text": "那是科尔沁\n骑兵吗？",
+          "size": 26,
+          "max_w": 170,
+          "bare_box": [
+            0.8355,
+            0.3698,
+            0.1517,
+            0.1042
+          ]
+        },
+        {
+          "speaker": "李怀信",
+          "style": "round",
+          "text": "看装束，\n应是巴图鲁\n麾下。",
+          "size": 26,
+          "max_w": 170,
+          "bare_box": [
+            0.0211,
+            0.8464,
+            0.1406,
+            0.099
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P03",
+      "title_cn": "夜港惊变 · 斥候已至",
+      "layout_id": "SB-001",
+      "layout_name": "四格 2×2",
+      "layout_en": "A 4-panel Chinese historical manhua comic page in a 2×2 grid, clean black ink panel borders with narrow white gutters.",
+      "setting_en": "Night over Lushun harbour, torchlight and firelight glowing orange on dark water as Jin soldiers search moored boats; then deep night inside the Ning command tent on Pi Island, oil lamp and brazier glow, cold blue winter night beyond the tent flap.",
+      "setting_cn": "夜·旅顺港 → 深夜·皮岛中军帐",
+      "panels": [
+        {
+          "pos": "top left, medium shot",
+          "desc": "Night at the Lushun docks, darkness and torches: on the right-center of the panel Li Huaixin, a sturdy Chinese cavalry general in his thirties with a broad weathered face, thick dark eyebrows trimmed short, solid jaw with a trimmed beard, wearing steel lamellar armor over a dark red-brown padded coat and a steel helmet with a red tassel, disguised in a ragged fisherman's jacket and cloth headscarf, a fish basket on his back, his face in the upper-middle of the panel, leans close to report in a low voice; at left Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, a plain dark sabre scabbard at his waist, a coarse straw rain cape over his shoulders, listens in profile; behind them dark water and lantern reflections. Leave a clean dark area at the top-left and upper-left of the panel for a speech balloon."
+        },
+        {
+          "pos": "top right, medium action shot",
+          "desc": "Night on the Lushun docks: torches flare orange along the stone quay as a line of Jin soldiers in dark short jackets and leather vests, carrying spears and sabres, search a row of moored fishing boats, lantern light flickering across wet timbers; in the left-center foreground of the panel Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, a plain dark sabre scabbard at his waist, a coarse straw rain cape over his shoulders, his face in the center-left area of the panel, grips Li Huaixin's arm and pulls him toward their boat, eyes sharp and urgent; in the left foreground the moored boat's bow and coiled rope, dark water reflecting firelight; tense, hushed escape. Leave a clean dark area at the lower-right of the panel for a speech balloon."
+        },
+        {
+          "pos": "bottom left, medium shot",
+          "desc": "Deep night inside the Ning command tent on Pi Island: on the left-center of the panel Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, a plain dark sabre scabbard at his waist, paces in front of the map table, one hand clenched behind his back, face stern and thoughtful, his face in the upper-left area of the panel; the oil lamp on the table casts warm golden light, the charcoal brazier glows faintly, and in the right background Li Huaixin stands waiting by the tent flap; cold blue winter night beyond. Leave a clean dark area at the bottom-left corner of the panel for a caption."
+        },
+        {
+          "pos": "bottom right, dramatic medium shot",
+          "desc": "Deep night inside the command tent on Pi Island: on the left-center of the panel a Ning scout in a worn grey-brown padded jacket and cloth cap kneels on one knee, breathless, one hand braced on the floor, his face in the center-left area of the panel; on the right Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, a plain dark sabre scabbard at his waist, stands abruptly behind the table, face shocked and grim, one hand gripping the table edge, his face in the lower-right area of the panel; the oil lamp flares, maps and a tea cup on the table, cold blue darkness beyond the tent flap. Leave a clean dark area at the lower-right of the panel for a speech balloon."
+        }
+      ],
+      "leave": "the top-left and upper-left of panel 1, the lower-right of panel 2, the bottom-left corner of panel 3, and the lower-right of panel 4",
+      "bubbles": [
+        {
+          "speaker": "李怀信",
+          "style": "round",
+          "text": "城中另有一股\n势力，还来了\n不少登州商人。",
+          "size": 26,
+          "max_w": 170,
+          "bare_box": [
+            0.0119,
+            0.0326,
+            0.1553,
+            0.071
+          ]
+        },
+        {
+          "speaker": "王不悔",
+          "style": "round",
+          "text": "不好！\n快走！",
+          "size": 26,
+          "max_w": 170,
+          "bare_box": [
+            0.8226,
+            0.3802,
+            0.1719,
+            0.1003
+          ]
+        },
+        {
+          "speaker": "旁白",
+          "style": "bare",
+          "text": "回到皮岛已是\n深夜。王不悔\n传令：明早见\n登州商人。",
+          "size": 21,
+          "max_w": 300,
+          "align": "left",
+          "bare_box": [
+            0.0101,
+            0.8893,
+            0.1489,
+            0.0898
+          ]
+        },
+        {
+          "speaker": "斥候",
+          "style": "round",
+          "text": "报！\n旅顺方向\n发现金廷\n斥候！",
+          "size": 26,
+          "max_w": 170,
+          "bare_box": [
+            0.8263,
+            0.8945,
+            0.159,
+            0.0944
+          ]
+        }
+      ]
+    }
+  ]
+}

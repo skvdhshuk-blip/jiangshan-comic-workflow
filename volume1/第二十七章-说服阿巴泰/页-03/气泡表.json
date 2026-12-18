@@ -1,0 +1,64 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "李怀信急报：\n盛京大半陷落，\n洪台吉已回师广宁！",
+      "style": "caption",
+      "size": 21,
+      "max_w": 260,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "阿巴泰",
+      "text": "洪台吉\n回师？！",
+      "style": "bare",
+      "size": 26,
+      "max_w": 155,
+      "x": 904,
+      "y": 577,
+      "w": 181,
+      "h": 185,
+      "align": "center"
+    },
+    {
+      "speaker": "阿巴泰",
+      "text": "我信你。\n请王帅下令\n我即回旅顺",
+      "style": "bare",
+      "size": 26,
+      "max_w": 149,
+      "x": 2,
+      "y": 1276,
+      "w": 174,
+      "h": 214,
+      "align": "center"
+    },
+    {
+      "speaker": "胡全",
+      "text": "范大人啊\n范大人，\n你也来了。",
+      "style": "bare",
+      "size": 26,
+      "max_w": 160,
+      "x": 897,
+      "y": 1329,
+      "w": 187,
+      "h": 200,
+      "align": "center"
+    }
+  ]
+}

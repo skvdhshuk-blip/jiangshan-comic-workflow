@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "范文程",
+      "text": "说得极是！\n草民范文程\n金寇当前，\n内争是大忌",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 18,
+      "face": [
+        261,
+        153,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          310,
+          222
+        ]
+      }
+    },
+    {
+      "speaker": "顾嗣元",
+      "text": "将军珍重。\n他日若有需\n东林同僚\n必当效力。",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 600,
+      "face": [
+        282,
+        614,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          331,
+          683
+        ]
+      }
+    },
+    {
+      "speaker": "王不悔",
+      "text": "辽东总兵，\n看似荣耀，\n担子却更重\n金寇不除，\n何以安民？",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 1309,
+      "face": [
+        261,
+        1198,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          310,
+          1267
+        ]
+      }
+    },
+    {
+      "speaker": "旁白",
+      "text": "夜色渐深，海潮声声。\n东林、周党、金廷，\n各方角力未歇……",
+      "style": "caption",
+      "size": 21,
+      "max_w": 280,
+      "x": 822,
+      "y": 1406,
+      "align": "left"
+    }
+  ]
+}

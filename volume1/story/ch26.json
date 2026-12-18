@@ -1,0 +1,261 @@
+{
+  "no": 26,
+  "folder": "第二十六章-议攻旅顺",
+  "title": "议攻旅顺",
+  "summary": "中军帐夜议，探子报金军撤离旅顺；王不悔定计放阿巴泰策反守军。范文程深夜来访道出盛京内乱，王不悔决意明日开打旅顺。",
+  "pages": [
+    {
+      "page": "P01",
+      "title_cn": "夜半急报",
+      "layout_id": "SB-004",
+      "layout_name": "顶部大格开场",
+      "layout_en": "A 3-panel Chinese historical manhua comic page, 1 wide panel on top and 2 panels below (top-bottom layout), clean black ink panel borders with narrow white gutters.",
+      "setting_en": "inside the shabby Ning command tent late on a cold winter night, a rough wooden table spread with unmarked maps, a brazier of glowing charcoal, hanging fur cloaks and stacked weapons, dim warm lamp light against cold winter air, cold night wind at the tent flap.",
+      "setting_cn": "皮岛·中军帐·冬夜",
+      "panels": [
+        {
+          "pos": "top, wide establishing shot",
+          "desc": "Wide establishing shot inside the shabby Ning command tent at night: a rough wooden table spread with unmarked maps, a brazier of charcoal, fur cloaks hanging, stacked weapons against the canvas wall; behind the table Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, the war robe worn and dusty, a plain dark sabre scabbard at his waist, leans forward, hands on the table, face at upper-right-center, eyes sharp; kneeling at lower-center a ragged Chinese soldier of the Ning army in a worn grey-brown padded jacket and cloth cap bows his head, face at lower-center, breathless; cold blue night air seeps through the tent flap, warm lamplight pooled on the maps. Leave clean pale areas at the upper-left corner for a caption and along the left edge below it for a speech balloon."
+        },
+        {
+          "pos": "bottom left, medium shot",
+          "desc": "Medium shot on the bottom-left panel: Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, the war robe worn and dusty, a plain dark sabre scabbard at his waist, stands beside the rough table with one hand resting on the unmarked map and the other clenched at his side, his face at the center-left of the panel, a flash of keen excitement in his eyes, brow lifting as he weighs the news; a moment before he was bent over the map, now he straightens to give his order; warm lamplight from the right flickers across his face, the brazier glows at the lower right, fur cloaks and stacked spears blurred behind. Leave a clean pale area at the lower-left corner of the panel for a speech balloon."
+        },
+        {
+          "pos": "bottom right, medium-wide shot",
+          "desc": "Medium-wide shot, bottom-right panel: just past midnight, Li Huaixin, a sturdy Chinese cavalry general in his thirties with a broad weathered face, thick dark eyebrows trimmed short, solid jaw with a trimmed beard, wearing steel lamellar armor over a dark red-brown padded coat and a steel helmet with a red tassel, leads several Ning officers and captains in worn armor and steel helmets into the tent, hands folded; at the center Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, the war robe worn and dusty, a plain dark sabre scabbard at his waist, stands before the great map on the table, face at upper-center-left, eyes lowered in thought, one finger on the paper; warm lamp light on the map and brazier, cold night at the tent entrance, fur cloaks swaying. Leave a clean pale area at the bottom-right corner for a caption."
+        }
+      ],
+      "leave": "the upper-left corner and the left edge below it of panel 1, the lower-left corner of panel 2, and the bottom-right corner of panel 3",
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "bare",
+          "text": "夜深人静，\n中军帐灯火\n犹明。探子\n急报：金军\n主力撤离\n旅顺。",
+          "size": 21,
+          "max_w": 260,
+          "align": "left",
+          "bare_box": [
+            0.011,
+            0.0078,
+            0.1222,
+            0.181
+          ]
+        },
+        {
+          "speaker": "探子",
+          "style": "round",
+          "text": "紧急军报！\n托尔恭主力\n已撤旅顺\n调往盛京！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-left",
+          "face": [
+            0.24,
+            0.34,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.28,
+            0.38
+          ]
+        },
+        {
+          "speaker": "王不悔",
+          "style": "round",
+          "text": "传令：三更\n众将议事！",
+          "size": 26,
+          "max_w": 170,
+          "bare_box": [
+            0.011,
+            0.8385,
+            0.1379,
+            0.1283
+          ]
+        },
+        {
+          "speaker": "旁白",
+          "style": "bare",
+          "text": "子时刚过，\n李怀信带将校\n入帐分列，\n王不悔在舆图\n前沉吟。",
+          "size": 21,
+          "max_w": 280,
+          "align": "left",
+          "bare_box": [
+            0.8483,
+            0.8698,
+            0.1406,
+            0.1224
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P02",
+      "title_cn": "帐中定计",
+      "layout_id": "SB-033",
+      "layout_name": "左右对峙",
+      "layout_en": "A 3-panel Chinese historical manhua comic page with one tall panel on the left and two panels stacked on the right, dramatic diagonal gutters, clean black ink panel borders with narrow white gutters; the left panel is wide and tall, the two right panels are similar in size.",
+      "setting_en": "inside the shabby Ning command tent in the deep of a winter night, a rough wooden table spread with unmarked maps, a brazier of glowing charcoal, hanging fur cloaks and stacked weapons, dim warm lamp light against cold winter air, officers gathered around.",
+      "setting_cn": "中军帐·子时·聚将定计",
+      "panels": [
+        {
+          "pos": "left, tall panel, dramatic shot",
+          "desc": "Tall shot, left panel: in the command tent Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, the war robe worn and dusty, a plain dark sabre scabbard at his waist, stands behind the rough table, thrusting one finger down on the unmarked map, face at upper-center-left, eyes blazing; Li Huaixin, a sturdy Chinese cavalry general in his thirties with a broad weathered face, thick dark eyebrows trimmed short, solid jaw with a trimmed beard, wearing steel lamellar armor over a dark red-brown padded coat and a steel helmet with a red tassel, stands at the right edge with folded arms, officers in worn armor and helmets behind him, tense; brazier glow, warm lamp light on the map, fur cloaks and weapons in shadow. Leave a clean pale area upper-left corner for a caption and along the left edge at middle height for a speech balloon."
+        },
+        {
+          "pos": "top right, close-up",
+          "desc": "Close-up on the top-right panel: Li Huaixin, a sturdy Chinese cavalry general in his thirties with a broad weathered face, thick dark eyebrows trimmed short, solid jaw with a trimmed beard, wearing steel lamellar armor over a dark red-brown padded coat and a steel helmet with a red tassel, stands at the left side of the panel half turned toward the table, one hand lifted palm up in anxious protest, his face at the lower-center-left of the panel, heavy brows drawn together, eyes full of worry, lips parted in urgent counsel; warm lamp light from the lower left catches the edge of his helmet and beard, the tent canvas and a hanging fur cloak blurred behind, deep night shadows beyond. Leave a clean pale area at the lower-right corner of the panel for a speech balloon."
+        },
+        {
+          "pos": "bottom right, dramatic close-up",
+          "desc": "Dramatic close-up on the bottom-right panel: Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, the war robe worn and dusty, a plain dark sabre scabbard at his waist, leans over the map with a calm, confident smile, one fingertip pressing a spot on the unmarked paper, his face at the lower-center-left of the panel, eyes steady and bright; in the left foreground the tense shoulders and worried profile of Li Huaixin blur against the lamp glow; warm light from the left, brazier glow below, dark tent wall and hanging weapons behind. Leave a clean pale area at the bottom-right corner of the panel for a speech balloon."
+        }
+      ],
+      "leave": "the upper-left corner and the left edge at middle height of panel 1, the lower-right corner of panel 2, and the bottom-right corner of panel 3",
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "bare",
+          "text": "王不悔指着\n舆图：托尔恭\n调走主力，\n旅顺守军\n必然空虚。",
+          "size": 21,
+          "max_w": 260,
+          "align": "left",
+          "bare_box": [
+            0.0055,
+            0.0072,
+            0.1581,
+            0.166
+          ]
+        },
+        {
+          "speaker": "王不悔",
+          "style": "round",
+          "text": "攻取旅顺，\n时机到了！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-left",
+          "face": [
+            0.2,
+            0.3,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.24,
+            0.34
+          ]
+        },
+        {
+          "speaker": "李怀信",
+          "style": "round",
+          "text": "战船待修，\n火炮不足，\n大人三思！",
+          "size": 26,
+          "max_w": 170,
+          "bare_box": [
+            0.8557,
+            0.3385,
+            0.1397,
+            0.1406
+          ]
+        },
+        {
+          "speaker": "王不悔",
+          "style": "round",
+          "text": "不打水战\n放阿巴泰\n回去策反\n旅顺守军",
+          "size": 26,
+          "max_w": 170,
+          "bare_box": [
+            0.864,
+            0.8262,
+            0.1314,
+            0.1556
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P03",
+      "title_cn": "深夜来客",
+      "layout_id": "SB-006",
+      "layout_name": "上方双格压底",
+      "layout_en": "A 3-panel Chinese historical manhua comic page, 2 panels on top and 1 wide panel below (top-bottom layout), clean black ink panel borders with narrow white gutters.",
+      "setting_en": "inside the shabby Ning command tent late on a cold winter night, lamp light and charcoal glow, the unmarked map still spread on the rough table, a tall visitor in a dark scholar's robe and fur collar standing before it, rain beginning to drum on the canvas, cold wind at the flap.",
+      "setting_cn": "中军帐·夜·范文程来访",
+      "panels": [
+        {
+          "pos": "top left, medium shot",
+          "desc": "Medium shot on the top-left panel: just inside the tent flap Fan Wencheng, a slender Jin strategist in his forties with a pale refined face, narrow calculating eyes and a thin mustache, wearing a dark scholar's robe over a fur collar and a black cap, bows with cupped hands, gentle and cultured, face at center-left, eyes lowered with practiced humility; warm lamp light from the right on his cheek, cold damp night air and a hint of rain at the tent flap behind him; at right Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, the war robe worn and dusty, a plain dark sabre scabbard at his waist, stands facing him, one hand on the map table, face half lit at center-right, watchful; brazier glow low, fur cloaks behind. Leave a clean pale area at the upper-left corner for a caption and along the left edge below it for a speech balloon."
+        },
+        {
+          "pos": "top right, close-up",
+          "desc": "Close-up on the top-right panel: Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, the war robe worn and dusty, stands before the darkened tent wall with his arms folded, his face at the lower-center-left of the panel, expression perfectly calm and unreadable, eyes half narrowed as if weighing a sudden gift; warm lamp light from the left glows along his jaw while half his face sinks into cold blue shadow; the embers of the brazier and a hanging fur cloak blurred behind. Leave a clean pale area at the lower-right corner of the panel for a speech balloon."
+        },
+        {
+          "pos": "bottom, wide dramatic shot",
+          "desc": "Wide dramatic shot, bottom panel: at the far left Fan Wencheng, a slender Jin strategist in his forties with a pale refined face, narrow calculating eyes and a thin mustache, wearing a dark scholar's robe over a fur collar and a black cap, steps out through the lifted tent flap into the night; at the center Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, the war robe worn and dusty, a plain dark sabre scabbard at his waist, stands beside the table rolling up the unmarked map, face at lower-center-right, eyes blazing, jaw set; at the right the recalled officers hurry in and halt with a bow; silver rain streaks slant down outside the flapping canvas, brazier glowing bright. Leave a clean pale area at the bottom-right corner for a speech balloon."
+        }
+      ],
+      "leave": "the upper-left corner and the left edge below it of panel 1, the lower-right corner of panel 2, and the bottom-right corner of panel 3",
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "bare",
+          "text": "帐外脚步急响\n金廷范文程\n深夜来访，\n盛京内乱，\n愿为内应。",
+          "size": 21,
+          "max_w": 260,
+          "align": "left",
+          "bare_box": [
+            0.0046,
+            0.0046,
+            0.1443,
+            0.1185
+          ]
+        },
+        {
+          "speaker": "范文程",
+          "style": "round",
+          "text": "盛京内乱，\n托尔恭大帅\n凶多吉少。",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-left",
+          "face": [
+            0.26,
+            0.24,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.3,
+            0.28
+          ]
+        },
+        {
+          "speaker": "王不悔",
+          "style": "round",
+          "text": "此事重大，\n容我考虑\n几日。",
+          "size": 26,
+          "max_w": 170,
+          "bare_box": [
+            0.8676,
+            0.3802,
+            0.1287,
+            0.1185
+          ]
+        },
+        {
+          "speaker": "王不悔",
+          "style": "round",
+          "text": "明日一早\n带阿巴泰来\n旅顺之战\n就此开始！",
+          "size": 26,
+          "max_w": 170,
+          "bare_box": [
+            0.8244,
+            0.8366,
+            0.1608,
+            0.1243
+          ]
+        }
+      ]
+    }
+  ]
+}

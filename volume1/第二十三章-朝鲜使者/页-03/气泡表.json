@@ -1,0 +1,82 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "三条件：开放港口、\n水师归我节制、\n王京设大宁商馆。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 260,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "王不悔",
+      "text": "三日内，我\n亲赴王京。\n此事且保密",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 300,
+      "face": [
+        239,
+        460,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          282,
+          522
+        ]
+      }
+    },
+    {
+      "speaker": "李勖",
+      "text": "三条皆可应\n只求大人\n速速发兵！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 600,
+      "face": [
+        761,
+        522,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          805,
+          583
+        ]
+      }
+    },
+    {
+      "speaker": "王不悔",
+      "text": "带上阿巴泰\n让金人知他\n还活着。",
+      "style": "bare",
+      "size": 26,
+      "max_w": 161,
+      "x": 899,
+      "y": 1368,
+      "w": 188,
+      "h": 162,
+      "align": "center"
+    }
+  ]
+}

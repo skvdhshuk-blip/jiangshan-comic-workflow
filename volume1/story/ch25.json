@@ -1,0 +1,252 @@
+{
+  "no": 25,
+  "folder": "第二十五章-金使来访",
+  "title": "金使来访",
+  "summary": "汉江码头，王不悔列炮陈船震慑金使阿巴图，押下阿巴泰，逼金军退兵五百里；暴雨将至，传令开春反攻辽东。",
+  "pages": [
+    {
+      "page": "P01",
+      "title_cn": "汉江列炮",
+      "layout_id": "SB-004",
+      "layout_name": "顶部大格开场",
+      "layout_en": "A 3-panel Chinese historical manhua comic page, 1 wide panel on top and 2 panels below (top-bottom layout), clean black ink panel borders with narrow white gutters.",
+      "setting_en": "the Han River dock in the Joseon capital on a cold overcast winter day, two red-coated cannons on the quay aimed at the grey river, ranked Korean sailors behind them, moored warships and a lone Jin envoy ship gliding in through the cold mist, grey-blue light.",
+      "setting_cn": "王京·汉江码头·冬日阴云",
+      "panels": [
+        {
+          "pos": "top, wide establishing shot",
+          "desc": "Wide establishing shot, Han River dock: on the left two red-coated cannons with dark red-bronze barrels aim at the grey river, ranked Korean naval soldiers in dark blue padded armor and black conical hats, carrying bows, spears and curved sabres behind them; at the center Abatai, a tall Jin prince-general in his forties with a narrow face, deep-set eyes and a long mustache, wearing dark blue lamellar armor and a fur-trimmed helmet, sits upright on a wooden armchair, face at center, jaw tight, eyes on the river; behind him Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, the war robe worn and dusty, a plain dark sabre scabbard at his waist, stands hands behind his back, face at upper-right-center, calm and watchful; far off a lone Jin envoy ship glides in; cold light. Leave a clean pale area at the upper-left corner for a caption."
+        },
+        {
+          "pos": "bottom left, medium shot",
+          "desc": "Medium shot on the bottom-left panel: Abatu, a proud young Jin nobleman in his late twenties with a smooth face, narrow arrogant eyes and a thin mustache, wearing a rich brocade riding robe and a black hat, leaps lightly onto the stone quay from the gangplank, one arm flung up in eager greeting, his face at the center of the panel, mouth open in a shout, eyes bright with assumed familiarity; behind him the prow of the Jin envoy ship, its dark sail and two guards in dark fur-trimmed coats; cold wind off the grey river whips his sleeves, ranked Korean naval soldiers in dark blue padded armor and black conical hats stand at attention behind. Leave a clean pale area at the lower-left corner of the panel for a speech balloon."
+        },
+        {
+          "pos": "bottom right, close two-shot",
+          "desc": "Close two-shot on the bottom-right panel: in the lower-center-left Abatai, a tall Jin prince-general in his forties with a narrow face, deep-set eyes and a long mustache, wearing dark blue lamellar armor and a fur-trimmed helmet, sits motionless on the wooden armchair, face at center-left, the corner of his mouth twitching once, eyes turned away toward the river, refusing to answer; behind him at the center-right Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, the war robe worn and dusty, a plain dark sabre scabbard at his waist, stands with hands behind his back, face at center-right, a faint knowing smile touching his mouth, eyes half closed; cold grey river light, dark shapes of sailors and a mast blurred behind. Leave a clean pale area at the bottom-right corner of the panel for a speech balloon."
+        }
+      ],
+      "leave": "the upper-left corner of panel 1, the lower-left corner of panel 2, and the bottom-right corner of panel 3",
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "汉江码头，红衣大炮\n正对江面，水师列队。\n阿巴泰端坐椅中。",
+          "size": 21,
+          "max_w": 260,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "阿巴图",
+          "style": "shout",
+          "text": "大哥！",
+          "size": 30,
+          "max_w": 160,
+          "bare_box": [
+            0.0055,
+            0.8867,
+            0.1746,
+            0.1048
+          ]
+        },
+        {
+          "speaker": "王不悔",
+          "style": "round",
+          "text": "托尔恭果然\n派他来求情\n正中我下怀",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-right",
+          "face": [
+            0.7,
+            0.8,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.74,
+            0.84
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P02",
+      "title_cn": "使臣止步",
+      "layout_id": "SB-006",
+      "layout_name": "上方双格压底",
+      "layout_en": "A 3-panel Chinese historical manhua comic page, 2 panels on top and 1 wide panel below (top-bottom layout), clean black ink panel borders with narrow white gutters.",
+      "setting_en": "on the Han River dock in the Joseon capital on a cold winter day, grey river water, a Jin envoy ship moored at the quay, cannons and ranked Korean sailors in the background, cold flat daylight, wind off the water.",
+      "setting_cn": "汉江码头·使臣上岸·剑拔弩张",
+      "panels": [
+        {
+          "pos": "top left, medium shot",
+          "desc": "Medium shot on the top-left panel: Li Huaixin, a sturdy Chinese cavalry general in his thirties with a broad weathered face, thick dark eyebrows trimmed short, solid jaw with a trimmed beard, wearing steel lamellar armor over a dark red-brown padded coat and a steel helmet with a red tassel, steps forward from the right and throws out one arm across the quay, palm flat like a gate barring the way, his face at the center-left of the panel, stern and unmoving, eyes fixed toward the right; his helmet tassel and cloak edge whip in the cold river wind; one step behind him a spear shaft and the shoulder of a Ning guard blur past; the moored Jin ship, grey water and cold overcast sky behind. Leave a clean pale area at the upper-left corner of the panel for a caption and another clean pale area along the left edge below it for a speech balloon."
+        },
+        {
+          "pos": "top right, medium close-up",
+          "desc": "Medium close-up on the top-right panel: Abatu, a proud young Jin nobleman in his late twenties with a smooth face, narrow arrogant eyes and a thin mustache, wearing a rich brocade riding robe and a black hat, stands stiffly with his fists clenched at his sides, his face at the center of the panel, cheeks flushed with suppressed anger, eyes burning, jaw clenched as he forces the words out; cold river wind lifts his hat ribbon and robe edge; behind him the Jin envoy ship and his two guards in dark fur-trimmed coats watch in silence under a grey overcast sky. Leave a clean pale area at the lower-right corner of the panel for a speech balloon."
+        },
+        {
+          "pos": "bottom, wide dramatic shot",
+          "desc": "Wide dramatic shot, bottom panel: at the center Abatai, a tall Jin prince-general in his forties with a narrow face, deep-set eyes and a long mustache, wearing dark blue lamellar armor and a fur-trimmed helmet, surges up from the armchair, one fist clenched, face at center-left, eyes blazing; at the left Abatu pales and half steps forward; at the right Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, the war robe worn and dusty, a plain dark sabre scabbard at his waist, lifts two fingers calmly, face at upper-center-right, eyes cool; two ragged Chinese soldiers of the Ning army in worn grey-brown padded jackets and cloth caps, carrying spears and sabres seize Abatai by the arms; behind them cannons, ranked Korean sailors and the grey river under leaden sky. Leave a clean pale area at the bottom-left corner for a speech balloon."
+        }
+      ],
+      "leave": "the upper-left corner and the left edge below it of panel 1, the lower-right corner of panel 2, and the bottom-left corner of panel 3",
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "阿巴图快步上岸，\n李怀信横身拦在中间。",
+          "size": 21,
+          "max_w": 260,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "李怀信",
+          "style": "round",
+          "text": "站住！金国\n使臣请止步",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-left",
+          "face": [
+            0.2,
+            0.28,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.24,
+            0.32
+          ]
+        },
+        {
+          "speaker": "阿巴图",
+          "style": "round",
+          "text": "大帅说了\n放了我大哥\n立刻撤军！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "mid-right",
+          "face": [
+            0.68,
+            0.3,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.72,
+            0.34
+          ]
+        },
+        {
+          "speaker": "阿巴泰",
+          "style": "round",
+          "text": "阿巴图！\n告诉大帅\n不必管我！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-left",
+          "face": [
+            0.22,
+            0.78,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.26,
+            0.82
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P03",
+      "title_cn": "土地姓王",
+      "layout_id": "SB-023",
+      "layout_name": "三格竖叠推进",
+      "layout_en": "A 3-panel Chinese historical manhua comic page with three panels stacked vertically from top to bottom, progressing from a wide shot to a closer shot to a dramatic close-up, clean black ink panel borders with narrow white gutters.",
+      "setting_en": "on the Han River dock in the Joseon capital as storm clouds gather in the late afternoon, leaden sky over the grey river, warships and plain banners massed along the quay, Korean sailors drilling on the shore, thunder rolling far off, cold wind rising.",
+      "setting_cn": "汉江码头·乌云压江·暴雨将至",
+      "panels": [
+        {
+          "pos": "top, wide shot",
+          "desc": "Wide shot, top panel: dark wooden warships crowd the Han River quay, red-coated cannons at the gunwales, plain dark red banners (empty cloth, no characters) snapping from every mast; on the quay Korean naval soldiers in dark blue padded armor and black conical hats, carrying bows, spears and curved sabres drill in formation; in the left foreground Abatu stares at the fleet, face at center-left, cold sweat on his temples; at the left two Ning soldiers march the captive Jin general away; at the right Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, the war robe worn and dusty, a plain dark sabre scabbard at his waist, points toward the fleet, face at upper-right-center, eyes hard and bright; storm clouds gather. Leave clean pale areas at the upper-left corner for a caption and along the left edge below it for a speech balloon."
+        },
+        {
+          "pos": "middle, dramatic horizontal close-up",
+          "desc": "Dramatic horizontal close-up in the middle panel: Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, the war robe worn and dusty, a plain dark sabre scabbard at his waist, stands at the center-left with his chin lifted and eyes blazing like lightning, his face at the center-left of the panel, lips curled in a cold, fearless smile; one heartbeat before he stood still, now his whole figure leans into the words as they leave him; wind tears at his loose hair and plain dark red banners (empty cloth, no characters) behind him; on the right edge the blurred profile of Abatu stiffens; leaden clouds and distant lightning over the grey river. Leave a clean pale area along the left edge at middle height of the panel for a speech balloon."
+        },
+        {
+          "pos": "bottom, wide stormy shot",
+          "desc": "Wide stormy shot, bottom panel: black clouds roll over the dock, slanted rain, wind whipping plain dark red banners (empty cloth, no characters) along the quay; left foreground Abatu freezes, face at lower-left-center, pupils shrunk, one hand half raised; at the center-right Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, the war robe worn and dusty, a plain dark sabre scabbard at his waist, strides toward the warships, face at lower-center-right, eyes on the river; Li Huaixin, a sturdy Chinese cavalry general in his thirties with a broad weathered face, thick dark eyebrows trimmed short, solid jaw with a trimmed beard, wearing steel lamellar armor over a dark red-brown padded coat and a steel helmet with a red tassel, hurries at his shoulder; thunder rolls. Leave a clean pale area at the bottom-right corner for a speech balloon."
+        }
+      ],
+      "leave": "the upper-left corner and the left edge below it of panel 1, the left edge at middle height of panel 2, and the bottom-right corner of panel 3",
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "王不悔指港口战船：\n退兵五百里，否则\n阿巴泰人头挂船头！",
+          "size": 21,
+          "max_w": 260,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "阿巴图",
+          "style": "round",
+          "text": "你……\n给我三日！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-left",
+          "face": [
+            0.22,
+            0.12,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.26,
+            0.16
+          ]
+        },
+        {
+          "speaker": "王不悔",
+          "style": "round",
+          "text": "辽东不是\n他们的天下\n早晚有一天\n我要让这片\n土地姓王！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "mid-left",
+          "face": [
+            0.28,
+            0.4,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.32,
+            0.44
+          ]
+        },
+        {
+          "speaker": "王不悔",
+          "style": "round",
+          "text": "传令皮岛\n勤练水师！\n明年开春\n反攻辽东！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-right",
+          "face": [
+            0.7,
+            0.78,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.74,
+            0.82
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "旅顺荒庙，\n王不悔赶来，\n与阿巴泰\n密会。",
+      "style": "bare",
+      "size": 21,
+      "max_w": 134,
+      "x": 33,
+      "y": 40,
+      "w": 156,
+      "h": 156,
+      "align": "center"
+    },
+    {
+      "speaker": "王不悔",
+      "text": "计划有变，\n明晚动手。",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 300,
+      "face": [
+        282,
+        460,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          331,
+          529
+        ]
+      }
+    },
+    {
+      "speaker": "阿巴泰",
+      "text": "好！我这就\n回去安排。",
+      "style": "bare",
+      "size": 26,
+      "max_w": 133,
+      "x": 909,
+      "y": 632,
+      "w": 155,
+      "h": 142,
+      "align": "center"
+    },
+    {
+      "speaker": "胡全",
+      "text": "王帅好\n魄力啊。",
+      "style": "bare",
+      "size": 26,
+      "max_w": 129,
+      "x": 912,
+      "y": 1360,
+      "w": 150,
+      "h": 144,
+      "align": "center"
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "王不悔",
+      "text": "金军残部，\n可在贵国\n水师船上？",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 18,
+      "face": [
+        369,
+        307,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          418,
+          368
+        ]
+      }
+    },
+    {
+      "speaker": "旁白",
+      "text": "李尚贞面露难色，\n欲言又止。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 260,
+      "x": 864,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "王不悔",
+      "text": "若肯旁观，\n王某必铭记\n若要阻拦，\n休怪无情！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 900,
+      "face": [
+        304,
+        983,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          348,
+          1044
+        ]
+      }
+    },
+    {
+      "speaker": "旁白",
+      "text": "李尚贞告辞回船。\n王不悔看透朝师两边下注，\n只要速胜，自会倒向我们。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 780,
+      "y": 1406,
+      "align": "left"
+    }
+  ]
+}

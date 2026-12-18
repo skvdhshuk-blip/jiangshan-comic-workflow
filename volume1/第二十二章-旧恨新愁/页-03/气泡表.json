@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "王不悔",
+      "text": "平反？平反又有何用？\n能让毛帅活过来吗？",
+      "style": "round",
+      "size": 26,
+      "max_w": 300,
+      "x": 764,
+      "y": 300,
+      "face": [
+        652,
+        184,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          696,
+          245
+        ]
+      }
+    },
+    {
+      "speaker": "王不悔",
+      "text": "所以我们更要把\n这支水师带好，\n替毛帅守住海疆！",
+      "style": "round",
+      "size": 26,
+      "max_w": 260,
+      "x": 816,
+      "y": 600,
+      "face": [
+        696,
+        660,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          739,
+          721
+        ]
+      }
+    },
+    {
+      "speaker": "旁白",
+      "text": "亲兵急报：朝鲜使者求见。\n王不悔神色骤冷，望向囚室。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 320,
+      "x": 24,
+      "y": 1434,
+      "align": "left"
+    },
+    {
+      "speaker": "王不悔",
+      "text": "先让他们从阿巴泰的\n囚室前走一趟，\n看看我皮岛水师的实力。",
+      "style": "round",
+      "size": 26,
+      "max_w": 330,
+      "x": 738,
+      "y": 1379,
+      "face": [
+        761,
+        1167,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          810,
+          1236
+        ]
+      }
+    }
+  ]
+}

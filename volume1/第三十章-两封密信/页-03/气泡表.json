@@ -1,0 +1,64 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "胡全不请自来，立于庙门；\n王不悔淡然试探，\n两人心照不宣。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "王不悔",
+      "text": "明晚动手，\n请先生看住\n一个人。",
+      "style": "bare",
+      "size": 26,
+      "max_w": 145,
+      "x": 30,
+      "y": 240,
+      "w": 169,
+      "h": 133,
+      "align": "center"
+    },
+    {
+      "speaker": "胡全",
+      "text": "饮食里做了\n手脚，此刻\n正在昏睡。",
+      "style": "bare",
+      "size": 26,
+      "max_w": 168,
+      "x": 874,
+      "y": 573,
+      "w": 196,
+      "h": 175,
+      "align": "center"
+    },
+    {
+      "speaker": "胡全",
+      "text": "等他醒来，\n旅顺已是\n王帅的了。",
+      "style": "bare",
+      "size": 26,
+      "max_w": 178,
+      "x": 11,
+      "y": 1234,
+      "w": 207,
+      "h": 174,
+      "align": "center"
+    }
+  ]
+}

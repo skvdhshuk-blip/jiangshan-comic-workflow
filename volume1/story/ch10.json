@@ -1,0 +1,229 @@
+{
+  "no": 10,
+  "folder": "第十章-燃眉之急",
+  "title": "燃眉之急",
+  "summary": "金廷在旅顺大造战船、暗请倭匠；王不悔定计抬木价、散流言搅乱其部署，并密令孙勇本月起事；江南商船靠岸，夜色中风暴将起。",
+  "pages": [
+    {
+      "page": "P01",
+      "title_cn": "紧急军议 · 旅顺造船",
+      "layout_id": "SB-005",
+      "layout_name": "顶部大格开场",
+      "layout_en": "A 3-panel Chinese historical manhua comic page, 1 wide panel on top and 2 panels below (top-bottom layout), clean black ink panel borders with narrow white gutters.",
+      "setting_en": "inside the shabby Ning command tent on Pi Island in early winter morning, cold grey daylight pouring through the open tent flap, warm brazier glow, a rough map table with wooden markers, tense atmosphere of an emergency council.",
+      "setting_cn": "皮岛大营中军帐·清晨·紧急军议",
+      "panels": [
+        {
+          "pos": "top, wide interior shot",
+          "desc": "Top wide panel, wide interior shot: the shabby Ning command tent on Pi Island in early winter morning, cold grey daylight pouring in through the open tent flap at the right, warm brazier glow on the left. At the head of the rough map table stands Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, war robe worn and dusty, a plain dark sabre scabbard at his waist, both palms on the table, face stern, eyes fixed on the entrance; several Ning commanders in grey-brown padded jackets and cloth caps gather around the table, turning in surprise as a lean weathered chief scout in a dusty grey-brown padded jacket and cloth cap strides in from the right, pointing urgently at the map. The table holds a hand-drawn map with plain ink lines and small wooden markers. Leave clean pale canvas at the upper-left corner for a caption."
+        },
+        {
+          "pos": "bottom left, medium close-up",
+          "desc": "Bottom-left panel, medium close-up: the lean weathered chief scout, a dusty soldier in a worn grey-brown padded jacket and cloth cap, kneels on one knee at the left-center of the panel, face at the left-center, one hand raised in urgent report while the other points back toward the tent entrance, brows tight, mouth open, road dust and sweat on his face. Warm brazier light from the right meets cold grey daylight behind him; the rough tent wall and a hanging fur cloak blur in the background. Leave clean pale tent canvas along the left edge and the lower-left corner for a speech balloon."
+        },
+        {
+          "pos": "bottom right, medium shot",
+          "desc": "Bottom-right panel, medium shot: Li Huaixin, a sturdy Chinese cavalry general in his thirties with a broad weathered face, thick dark eyebrows trimmed short, solid jaw with a trimmed beard, wearing steel lamellar armor over a dark red-brown padded coat and a steel helmet with a red tassel, stands at the left-center of the panel, face in the lower-left-center, eyes wide and brows lifted in astonishment, one hand gripping the edge of a fur cloak at his chest, leaning slightly back; beside him a stocky Ning general and two commanders frown in alarm. Cold grey light from the tent flap at the left, warm brazier glow on the right, a hanging fur cloak and stacked spears behind. Leave clean pale tent canvas at the bottom-right corner for a speech balloon."
+        }
+      ],
+      "leave": "the upper-left corner of panel 1, the left edge and lower-left corner of panel 2, and the bottom-right corner of panel 3",
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "皮岛大营，紧急军议。\n斥候统领匆匆入帐。",
+          "size": 21,
+          "max_w": 280,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "斥候统领",
+          "style": "round",
+          "text": "大人！旅顺\n密线传回\n急报：金廷\n要建战船厂！",
+          "size": 26,
+          "max_w": 170,
+          "bare_box": [
+            0.0055,
+            0.4883,
+            0.1452,
+            0.0977
+          ]
+        },
+        {
+          "speaker": "李怀信",
+          "style": "round",
+          "text": "倭国？\n金廷竟与\n倭国来往？",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-right",
+          "face": [
+            0.7,
+            0.74,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.74,
+            0.78
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P02",
+      "title_cn": "敲案定计 · 乱其船厂",
+      "layout_id": "SB-033",
+      "layout_name": "左大竖格 · 右双格",
+      "layout_en": "A 3-panel Chinese historical manhua comic page with one tall panel on the left and two panels stacked on the right, dramatic diagonal gutters, clean black ink panel borders with narrow white gutters.",
+      "setting_en": "inside the shabby Ning command tent on Pi Island in the morning, cold grey daylight at the tent flap, warm brazier glow, a rough map table covered with a hand-drawn map and wooden markers, hanging fur cloaks and stacked spears in the shadowed corners.",
+      "setting_cn": "中军帐·定计乱敌造船",
+      "panels": [
+        {
+          "pos": "left, tall panel, medium shot",
+          "desc": "Left tall panel, medium shot: inside the shabby Ning command tent in the morning, Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, war robe worn and dusty, a plain dark sabre scabbard at his waist, stands at the head of the rough map table in the center-left, face in the upper-center of the panel, one fist rapping the tabletop while the other hand presses on a hand-drawn map marked only with plain ink lines and wooden markers, eyes sharp and commanding; several Ning commanders in grey-brown padded jackets and cloth caps lean over the table, some frowning in doubt, others clenching their fists. Warm brazier glow from the left, cold grey daylight at the tent flap on the right, hanging fur cloaks and stacked spears in the shadows. Leave clean pale canvas at the upper-left corner for a caption."
+        },
+        {
+          "pos": "top right, medium shot",
+          "desc": "Top-right panel, medium shot: Sun Debiao, a stocky Ning general in his thirties with a square face and a short beard, wearing grey iron armor and a steel helmet, sits at the left-center of the panel, face in the upper-left-center, leaning forward with a worried frown, one hand spread on the map as he asks a question. Behind him a commander in a grey-brown padded jacket listens with folded arms, rough timber tent wall and a hanging fur cloak between patches of cold daylight and warm brazier glow. Leave clean pale tent canvas at the upper-right corner for a speech balloon."
+        },
+        {
+          "pos": "bottom right, close-up",
+          "desc": "Bottom-right panel, close-up: Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, war robe worn and dusty, a plain dark sabre scabbard at his waist, leans over the map table at the left-center of the panel, face in the lower-left-center, eyes fierce and cold, jaw set, one finger stabbing down at a spot on the map while the warm brazier light from below makes his gaze burn. Behind him blurred tent poles and the dark silhouettes of listening commanders. Leave clean pale tent canvas at the lower-right corner for a speech balloon."
+        }
+      ],
+      "leave": "the upper-left corner of panel 1, the upper-right corner of panel 2, and the lower-right and bottom-right corners of panel 3",
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "帐内众将议论纷纷：\n有人主战，有人主守。\n王不悔敲案而定。",
+          "size": 21,
+          "max_w": 280,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "孙德彪",
+          "style": "round",
+          "text": "那我们\n如何应对？",
+          "size": 26,
+          "max_w": 170,
+          "bare_box": [
+            0.8212,
+            0.0042,
+            0.1788,
+            0.1061
+          ]
+        },
+        {
+          "speaker": "王不悔",
+          "style": "round",
+          "text": "要在旅顺\n造战船，\n就让他们\n造不成！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-right",
+          "face": [
+            0.7,
+            0.64,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.74,
+            0.68
+          ]
+        },
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "暗中抬价收木料，\n散播流言乱其部署，\n再策反工匠头目。",
+          "size": 21,
+          "max_w": 280,
+          "slot": "bottom-right",
+          "align": "left"
+        }
+      ]
+    },
+    {
+      "page": "P03",
+      "title_cn": "商船靠岸 · 密令复州",
+      "layout_id": "SB-050",
+      "layout_name": "三格竖叠推进",
+      "layout_en": "A 3-panel Chinese historical manhua comic page with three panels stacked vertically from top to bottom, progressing from a wide interior shot to a closer medium shot to a dramatic exterior night shot, clean black ink panel borders with narrow white gutters.",
+      "setting_en": "inside the shabby Ning command tent on Pi Island at dusk, then lamplight over a writing desk, and finally the dark sea outside the camp at night, dotted with tiny fishing-boat lanterns under a cold moon, camp lights glowing.",
+      "setting_cn": "中军帐·傍晚→帐中写信·夜色海面",
+      "panels": [
+        {
+          "pos": "top, wide interior shot",
+          "desc": "Top wide panel: inside the shabby Ning command tent at dusk, warm lamp glow against blue evening. On the left Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, war robe worn and dusty, a plain dark sabre scabbard at his waist, rises from the map table, eyes bright, one hand raised in command; beside him Li Huaixin, a sturdy Chinese cavalry general in his thirties with a broad weathered face, thick dark eyebrows trimmed short, solid jaw with a trimmed beard, wearing steel lamellar armor over a dark red-brown padded coat and a steel helmet with a red tassel, lifts his head eagerly; at the right a dust-stained guard in a grey-brown padded jacket bows at the tent entrance in urgent report. Maps lie across the table, fur cloaks and spears along the canvas walls. Leave clean pale canvas at the upper-left corner for a caption."
+        },
+        {
+          "pos": "middle, medium shot",
+          "desc": "Middle panel: inside the lamp-lit tent, Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, war robe worn and dusty, a plain dark sabre scabbard at his waist, leans over the map table at the right-center, face in the same area, one hand gesturing toward the tent entrance, giving orders with calm urgency; on the left Li Huaixin, a sturdy Chinese cavalry general in his thirties with a broad weathered face, thick dark eyebrows trimmed short, solid jaw with a trimmed beard, wearing steel lamellar armor over a dark red-brown padded coat and a steel helmet with a red tassel, listens and cups his fist in salute. The oil lamp casts warm light over both faces, maps between them, dark canvas behind. Leave clean pale lamp-lit canvas at the mid-right of the panel for a speech balloon."
+        },
+        {
+          "pos": "bottom, dramatic night exterior",
+          "desc": "Bottom wide panel, dramatic night exterior: seen from behind and slightly above, Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, war robe worn and dusty, a plain dark sabre scabbard at his waist, stands at the tent entrance on a low rise in the lower-left foreground, head half turned so his face shows in profile in the left area, watching a small fast skiff with a single lantern slip across the dark water toward the distant dark mainland. Behind him the camp tents glow with warm lanterns; across the dark sea dozens of tiny fishing-boat lanterns flicker under a cold moon, thin clouds gathering on the horizon. A storm is quietly gathering. Leave clean pale dark ground at the lower-left corner for a speech balloon and clean pale dark water at the bottom-right corner for a caption."
+        }
+      ],
+      "leave": "the upper-left corner of panel 1, the mid-right of panel 2, and the lower-left and bottom-right corners of panel 3",
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "正议间，亲兵来报——\n江南商船靠岸了！",
+          "size": 21,
+          "max_w": 280,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "王不悔",
+          "style": "round",
+          "text": "先卸西营，\n李兄亲自\n去验收。",
+          "size": 26,
+          "max_w": 170,
+          "slot": "mid-right",
+          "face": [
+            0.66,
+            0.36,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.7,
+            0.4
+          ]
+        },
+        {
+          "speaker": "王不悔",
+          "style": "round",
+          "text": "火速送往\n复州孙勇。\n时机已到，\n就在这个月",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-left",
+          "face": [
+            0.24,
+            0.78,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.28,
+            0.82
+          ]
+        },
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "夜色渐深，渔火点点；\n更大的风暴正在酝酿……",
+          "size": 21,
+          "max_w": 280,
+          "slot": "bottom-right",
+          "align": "left"
+        }
+      ]
+    }
+  ]
+}

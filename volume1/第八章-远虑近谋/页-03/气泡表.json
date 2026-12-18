@@ -1,0 +1,59 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "夜渐深，移入隐蔽渔屋。\n墙上辽东舆图钉满标记。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 280,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "王不悔",
+      "text": "渔商乡绅\n织成巨网，\n时机一至，\n便是绞索！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 600,
+      "face": [
+        718,
+        552,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          761,
+          614
+        ]
+      }
+    },
+    {
+      "speaker": "旁白",
+      "text": "屋外海浪拍打礁石。\n渔村看似平静，\n一场改变辽东的大棋，\n已悄然落子。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 280,
+      "x": 24,
+      "y": 1378,
+      "align": "left"
+    }
+  ]
+}

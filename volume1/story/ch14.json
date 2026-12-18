@@ -1,0 +1,265 @@
+{
+  "no": 14,
+  "folder": "第十四章-棋子与棋手",
+  "title": "棋子与棋手",
+  "summary": "洪泰猷读密信后放皮岛商船入港；金骑骤至，他急令清港送船。皮岛西营，王不悔判定金军需一月集结，趁机布下水上杀局。",
+  "pages": [
+    {
+      "page": "P01",
+      "title_cn": "义州密函 · 商船入港",
+      "layout_id": "SB-033",
+      "layout_name": "左右对峙",
+      "layout_en": "A 3-panel Chinese historical manhua comic page with one tall panel on the left and two panels stacked on the right, dramatic diagonal gutters, clean black ink panel borders with narrow white gutters; the left panel is wide and tall, the two right panels are similar in size.",
+      "setting_en": "inside the office of the defence magistrate in Uiju, winter daylight through latticed paper windows, a plain desk with scrolls, a brush stand and a letter, cold grey light and a dim brazier, uneasy quiet.",
+      "setting_cn": "义州·防御使衙署·冬日",
+      "panels": [
+        {
+          "pos": "left, tall panel, medium shot",
+          "desc": "Inside the office of the defence magistrate in Uiju, pale winter light filters through latticed paper windows, and a plain wooden desk holds an open letter, scrolls, a brush stand and a dimly glowing brazier; seated behind the desk at the upper-left-center of the panel, Hong Tae-hyu, a worried Korean magistrate in his fifties, thin face with a wispy beard, wearing a dark green Korean official's robe and a black winged official hat, reads the secret letter with a changed expression, his brow furrowed and lips pressed tight; beside him at the right of the desk Jeong Bong-il, a careful Korean clerk in his forties with a thin face and small eyes, wearing a grey-green Korean official's robe and a black cap, bends forward holding a letter case; cold window light on their tense faces, warm brazier glow below. Leave clean pale wall at the upper-left corner and the left-middle of the panel for a caption and a speech balloon."
+        },
+        {
+          "pos": "top right, medium shot",
+          "desc": "In the top-right panel Jeong Bong-il, a careful Korean clerk in his forties with a thin face and small eyes, wearing a grey-green Korean official's robe and a black cap, hurries in at the lower-left-center of the panel, slightly out of breath, one hand raised toward the door behind him, his face anxious; a latticed paper window behind him shows the cold grey sky and a corner of the harbour; the edge of the desk with a scattered scroll at the far right; pale winter daylight from the left, a hint of brazier glow. Leave clean pale wall at the middle-right edge of the panel for a speech balloon."
+        },
+        {
+          "pos": "bottom right, medium shot",
+          "desc": "In the lower-right panel Hong Tae-hyu, a worried Korean magistrate in his fifties, thin face with a wispy beard, wearing a dark green Korean official's robe and a black winged official hat, stands at the upper-left-center of the panel and exchanges a knowing glance with Jeong Bong-il, a careful Korean clerk in his forties with a thin face and small eyes, wearing a grey-green Korean official's robe and a black cap, who stands at his shoulder; Hong raises one palm in a calm, firm gesture of decision; behind them the latticed window frames the grey river and moored ships; cold daylight on their faces, dim warm brazier light below. Leave clean pale wall at the middle-right of the panel for a speech balloon."
+        }
+      ],
+      "leave": "the upper-left corner and left-middle of panel 1, the middle-right edge of panel 2, and the middle-right of panel 3",
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "洪泰猷新任义州防御使，\n如坐火山口。\n崔鸣吉来信：\n金廷已调兵，义州严防，\n不得私通皮岛。",
+          "size": 21,
+          "max_w": 280,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "洪泰猷",
+          "style": "round",
+          "text": "说得轻巧。",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-left",
+          "face": [
+            0.2,
+            0.25,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.24,
+            0.29
+          ]
+        },
+        {
+          "speaker": "郑奉日",
+          "style": "round",
+          "text": "金州商船\n求入港修整",
+          "size": 26,
+          "max_w": 170,
+          "slot": "mid-right",
+          "face": [
+            0.7,
+            0.38,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.74,
+            0.42
+          ]
+        },
+        {
+          "speaker": "洪泰猷",
+          "style": "round",
+          "text": "让他们进港\n不许生事。",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-right",
+          "face": [
+            0.7,
+            0.6,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.74,
+            0.64
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P02",
+      "title_cn": "江畔忆旧 · 清港应变",
+      "layout_id": "SB-004",
+      "layout_name": "顶部大格开场",
+      "layout_en": "A 3-panel Chinese historical manhua comic page, 1 wide panel on top and 2 panels below (top-bottom layout), clean black ink panel borders with narrow white gutters.",
+      "setting_en": "the magistrate's office and window overlooking the Yalu river in Uiju, cold grey winter afternoon light, a faded memory of Ming warships crossing the river thirty years ago, then the harbour of Uiju in hurried commotion at dusk.",
+      "setting_cn": "义州·窗前江面·暮色清港",
+      "panels": [
+        {
+          "pos": "top, wide shot blending past and present",
+          "desc": "A wide panel blending past and present: on the right side of the panel Hong Tae-hyu, a worried Korean magistrate in his fifties, thin face with a wispy beard, wearing a dark green Korean official's robe and a black winged official hat, stands alone at a latticed window, one hand on the wooden frame, gazing out at the icy grey river below, his face weary and deep in thought; in the cold mist at the upper-left of the panel a faded memory takes shape: thirty years ago, a fleet of Ming warships crossed the Yalu river under plain weathered banners (empty cloth with no characters, no symbols, no patterns, no emblems), armored Ming soldiers cheering on the bank and a small boy in plain clothes watching from the reeds; snow-dusted roofs and the river surface fade into the memory; pale cold winter light from the left, quiet somber mood. Leave clean pale sky and mist at the upper-left corner and the upper-right corner of the panel for a caption and a speech balloon."
+        },
+        {
+          "pos": "bottom left, medium shot",
+          "desc": "In the bottom-left panel a breathless Korean messenger in a dark blue padded coat and black cap bursts in at the upper-center of the panel, one hand braced on the door frame, the other pointing urgently back toward the road, his face alarmed and sweating; behind him the door stands open to a cold grey courtyard and the dusk-lit roofs of Uiju; the edge of the desk and a falling scroll in the foreground; cold daylight from the doorway, warm brazier glow from the left. Leave clean pale wall at the lower-left corner of the panel for a speech balloon."
+        },
+        {
+          "pos": "bottom right, medium-wide shot",
+          "desc": "In the bottom-right panel, on the stone quay of Uiju harbour at dusk, Hong Tae-hyu, a worried Korean magistrate in his fifties, thin face with a wispy beard, wearing a dark green Korean official's robe and a black winged official hat, stands at the lower-center of the panel, one arm raised in command, calm and deliberate; Korean guards in dark blue padded armor and black conical hats hurry along the docks, driving off suspicious boats, while a merchant junk at the right hoists its sails and slides toward the river mouth; the grey walls of Uiju, cold grey water and thin evening mist behind, lanterns and hearth smoke glowing warm orange against the blue dusk. Leave clean dark river mist at the lower-right corner of the panel for a speech balloon."
+        }
+      ],
+      "leave": "the upper-left and upper-right corners of panel 1, the lower-left corner of panel 2, and the lower-right corner of panel 3",
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "三十年前，毛帅渡江\n助朝鲜抗倭；\n如今李倧左右摇摆，\n朝臣分作两派。",
+          "size": 21,
+          "max_w": 260,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "洪泰猷",
+          "style": "round",
+          "text": "这盘棋\n该怎么下？",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-right",
+          "face": [
+            0.68,
+            0.16,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.72,
+            0.2
+          ]
+        },
+        {
+          "speaker": "亲信",
+          "style": "round",
+          "text": "金廷骑兵\n正往义州来",
+          "size": 26,
+          "max_w": 170,
+          "bare_box": [
+            0.0294,
+            0.8519,
+            0.1452,
+            0.0846
+          ]
+        },
+        {
+          "speaker": "洪泰猷",
+          "style": "round",
+          "text": "清港！赶走\n可疑船只\n商船半时辰\n离港",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-right",
+          "face": [
+            0.7,
+            0.78,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.74,
+            0.82
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P03",
+      "title_cn": "一月之机 · 暗布杀局",
+      "layout_id": "SB-027",
+      "layout_name": "动作分解",
+      "layout_en": "A 3-panel Chinese historical manhua comic page, 2 panels on top and 1 wide panel below (top-bottom layout), clean black ink panel borders with narrow white gutters.",
+      "setting_en": "inside the Western Camp hall on Pi Island in winter daylight, cold grey light through paper windows, a charcoal brazier glowing warm, a sea chart spread on a rough table, then night falling over the cold sea outside.",
+      "setting_cn": "皮岛西营·议事厅·地图前·夜色",
+      "panels": [
+        {
+          "pos": "top left, medium shot",
+          "desc": "Inside the Western Camp hall on Pi Island, Li Huaixin, a sturdy Chinese cavalry general in his thirties with a broad weathered face, thick dark eyebrows trimmed short, solid jaw with a trimmed beard, wearing steel lamellar armor over a dark red-brown padded coat and a steel helmet with a red tassel, leans forward at the center of the panel, lowering his voice as he reports, one hand half raised; behind him at the right edge Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, a plain dark sabre scabbard at his waist, sits behind the table listening with narrowed eyes; cold grey winter light from the paper windows, a brazier glowing warm. Leave clean pale wall at the upper-left and left-middle of the panel for a speech balloon."
+        },
+        {
+          "pos": "top right, medium shot",
+          "desc": "In the top-right panel Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, a plain dark sabre scabbard at his waist, leans forward at the lower-center of the panel, both hands braced on the table edge, a sudden gleam of resolve in his eyes and a faint sharp smile; behind him Li Huaixin, a sturdy Chinese cavalry general in his thirties with a broad weathered face, thick dark eyebrows trimmed short, solid jaw with a trimmed beard, wearing steel lamellar armor over a dark red-brown padded coat and a steel helmet with a red tassel, watches quietly; cold white daylight from the paper window falls across his face, the brazier casts warm light from below. Leave clean pale wall at the middle-right edge of the panel for a speech balloon."
+        },
+        {
+          "pos": "bottom, wide night shot",
+          "desc": "A wide night panel: a rough table in the Western Camp hall, a large sea chart under an oil lamp's glow; at the left-center of the panel Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, a plain dark sabre scabbard at his waist, leans over the chart drawing a bold circle with a brush between two islands, eyes cold and a faint smile; beside him at the right Li Huaixin, a sturdy Chinese cavalry general in his thirties with a broad weathered face, thick dark eyebrows trimmed short, solid jaw with a trimmed beard, wearing steel lamellar armor over a dark red-brown padded coat and a steel helmet with a red tassel, stares at the circle wide-eyed; beyond the window the night sea heaves black in rising wind, the lamp flickering; cold blue night. Leave clean dark areas at the lower-left and lower-right for a speech balloon and a caption."
+        }
+      ],
+      "leave": "the upper-left and left-middle of panel 1, the middle-right edge of panel 2, and the lower-left and lower-right corners of panel 3",
+      "bubbles": [
+        {
+          "speaker": "李怀信",
+          "style": "round",
+          "text": "义州消息\n金廷已调兵\n至少需一月",
+          "size": 26,
+          "max_w": 170,
+          "bare_box": [
+            0.0111,
+            0.0225,
+            0.1774,
+            0.1283
+          ]
+        },
+        {
+          "speaker": "王不悔",
+          "style": "round",
+          "text": "好！\n这一月便是\n我们的机会",
+          "size": 26,
+          "max_w": 170,
+          "slot": "mid-right",
+          "face": [
+            0.72,
+            0.36,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.76,
+            0.4
+          ]
+        },
+        {
+          "speaker": "王不悔",
+          "style": "round",
+          "text": "操练水师\n此处布下\n绊马索\n铁蒺藜！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-left",
+          "face": [
+            0.21,
+            0.66,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.25,
+            0.7
+          ]
+        },
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "夜色渐浓，海风呼啸。\n这片波谲云诡的海域上，\n谁为棋手？谁为棋子？",
+          "size": 21,
+          "max_w": 280,
+          "slot": "bottom-right",
+          "align": "left"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "锦袍老者入帐，\n自称登州商人\n胡全，目光\n炯炯。",
+      "style": "bare",
+      "size": 21,
+      "max_w": 171,
+      "x": 15,
+      "y": 27,
+      "w": 199,
+      "h": 151,
+      "align": "center"
+    },
+    {
+      "speaker": "胡全",
+      "text": "在下登州\n商人胡全，\n见过王帅。",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 300,
+      "face": [
+        239,
+        368,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          288,
+          437
+        ]
+      }
+    },
+    {
+      "speaker": "胡全",
+      "text": "些许丝绸、\n粮食，还有\n火药。",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 900,
+      "face": [
+        304,
+        952,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          353,
+          1021
+        ]
+      }
+    },
+    {
+      "speaker": "王不悔",
+      "text": "好胆量。\n乱世卖火药\n可要掂量。",
+      "style": "bare",
+      "size": 26,
+      "max_w": 153,
+      "x": 902,
+      "y": 1335,
+      "w": 178,
+      "h": 164,
+      "align": "center"
+    }
+  ]
+}

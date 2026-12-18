@@ -1,0 +1,254 @@
+{
+  "no": 27,
+  "folder": "第二十七章-说服阿巴泰",
+  "title": "说服阿巴泰",
+  "summary": "王不悔提审阿巴泰，以弃子之困与王侯之许动其心；盛京急报、洪台吉回师逼其归顺，二人密约三日后夜袭旅顺，外海商船已悄然逼近。",
+  "pages": [
+    {
+      "page": "P01",
+      "title_cn": "大牢提人 · 帐中奉茶",
+      "layout_id": "SB-033",
+      "layout_name": "左右对峙",
+      "layout_en": "A 3-panel Chinese historical manhua comic page with one tall panel on the left and two panels stacked on the right, dramatic diagonal gutters, clean black ink panel borders with narrow white gutters.",
+      "setting_en": "Dawn inside the damp stone prison of the Dongjiang garrison, dim torchlight on wet walls; then the shabby Ning command tent, warm lamp glow, a rough wooden table with teapot and cups, cold grey winter light at the tent flap.",
+      "setting_cn": "东江镇大牢 → 中军大帐 · 清晨",
+      "panels": [
+        {
+          "pos": "left, tall panel, medium-wide shot",
+          "desc": "Inside the gloomy damp stone dungeon of the Dongjiang garrison, a cold torch-lit cell: in the right half of the panel Abatai, a tall Jin prince-general in his forties with a narrow face, deep-set eyes and a long mustache, wearing dark blue lamellar armor and a fur-trimmed helmet, sits upright on a pile of straw in the corner, his armor dusty and battered, a ragged prisoner's robe thrown over his shoulders, chin lifted, eyes proud and cold; on the left a jailer in a worn grey tunic and cloth cap unlocks the iron-barred cell door with a heavy key, a torch in his other hand casting orange light across the wet stone walls; the door swings open and Abatai slowly rises with a faint cold smile. Dust in the air, deep shadows. Leave a clean dark patch at the top-left corner and a clean dark area at the upper-left of the panel for a caption and a speech balloon."
+        },
+        {
+          "pos": "top right, medium shot",
+          "desc": "Inside the shabby Ning command tent, warm lamplight against cold winter air: on the left-center of the panel Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, a plain dark sabre scabbard at his waist, sits behind a rough wooden table, calmly lifting a dark clay teapot and pouring steaming tea into a small cup while his free hand makes a quiet gesture of dismissal toward the tent flap; the charcoal brazier glows at the table edge, maps and a tea tray lie on the wood, a fur cloak hangs behind. Leave a clean pale lamp-lit area at the lower-right of the panel for a speech balloon."
+        },
+        {
+          "pos": "bottom right, close-up",
+          "desc": "Close two-shot across the rough wooden table: on the right-center of the panel Abatai, a tall Jin prince-general in his forties with a narrow face, deep-set eyes and a long mustache, wearing dark blue lamellar armor and a fur-trimmed helmet, his armor dusty and battered, a ragged prisoner's robe over his shoulders, sits holding the small tea cup with both hands without drinking, eyes narrowed and guarded, cold pride warring with unease, his face in the middle-right area of the panel; in the lower-left foreground the blurred sleeve and hand of Wang Buhui rest beside the teapot, steam rising; warm lamp light from the left, tent wall and hanging fur cloak in shadow behind. Leave a clean dark area at the lower-right of the panel for a speech balloon."
+        }
+      ],
+      "leave": "the top-left corner and upper-left of panel 1, the lower-right of panel 2, and the lower-right of panel 3",
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "东江镇大牢阴暗潮湿。\n金将阿巴泰被俘已久，\n衣衫褴褛仍傲然端坐。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "狱卒",
+          "style": "round",
+          "text": "大人，\n王帅要见你",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-left",
+          "face": [
+            0.13,
+            0.36,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.175,
+            0.405
+          ]
+        },
+        {
+          "speaker": "王不悔",
+          "style": "round",
+          "text": "阿将军，\n这大半年\n受苦了。",
+          "size": 26,
+          "max_w": 170,
+          "bare_box": [
+            0.8235,
+            0.3984,
+            0.159,
+            0.0866
+          ]
+        },
+        {
+          "speaker": "阿巴泰",
+          "style": "round",
+          "text": "王帅客气，\n有话直说。",
+          "size": 26,
+          "max_w": 170,
+          "bare_box": [
+            0.8153,
+            0.875,
+            0.1654,
+            0.0938
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P02",
+      "title_cn": "弃子之论 · 饮茶定盟",
+      "layout_id": "SB-004",
+      "layout_name": "顶部大格开场",
+      "layout_en": "A 3-panel Chinese historical manhua comic page, 1 wide panel on top and 2 panels below (top-bottom layout), clean black ink panel borders with narrow white gutters.",
+      "setting_en": "Inside the shabby Ning command tent in the morning, warm lamp and brazier glow against cold grey daylight seeping through the tent flap, a rough wooden table with maps, teapot and two cups, hanging fur cloak and stacked weapons in shadow.",
+      "setting_cn": "清晨·皮岛中军大帐·案前对谈",
+      "panels": [
+        {
+          "pos": "top, wide establishing shot",
+          "desc": "Inside the shabby Ning command tent, a wide shot across the rough wooden table: on the left Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, a plain dark sabre scabbard at his waist, leans forward over the maps, one hand pressed on the table, eyes burning with conviction as he speaks; on the right Abatai, a tall Jin prince-general in his forties with a narrow face, deep-set eyes and a long mustache, wearing dark blue lamellar armor and a fur-trimmed helmet, his armor dusty and battered, sits stiffly with a tea cup in his hand, the tea trembling and rippling at the rim; the charcoal brazier glows between them, cold grey daylight at the tent flap behind, long shadows. Leave a clean pale lamp-lit area at the top-left corner and at the upper-left of the panel for a caption and a speech balloon."
+        },
+        {
+          "pos": "bottom left, close-up",
+          "desc": "Close shot inside the tent: on the right-center of the panel Abatai, a tall Jin prince-general in his forties with a narrow face, deep-set eyes and a long mustache, wearing dark blue lamellar armor and a fur-trimmed helmet, his armor dusty and battered, a ragged prisoner's robe over his shoulders, sits with eyes closed for a long silent moment, then throws back his head and drains the tea cup in one gulp, sets the empty cup down hard on the table, brows locked, jaw tight; in the left foreground the blurred edge of Wang Buhui's shoulder and the steaming teapot; warm brazier glow from below, cold grey light behind. Leave a clean dark area at the lower-left of the panel for a speech balloon."
+        },
+        {
+          "pos": "bottom right, close-up",
+          "desc": "Close-up inside the tent: on the lower-center-right of the panel Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, a plain dark sabre scabbard at his waist, leans in close over the table, one hand pointing firmly at the maps, voice lowered, eyes sharp and unwavering; on the left edge the blurred armored shoulder of Abatai in the foreground; warm lamp glow on his face, deep blue shadows of the tent behind. Leave a clean pale area at the lower-right corner of the panel for a speech balloon."
+        }
+      ],
+      "leave": "the top-left corner and upper-left of panel 1, the lower-left of panel 2, and the lower-right corner of panel 3",
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "bare",
+          "text": "王不悔立军令状\n家眷留岛为质，\n破城团聚；金廷\n易主，可位列\n王侯。",
+          "size": 21,
+          "max_w": 300,
+          "align": "left",
+          "bare_box": [
+            0.0018,
+            0.0078,
+            0.1627,
+            0.1107
+          ]
+        },
+        {
+          "speaker": "王不悔",
+          "style": "round",
+          "text": "你的旧部，\n已成弃子。\n会怎么想？",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-left",
+          "face": [
+            0.2,
+            0.24,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.24,
+            0.28
+          ]
+        },
+        {
+          "speaker": "阿巴泰",
+          "style": "round",
+          "text": "想让我回去\n策反旅顺？\n痴人说梦！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-left",
+          "face": [
+            0.26,
+            0.6,
+            0.1,
+            0.1
+          ],
+          "tail_to": [
+            0.31,
+            0.65
+          ]
+        },
+        {
+          "speaker": "王不悔",
+          "style": "round",
+          "text": "三日后，\n送你回旅顺\n依计行事。",
+          "size": 26,
+          "max_w": 170,
+          "bare_box": [
+            0.8382,
+            0.8652,
+            0.1581,
+            0.1191
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P03",
+      "title_cn": "急报惊帐 · 密信暗局",
+      "layout_id": "SB-001",
+      "layout_name": "四格 2×2",
+      "layout_en": "A 4-panel Chinese historical manhua comic page in a 2×2 grid, clean black ink panel borders with narrow white gutters.",
+      "setting_en": "Inside the shabby Ning command tent in the morning, cold grey daylight and brazier glow; and far out on the misty grey winter sea off Pi Island, a lone merchant ship drifting quietly through the dusk fog.",
+      "setting_cn": "中军大帐 → 皮岛外海 · 晨至黄昏",
+      "panels": [
+        {
+          "pos": "top left, medium shot",
+          "desc": "Inside the shabby Ning command tent: on the right-center of the panel Li Huaixin, a sturdy Chinese cavalry general in his thirties with a broad weathered face, thick dark eyebrows trimmed short, solid jaw with a trimmed beard, wearing steel lamellar armor over a dark red-brown padded coat and a steel helmet with a red tassel, strides in through the tent flap, one hand clutching a folded report, face grave and breathless, mouth open in urgent report; at the left edge the blurred back of Wang Buhui's shoulder behind the table; cold grey morning light spills through the flap, the brazier glows orange, maps lie on the table. Leave a clean pale area at the top-left corner of the panel for a caption."
+        },
+        {
+          "pos": "top right, medium shot",
+          "desc": "Inside the tent: in the right-center of the panel Abatai, a tall Jin prince-general in his forties with a narrow face, deep-set eyes and a long mustache, wearing dark blue lamellar armor and a fur-trimmed helmet, his armor dusty and battered, a ragged prisoner's robe slipping from his shoulders, springs to his feet from his seat, one hand braced on the table, eyes wide in alarm and disbelief; on the left edge the blurred shoulder of Li Huaixin; the empty tea cup rattling on the table, brazier flames flaring, cold grey light behind. Leave a clean pale area at the lower-right of the panel for a speech balloon."
+        },
+        {
+          "pos": "bottom left, medium shot",
+          "desc": "Inside the tent: in the center of the panel Abatai, a tall Jin prince-general in his forties with a narrow face, deep-set eyes and a long mustache, wearing dark blue lamellar armor and a fur-trimmed helmet, his armor dusty and battered, stands straight and cups both hands in a deep solemn bow toward the left, jaw set, eyes resolute; on the right edge Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, a plain dark sabre scabbard at his waist, rises from behind the table with a look of triumph and relief, one hand raised; brazier glow, tent wall and hanging cloak behind. Leave a clean pale area at the lower-left of the panel for a speech balloon."
+        },
+        {
+          "pos": "bottom right, medium shot",
+          "desc": "Dusk on the misty grey winter sea off Pi Island: inside the dim wooden cabin of a lone merchant ship, on the lower-center-right of the panel Hu Quan, a vigorous old merchant in his late fifties with a short grey beard, bright piercing eyes and a composed smile, wearing a rich dark brocade robe and a plain black merchant's cap, sits at a small table lit by a swinging oil lamp, slowly unfolding a letter with a red wax seal, his eyes glinting with amusement; through the small cabin window behind him the dark mast of the merchant ship and cold sea fog near a distant rocky shore; deep shadows. Leave a clean pale lamplit area at the lower-right corner of the panel for a speech balloon."
+        }
+      ],
+      "leave": "the top-left corner of panel 1, the lower-right of panel 2, the lower-left of panel 3, and the lower-right corner of panel 4",
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "李怀信急报：\n盛京大半陷落，\n洪台吉已回师广宁！",
+          "size": 21,
+          "max_w": 260,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "阿巴泰",
+          "style": "round",
+          "text": "洪台吉\n回师？！",
+          "size": 26,
+          "max_w": 170,
+          "bare_box": [
+            0.8309,
+            0.3757,
+            0.1664,
+            0.1204
+          ]
+        },
+        {
+          "speaker": "阿巴泰",
+          "style": "round",
+          "text": "我信你。\n请王帅下令\n我即回旅顺",
+          "size": 26,
+          "max_w": 170,
+          "bare_box": [
+            0.0018,
+            0.8307,
+            0.1599,
+            0.1393
+          ]
+        },
+        {
+          "speaker": "胡全",
+          "style": "round",
+          "text": "范大人啊\n范大人，\n你也来了。",
+          "size": 26,
+          "max_w": 170,
+          "bare_box": [
+            0.8244,
+            0.8652,
+            0.1719,
+            0.1302
+          ]
+        }
+      ]
+    }
+  ]
+}

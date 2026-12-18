@@ -1,0 +1,84 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "李怀信急匆匆\n赶到船场，\n带来义州急报。",
+      "style": "bare",
+      "size": 21,
+      "max_w": 171,
+      "x": 17,
+      "y": 88,
+      "w": 199,
+      "h": 161,
+      "align": "center"
+    },
+    {
+      "speaker": "李怀信",
+      "text": "大人！\n金廷骑兵\n已到义州！",
+      "style": "bare",
+      "size": 26,
+      "max_w": 205,
+      "x": 814,
+      "y": 33,
+      "w": 239,
+      "h": 155,
+      "align": "center"
+    },
+    {
+      "speaker": "王不悔",
+      "text": "洪泰猷\n赶走可疑船\n倒是个\n明白人。",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 600,
+      "face": [
+        217,
+        552,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          261,
+          614
+        ]
+      }
+    },
+    {
+      "speaker": "王不悔",
+      "text": "金廷大军，\n不会那么快\n到皮岛。",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 1379,
+      "face": [
+        870,
+        1167,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          913,
+          1228
+        ]
+      }
+    }
+  ]
+}

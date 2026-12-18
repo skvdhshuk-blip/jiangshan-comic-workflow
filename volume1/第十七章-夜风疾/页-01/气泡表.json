@@ -1,0 +1,82 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "阿哈玛道出关键：\n阿巴泰最大的弱点，\n不在能力，而在身份。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 260,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "阿哈玛",
+      "text": "洪台吉不会\n全力助他，\n多铎更会\n借故迟缓。",
+      "style": "bare",
+      "size": 21,
+      "max_w": 129,
+      "x": 0,
+      "y": 658,
+      "w": 150,
+      "h": 140,
+      "align": "center"
+    },
+    {
+      "speaker": "王不悔",
+      "text": "妙！此乃\n破局之机。\n快备纸笔，\n我要写信。",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 900,
+      "face": [
+        261,
+        921,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          304,
+          983
+        ]
+      }
+    },
+    {
+      "speaker": "王不悔",
+      "text": "给努尔夏。\n金廷内裂，\n再添把火！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 1379,
+      "face": [
+        870,
+        1228,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          919,
+          1297
+        ]
+      }
+    }
+  ]
+}

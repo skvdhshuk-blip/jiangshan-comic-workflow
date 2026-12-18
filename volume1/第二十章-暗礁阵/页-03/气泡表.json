@@ -1,0 +1,70 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "火箭破空，落在金军最乱处。\n战船如游鱼穿梭礁石之间。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 320,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "李怀信",
+      "text": "大人！金州方向\n又来了一支船队！",
+      "style": "round",
+      "size": 26,
+      "max_w": 250,
+      "x": 816,
+      "y": 300,
+      "face": [
+        707,
+        430,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          750,
+          491
+        ]
+      }
+    },
+    {
+      "speaker": "王不悔",
+      "text": "传令——主攻旗舰！\n让阿巴泰看看，\n什么叫真正的水战之道！",
+      "style": "round",
+      "size": 26,
+      "max_w": 330,
+      "x": 738,
+      "y": 900,
+      "face": [
+        631,
+        967,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          680,
+          1036
+        ]
+      }
+    }
+  ]
+}

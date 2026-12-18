@@ -1,0 +1,82 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "李怀信",
+      "text": "义州消息\n金廷已调兵\n至少需一月",
+      "style": "bare",
+      "size": 26,
+      "max_w": 165,
+      "x": 12,
+      "y": 35,
+      "w": 193,
+      "h": 197,
+      "align": "center"
+    },
+    {
+      "speaker": "王不悔",
+      "text": "好！\n这一月便是\n我们的机会",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 600,
+      "face": [
+        783,
+        552,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          826,
+          614
+        ]
+      }
+    },
+    {
+      "speaker": "王不悔",
+      "text": "操练水师\n此处布下\n绊马索\n铁蒺藜！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 900,
+      "face": [
+        228,
+        1013,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          272,
+          1075
+        ]
+      }
+    },
+    {
+      "speaker": "旁白",
+      "text": "夜色渐浓，海风呼啸。\n这片波谲云诡的海域上，\n谁为棋手？谁为棋子？",
+      "style": "caption",
+      "size": 21,
+      "max_w": 280,
+      "x": 801,
+      "y": 1406,
+      "align": "left"
+    }
+  ]
+}

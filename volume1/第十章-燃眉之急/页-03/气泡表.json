@@ -1,0 +1,80 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "正议间，亲兵来报——\n江南商船靠岸了！",
+      "style": "caption",
+      "size": 21,
+      "max_w": 280,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "王不悔",
+      "text": "先卸西营，\n李兄亲自\n去验收。",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 600,
+      "face": [
+        718,
+        552,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          761,
+          614
+        ]
+      }
+    },
+    {
+      "speaker": "王不悔",
+      "text": "火速送往\n复州孙勇。\n时机已到，\n就在这个月",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 1344,
+      "face": [
+        261,
+        1198,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          304,
+          1259
+        ]
+      }
+    },
+    {
+      "speaker": "旁白",
+      "text": "夜色渐深，渔火点点；\n更大的风暴正在酝酿……",
+      "style": "caption",
+      "size": 21,
+      "max_w": 280,
+      "x": 801,
+      "y": 1434,
+      "align": "left"
+    }
+  ]
+}

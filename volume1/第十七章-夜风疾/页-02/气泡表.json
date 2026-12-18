@@ -1,0 +1,93 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "深夜，牢中\n密谈未歇，\n王不悔就着\n烛光修书\n一封。",
+      "style": "bare",
+      "size": 21,
+      "max_w": 159,
+      "x": 5,
+      "y": 12,
+      "w": 186,
+      "h": 272,
+      "align": "center"
+    },
+    {
+      "speaker": "王不悔",
+      "text": "给努尔夏。\n金廷内裂，\n再添把火！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 300,
+      "face": [
+        239,
+        460,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          282,
+          522
+        ]
+      }
+    },
+    {
+      "speaker": "阿哈玛",
+      "text": "好手段！\n阿巴泰此人\n并非无谋。",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 600,
+      "face": [
+        696,
+        460,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          745,
+          529
+        ]
+      }
+    },
+    {
+      "speaker": "王不悔",
+      "text": "传令下去！\n日夜赶工！\n请将军指点\n水师战法！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 1344,
+      "face": [
+        870,
+        1167,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          919,
+          1236
+        ]
+      }
+    }
+  ]
+}

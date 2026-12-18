@@ -1,0 +1,61 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "夜，王不悔独往囚帐。\n白日朝鲜水师的暧昧，\n令他心中已有定计。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 280,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "王不悔",
+      "text": "今日海战，\n阿将军想必\n也听说了。",
+      "style": "bare",
+      "size": 26,
+      "max_w": 133,
+      "x": 0,
+      "y": 696,
+      "w": 155,
+      "h": 147,
+      "align": "center"
+    },
+    {
+      "speaker": "阿哈玛",
+      "text": "朝鲜鼠辈，\n果然靠不住\n小小皮岛，\n撼不动大金",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 1344,
+      "face": [
+        718,
+        1198,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          767,
+          1267
+        ]
+      }
+    }
+  ]
+}

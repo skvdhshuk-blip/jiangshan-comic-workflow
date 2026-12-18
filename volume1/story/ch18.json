@@ -1,0 +1,247 @@
+{
+  "no": 18,
+  "folder": "第十八章-暗流汹涌",
+  "title": "暗流汹涌",
+  "summary": "盛京金殿，洪台吉不满努尔夏擅遣阿巴泰出征，遣郑明远赴义州；金州港外，阿巴泰意气风发全速进兵，不理满桂风暴之谏。",
+  "pages": [
+    {
+      "page": "P01",
+      "title_cn": "大汗之怒",
+      "layout_id": "SB-004",
+      "layout_name": "顶部大格开场",
+      "layout_en": "A 3-panel Chinese historical manhua comic page, 1 wide panel on top and 2 panels below (top-bottom layout), clean black ink panel borders with narrow white gutters.",
+      "setting_en": "the Jin palace hall in Shengjing in late spring, dark timber pillars, braziers burning and incense smoke curling in the air, a fur-draped throne on a raised dais, rows of armored guards standing along the hall, cold shafts of daylight.",
+      "setting_cn": "春末·盛京金廷大殿·香烟缭绕",
+      "panels": [
+        {
+          "pos": "top, wide establishing shot",
+          "desc": "Wide establishing shot inside the Jin palace hall in Shengjing: tall dark timber pillars recede into incense smoke, braziers burn along the aisle, armored guards stand in rows; on the raised dais at the center-right Hong Taiji, Hong Taiji, the Jin supreme commander, a broad-shouldered man in his forties with piercing eyes and a short beard, wearing gilded lamellar armor and a black fur-trimmed helmet, sits on a fur-draped throne, one hand gripping the armrest, his face dark with anger in the upper-center of the panel; below the dais at the center-left Dodo, Dodo, a young Jin prince-general in his twenties with a round face, fierce eyes and a shaved forehead with a long braided queue, wearing dark iron armor with white fur trim, bows deeply with his hands clasped, his face in the lower-center-left of the panel; cold daylight shafts from high windows cut through the curling smoke. Leave clean pale areas at the upper-left and upper-right corners of the panel for two captions."
+        },
+        {
+          "pos": "bottom left, medium shot",
+          "desc": "Medium shot below the dais: Dodo, Dodo, a young Jin prince-general in his twenties with a round face, fierce eyes and a shaved forehead with a long braided queue, wearing dark iron armor with white fur trim, bows with his hands clasped before his chest, his face in the upper-center of the panel, careful and respectful, eyes half lowered; behind him a row of armored guards and dark timber pillars, incense smoke drifting, warm brazier glow from the right against cold hall light. Leave a clean pale area at the upper-left of the panel for a speech balloon."
+        },
+        {
+          "pos": "bottom right, close-up",
+          "desc": "Close-up on the throne dais: Hong Taiji, Hong Taiji, the Jin supreme commander, a broad-shouldered man in his forties with piercing eyes and a short beard, wearing gilded lamellar armor and a black fur-trimmed helmet, leans forward on the armrest of the fur-draped throne, his face in the lower-center of the panel, eyes narrow and cold, jaw tight with suppressed anger; braziers glow orange below, incense smoke curls past his shoulder, dark pillars blurred behind. Leave a clean pale area at the bottom-right corner of the panel for a speech balloon."
+        }
+      ],
+      "leave": "the upper-left and upper-right corners of panel 1, the upper-left of panel 2, and the bottom-right corner of panel 3",
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "盛京，金廷大殿。\n洪台吉得知阿巴泰\n已擅自启程出征。",
+          "size": 21,
+          "max_w": 260,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "三千精兵，\n一百二十艘战船，\n声势浩大。",
+          "size": 21,
+          "max_w": 260,
+          "slot": "top-right",
+          "align": "left"
+        },
+        {
+          "speaker": "多铎",
+          "style": "round",
+          "text": "阿巴泰已率\n主力水师\n离开金州。",
+          "size": 26,
+          "max_w": 170,
+          "bare_box": [
+            0.0074,
+            0.5098,
+            0.1719,
+            0.1055
+          ]
+        },
+        {
+          "speaker": "洪台吉",
+          "style": "round",
+          "text": "这努尔夏，\n竟不等朝议\n就调兵！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-right",
+          "face": [
+            0.72,
+            0.8,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.765,
+            0.845
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P02",
+      "title_cn": "事与愿违",
+      "layout_id": "SB-033",
+      "layout_name": "左右对峙",
+      "layout_en": "A 3-panel Chinese historical manhua comic page with one tall panel on the left and two panels stacked on the right, dramatic diagonal gutters, clean black ink panel borders with narrow white gutters; the left panel is wide and tall, the two right panels are similar in size.",
+      "setting_en": "the Jin palace hall in Shengjing in the late afternoon, dusty light slanting through a tall lattice window, braziers burning low, incense smoke hanging, armored guards in shadow along the dark timber pillars.",
+      "setting_cn": "盛京金殿·午后·沙尘入殿",
+      "panels": [
+        {
+          "pos": "left, tall panel, medium vertical shot",
+          "desc": "Tall medium shot inside the Jin hall: on the left Hong Taiji, Hong Taiji, the Jin supreme commander, a broad-shouldered man in his forties with piercing eyes and a short beard, wearing gilded lamellar armor and a black fur-trimmed helmet, stands before the fur-draped throne with his hands behind his back, his face in the upper-left area of the panel, eyes sharp and cold; on the right Zheng Mingyuan, a lean Jin strategist in his forties with a thin mustache and calm, measuring eyes, wearing a dark grey scholar's robe and a black cap, stands with hands clasped in his sleeves, head slightly bowed, his face in the upper-right area of the panel; dark timber pillars, burning braziers and rows of armored guards behind, incense smoke drifting across the hall. Leave a clean pale area at the upper-left corner for a caption and along the left edge below it for a speech balloon."
+        },
+        {
+          "pos": "top right, medium close-up",
+          "desc": "Medium close-up of Zheng Mingyuan: Zheng Mingyuan, a lean Jin strategist in his forties with a thin mustache and calm, measuring eyes, wearing a dark grey scholar's robe and a black cap, stands at the left of the panel with one finger raised in cautious emphasis, his face in the lower-left-center of the panel, eyes glancing toward the throne; behind him dark hall pillars and a blurred armored guard, smoke drifting; warm brazier glow from the right against cool daylight. Leave a clean pale area at the lower-right corner of the panel for a speech balloon."
+        },
+        {
+          "pos": "bottom right, medium shot",
+          "desc": "Medium shot by the tall lattice window of the hall: on the left-center Hong Taiji, Hong Taiji, the Jin supreme commander, a broad-shouldered man in his forties with piercing eyes and a short beard, wearing gilded lamellar armor and a black fur-trimmed helmet, stands with his hands clasped behind his back, half turned from the window, his face in the lower-left-center of the panel, lips curled in a cold, dangerous smile; through the tall lattice window on the right, spring dust and wind swirl over palace rooftops and rows of plain dark red banners (empty cloth with no characters, no symbols, no patterns, no emblems) whipping in the gale; braziers glow low, incense smoke drifts. Leave a clean pale area at the bottom-right corner of the panel for a speech balloon."
+        }
+      ],
+      "leave": "the upper-left corner and the left edge below it of panel 1, the lower-right corner of panel 2, and the bottom-right corner of panel 3",
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "洪台吉召来心腹谋士\n郑明远，问计皮岛之役。",
+          "size": 21,
+          "max_w": 280,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "洪台吉",
+          "style": "round",
+          "text": "你觉得，\n皮岛之战\n胜算几何？",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-left",
+          "face": [
+            0.24,
+            0.3,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.28,
+            0.34
+          ]
+        },
+        {
+          "speaker": "郑明远",
+          "style": "round",
+          "text": "王不悔此人\n智计过人，\n又熟水战。",
+          "size": 26,
+          "max_w": 170,
+          "slot": "mid-right",
+          "face": [
+            0.66,
+            0.3,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.7,
+            0.34
+          ]
+        },
+        {
+          "speaker": "洪台吉",
+          "style": "round",
+          "text": "去义州，\n盯紧阿巴泰\n让他们看看\n事与愿违！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-right",
+          "face": [
+            0.7,
+            0.78,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.745,
+            0.825
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P03",
+      "title_cn": "全速前进",
+      "layout_id": "SB-027",
+      "layout_name": "动作分解",
+      "layout_en": "A 3-panel Chinese historical manhua comic page, 2 panels on top and 1 wide panel below (top-bottom layout), clean black ink panel borders with narrow white gutters.",
+      "setting_en": "outside Jinzhou port on a grey late-spring afternoon, dark wooden warships massed on the grey-green sea, dark storm clouds piling on the horizon, cold wind and whitecaps, a rocky shore with upturned boats in the foreground.",
+      "setting_cn": "金州港外·乌云压海·战船列阵",
+      "panels": [
+        {
+          "pos": "top left, medium-wide shot",
+          "desc": "Medium-wide shot on the flagship deck: on the right-center of the panel Abatai, Abatai, a tall Jin prince-general in his forties with a narrow face, deep-set eyes and a long mustache, wearing dark blue lamellar armor and a fur-trimmed helmet, stands at the ship's railing with chest thrown out, one arm thrust forward toward the sea, his face in the upper-right-center of the panel, mouth open in a proud, elated laugh, mustache and cloak streaming in the wind; behind him the mainsail and rigging of the flagship, and beyond the railing the crowded masts and plain dark red banners of a hundred warships (empty cloth, no characters); grey-green sea with whitecaps and a line of dark clouds on the horizon under a cold grey sky. Leave a clean pale area at the upper-left corner for a caption and along the left edge at middle height for a speech balloon."
+        },
+        {
+          "pos": "top right, medium close-up",
+          "desc": "Medium close-up on the flagship deck: Man Gui, a veteran Jin deputy general in his forties with a weathered face and a short grey-flecked beard, wearing dark iron armor and a conical helmet, leans in with one hand raised against the wind, his face in the lower-left-center of the panel, brow furrowed with worry, eyes glancing toward the darkening horizon; the ship's railing and rigging behind him, whitecaps and grey-green sea below, cold wind whipping his beard. Leave a clean pale area at the lower-right corner of the panel for a speech balloon."
+        },
+        {
+          "pos": "bottom, wide dramatic shot",
+          "desc": "Wide dramatic shot across Jinzhou harbour: on the right-center foreground Abatai, Abatai, a tall Jin prince-general in his forties with a narrow face, deep-set eyes and a long mustache, wearing dark blue lamellar armor and a fur-trimmed helmet, stands on the high foredeck of the flagship, chest thrown out, one hand pointing forward, his face in the upper-right-center of the panel, mustache and cloak whipping in the wind; behind him a vast fleet of dark wooden Chinese-style warships with towering masts like a forest and plain dark red war banners (empty cloth, no writing), crowded armored Jin generals standing on the decks, red-coated cannons mounted at the gunwales, sails swelling in three long columns across the grey-green sea; in the lower-left foreground a few fishermen in rough hemp coats stand on the rocky shore beside upturned boats, one old fisherman leaning to whisper to another, pointing at the fleet; dark storm clouds piling on the horizon, whitecaps, cold wind. Leave a clean pale area at the upper-right of the panel for a caption."
+        }
+      ],
+      "leave": "the upper-left corner and the left edge at middle height of panel 1, the lower-right corner of panel 2, and the upper-right of panel 3",
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "金州港外，\n百二十艘战船排成三列，\n帆樯如云，刀枪如林。",
+          "size": 21,
+          "max_w": 280,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "阿巴泰",
+          "style": "round",
+          "text": "传令下去，\n全速前进！\n区区叛军，\n何须小心！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-left",
+          "face": [
+            0.28,
+            0.18,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.32,
+            0.22
+          ]
+        },
+        {
+          "speaker": "满桂",
+          "style": "round",
+          "text": "将军，\n风急浪高，\n恐有风暴！",
+          "size": 26,
+          "max_w": 170,
+          "bare_box": [
+            0.8382,
+            0.321,
+            0.1526,
+            0.0768
+          ]
+        },
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "岸边渔民窃窃私语：\n这位爷，\n怕是要吃大亏咯……",
+          "size": 21,
+          "max_w": 260,
+          "slot": "lower-right",
+          "align": "left"
+        }
+      ]
+    }
+  ]
+}

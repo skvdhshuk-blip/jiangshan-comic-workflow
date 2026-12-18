@@ -1,0 +1,75 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "李怀信",
+      "text": "大人！\n长山岛外\n发现金廷\n斥候船！",
+      "style": "bare",
+      "size": 20,
+      "max_w": 155,
+      "x": 20,
+      "y": 29,
+      "w": 181,
+      "h": 134,
+      "align": "center"
+    },
+    {
+      "speaker": "王不悔",
+      "text": "看来，\n时间无多。",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 600,
+      "face": [
+        674,
+        522,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          723,
+          591
+        ]
+      }
+    },
+    {
+      "speaker": "阿哈玛",
+      "text": "也罢，\n既是天意。",
+      "style": "bare",
+      "size": 26,
+      "max_w": 150,
+      "x": 34,
+      "y": 793,
+      "w": 175,
+      "h": 121,
+      "align": "center"
+    },
+    {
+      "speaker": "旁白",
+      "text": "金廷水师分\n三路，主力\n尽在阿巴泰\n手中……",
+      "style": "bare",
+      "size": 21,
+      "max_w": 136,
+      "x": 913,
+      "y": 1340,
+      "w": 159,
+      "h": 150,
+      "align": "center"
+    }
+  ]
+}

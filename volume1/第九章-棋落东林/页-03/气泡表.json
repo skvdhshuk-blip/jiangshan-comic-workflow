@@ -1,0 +1,80 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "王不悔查看新造战船。\n虽不及金廷主力，\n却胜在轻巧灵活。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 280,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "李怀信",
+      "text": "大人！江南\n商船靠岸，\n说要和我们\n做买卖。",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 300,
+      "face": [
+        761,
+        307,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          805,
+          368
+        ]
+      }
+    },
+    {
+      "speaker": "王不悔",
+      "text": "务必亲手\n交到严大人\n手上。",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 900,
+      "face": [
+        239,
+        983,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          282,
+          1044
+        ]
+      }
+    },
+    {
+      "speaker": "旁白",
+      "text": "王不悔的棋子，\n终于落在了江南……",
+      "style": "caption",
+      "size": 21,
+      "max_w": 280,
+      "x": 843,
+      "y": 1434,
+      "align": "left"
+    }
+  ]
+}

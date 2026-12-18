@@ -1,0 +1,66 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "李怀信",
+      "text": "城中另有一股\n势力，还来了\n不少登州商人。",
+      "style": "bare",
+      "size": 20,
+      "max_w": 145,
+      "x": 13,
+      "y": 50,
+      "w": 169,
+      "h": 109,
+      "align": "center"
+    },
+    {
+      "speaker": "王不悔",
+      "text": "不好！\n快走！",
+      "style": "bare",
+      "size": 26,
+      "max_w": 160,
+      "x": 895,
+      "y": 584,
+      "w": 187,
+      "h": 154,
+      "align": "center"
+    },
+    {
+      "speaker": "旁白",
+      "text": "回到皮岛已是\n深夜。王不悔\n传令：明早见\n登州商人。",
+      "style": "bare",
+      "size": 20,
+      "max_w": 139,
+      "x": 11,
+      "y": 1366,
+      "w": 162,
+      "h": 138,
+      "align": "center"
+    },
+    {
+      "speaker": "斥候",
+      "text": "报！\n旅顺方向\n发现金廷\n斥候！",
+      "style": "bare",
+      "size": 22,
+      "max_w": 148,
+      "x": 899,
+      "y": 1374,
+      "w": 173,
+      "h": 145,
+      "align": "center"
+    }
+  ]
+}

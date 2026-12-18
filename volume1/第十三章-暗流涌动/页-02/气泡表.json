@@ -1,0 +1,80 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "阿巴泰",
+      "text": "乌合之众\n何足惧哉\n请兵五千\n立斩叛首！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 300,
+      "face": [
+        228,
+        384,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          272,
+          445
+        ]
+      }
+    },
+    {
+      "speaker": "旁白",
+      "text": "探子急报：皮岛正在\n獐子岛长山岛操练水师。\n郑明远点破：\n劫走的工匠才是要害。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 280,
+      "x": 801,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "努尔夏",
+      "text": "调集水师\n一月合围\n先惩皮岛",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 900,
+      "face": [
+        250,
+        936,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          293,
+          998
+        ]
+      }
+    },
+    {
+      "speaker": "旁白",
+      "text": "当夜，数骑快马\n分头而出。\n一场惊天大战的序幕，\n正徐徐拉开……",
+      "style": "caption",
+      "size": 21,
+      "max_w": 260,
+      "x": 822,
+      "y": 1378,
+      "align": "left"
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "盛京，金廷总督衙门。\n旅顺船厂被毁，\n复州军饷被劫，\n堂内众将噤若寒蝉。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 260,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "努尔夏",
+      "text": "大胆叛逆！\n毁我船厂\n劫我军饷！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 300,
+      "face": [
+        761,
+        276,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          805,
+          337
+        ]
+      }
+    },
+    {
+      "speaker": "斥候",
+      "text": "朝鲜来信\n工匠并未\n经其境逃窜",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 900,
+      "face": [
+        250,
+        921,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          293,
+          983
+        ]
+      }
+    },
+    {
+      "speaker": "郑明远",
+      "text": "王不悔此计\n是要朝鲜\n保持中立",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 1379,
+      "face": [
+        761,
+        1198,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          805,
+          1259
+        ]
+      }
+    }
+  ]
+}

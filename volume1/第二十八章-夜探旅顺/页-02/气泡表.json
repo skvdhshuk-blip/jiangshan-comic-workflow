@@ -1,0 +1,75 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "港内只泊十数\n小船，金军主力\n已撤；新修炮台\n却多了不少。",
+      "style": "bare",
+      "size": 20,
+      "max_w": 149,
+      "x": 18,
+      "y": 18,
+      "w": 174,
+      "h": 163,
+      "align": "center"
+    },
+    {
+      "speaker": "李怀信",
+      "text": "新修炮台，\n比半年前\n多了不少。",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 300,
+      "face": [
+        282,
+        337,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          331,
+          407
+        ]
+      }
+    },
+    {
+      "speaker": "王不悔",
+      "text": "那是科尔沁\n骑兵吗？",
+      "style": "bare",
+      "size": 26,
+      "max_w": 141,
+      "x": 909,
+      "y": 568,
+      "w": 165,
+      "h": 160,
+      "align": "center"
+    },
+    {
+      "speaker": "李怀信",
+      "text": "看装束，\n应是巴图鲁\n麾下。",
+      "style": "bare",
+      "size": 25,
+      "max_w": 131,
+      "x": 23,
+      "y": 1300,
+      "w": 153,
+      "h": 152,
+      "align": "center"
+    }
+  ]
+}

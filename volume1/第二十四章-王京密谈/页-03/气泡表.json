@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "密谈至天明。\n王不悔步出麻芳阁，\n汉江码头金使已至。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 260,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "李怀信",
+      "text": "金使已到，\n要见阿巴泰\n降金商贾的\n名册已造好",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 300,
+      "face": [
+        282,
+        491,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          326,
+          552
+        ]
+      }
+    },
+    {
+      "speaker": "王不悔",
+      "text": "让他们看看\n我们的战船\n看看练兵！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 600,
+      "face": [
+        739,
+        522,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          783,
+          583
+        ]
+      }
+    },
+    {
+      "speaker": "王不悔",
+      "text": "让他活着\n这位金国\n第一勇将\n是一张好牌",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 1344,
+      "face": [
+        761,
+        1167,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          805,
+          1228
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "王不悔不退反进，\n长刀架住狼牙棒，\n左肘猛撞阿哈玛胸甲。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 280,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "李怀信",
+      "text": "不悔兄弟，\n我来助你！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 300,
+      "face": [
+        696,
+        245,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          745,
+          314
+        ]
+      }
+    },
+    {
+      "speaker": "阿哈玛",
+      "text": "撤！",
+      "style": "shout",
+      "size": 30,
+      "max_w": 160,
+      "x": 925,
+      "y": 900,
+      "face": [
+        718,
+        921,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          767,
+          990
+        ]
+      }
+    }
+  ]
+}

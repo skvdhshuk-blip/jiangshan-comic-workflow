@@ -1,0 +1,80 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "送走使者，\n王不悔回到正厅，\n众将静候部署。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 260,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "王不悔",
+      "text": "传令工匠\n即刻开工\n造战船十艘",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 300,
+      "face": [
+        217,
+        384,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          261,
+          445
+        ]
+      }
+    },
+    {
+      "speaker": "王不悔",
+      "text": "金廷必报复\n先布防獐子\n长山两岛",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 600,
+      "face": [
+        783,
+        552,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          826,
+          614
+        ]
+      }
+    },
+    {
+      "speaker": "旁白",
+      "text": "夜深，众将领命而去。\n王不悔独对海图：\n立足一隅，谋划全局。\n终要让风向转向大宁。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 260,
+      "x": 24,
+      "y": 900,
+      "align": "left"
+    }
+  ]
+}

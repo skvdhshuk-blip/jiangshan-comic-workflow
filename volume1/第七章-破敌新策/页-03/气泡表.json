@@ -1,0 +1,59 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "夜深，王不悔独立海边，\n望着远处闪烁的渔火。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 280,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "王不悔",
+      "text": "完成毛帅\n未竟之业！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 600,
+      "face": [
+        282,
+        583,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          326,
+          645
+        ]
+      }
+    },
+    {
+      "speaker": "旁白",
+      "text": "新的较量，即将开始。\n月光下，皮岛如利剑，\n直指辽东腹地……",
+      "style": "caption",
+      "size": 21,
+      "max_w": 260,
+      "x": 24,
+      "y": 1406,
+      "align": "left"
+    }
+  ]
+}

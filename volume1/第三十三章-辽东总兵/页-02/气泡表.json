@@ -1,0 +1,82 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "礼毕，顾嗣元提起朝局：\n毛帅遇难，辽东危如累卵；\n周延儒等奸佞当道。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "顾嗣元",
+      "text": "光复旅顺，\n将军正可\n恢复辽东！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 300,
+      "face": [
+        282,
+        414,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          331,
+          483
+        ]
+      }
+    },
+    {
+      "speaker": "张世泽",
+      "text": "保举将军为\n辽东经略使\n须同进退！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 600,
+      "face": [
+        761,
+        460,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          810,
+          529
+        ]
+      }
+    },
+    {
+      "speaker": "王不悔",
+      "text": "臣一介武夫\n只知报国，\n朝中之事\n恕难从命！",
+      "style": "bare",
+      "size": 26,
+      "max_w": 167,
+      "x": 6,
+      "y": 1316,
+      "w": 195,
+      "h": 175,
+      "align": "center"
+    }
+  ]
+}

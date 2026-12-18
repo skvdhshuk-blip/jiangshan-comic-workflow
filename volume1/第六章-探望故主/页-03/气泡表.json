@@ -1,0 +1,80 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "夜风扑面，王不悔\n想起毛帅临终嘱托：\n卫我华夏，复我河山！",
+      "style": "caption",
+      "size": 21,
+      "max_w": 280,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "宁军亲兵",
+      "text": "大人！\n李尚贞\n深夜求见。",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 300,
+      "face": [
+        674,
+        245,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          723,
+          314
+        ]
+      }
+    },
+    {
+      "speaker": "李尚贞",
+      "text": "愿暗中\n相助，献上\n布防图。",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 900,
+      "face": [
+        217,
+        952,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          261,
+          1013
+        ]
+      }
+    },
+    {
+      "speaker": "旁白",
+      "text": "烛火映着舆图，\n王不悔目光渐定——\n光复辽东，\n这场仗才刚开始。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 280,
+      "x": 843,
+      "y": 1378,
+      "align": "left"
+    }
+  ]
+}

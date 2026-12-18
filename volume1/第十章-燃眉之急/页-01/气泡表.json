@@ -1,0 +1,61 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "皮岛大营，紧急军议。\n斥候统领匆匆入帐。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 280,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "斥候统领",
+      "text": "大人！旅顺\n密线传回\n急报：金廷\n要建战船厂！",
+      "style": "bare",
+      "size": 22,
+      "max_w": 135,
+      "x": 6,
+      "y": 750,
+      "w": 158,
+      "h": 150,
+      "align": "center"
+    },
+    {
+      "speaker": "李怀信",
+      "text": "倭国？\n金廷竟与\n倭国来往？",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 1379,
+      "face": [
+        761,
+        1136,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          805,
+          1198
+        ]
+      }
+    }
+  ]
+}

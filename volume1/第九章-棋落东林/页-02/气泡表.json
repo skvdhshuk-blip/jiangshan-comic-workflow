@@ -1,0 +1,70 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "朝廷虽有意支持辽东，\n严纯一却碍于朝中形势，\n沉吟再三。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 280,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "赵端方",
+      "text": "辽东若失，\n江南危矣！\n以互市为名\n暗助皮岛！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 300,
+      "face": [
+        761,
+        245,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          805,
+          307
+        ]
+      }
+    },
+    {
+      "speaker": "严纯一",
+      "text": "派船去登州\n假称买海货\n暗舱里装满\n火药，还有\n江南好铁料",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 900,
+      "face": [
+        761,
+        983,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          805,
+          1044
+        ]
+      }
+    }
+  ]
+}

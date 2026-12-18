@@ -1,0 +1,71 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "金州港外，\n百二十艘战船排成三列，\n帆樯如云，刀枪如林。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 280,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "阿巴泰",
+      "text": "传令下去，\n全速前进！\n区区叛军，\n何须小心！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 300,
+      "face": [
+        304,
+        276,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          348,
+          337
+        ]
+      }
+    },
+    {
+      "speaker": "满桂",
+      "text": "将军，\n风急浪高，\n恐有风暴！",
+      "style": "bare",
+      "size": 23,
+      "max_w": 142,
+      "x": 912,
+      "y": 493,
+      "w": 166,
+      "h": 118,
+      "align": "center"
+    },
+    {
+      "speaker": "旁白",
+      "text": "岸边渔民窃窃私语：\n这位爷，\n怕是要吃大亏咯……",
+      "style": "caption",
+      "size": 21,
+      "max_w": 260,
+      "x": 843,
+      "y": 900,
+      "align": "left"
+    }
+  ]
+}

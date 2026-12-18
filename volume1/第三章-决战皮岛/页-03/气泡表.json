@@ -1,0 +1,80 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "王不悔",
+      "text": "将军若肯\n投降，本将\n保你全尸！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 18,
+      "face": [
+        369,
+        276,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          418,
+          345
+        ]
+      }
+    },
+    {
+      "speaker": "阿哈玛",
+      "text": "来吧！\n死也拉个\n垫背！",
+      "style": "shout",
+      "size": 30,
+      "max_w": 170,
+      "x": 845,
+      "y": 300,
+      "face": [
+        674,
+        245,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          723,
+          314
+        ]
+      }
+    },
+    {
+      "speaker": "旁白",
+      "text": "阿哈玛抽刀欲自刎，\n王不悔长刀一挑，\n短刀脱手，\n众人扑上将其制服。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 260,
+      "x": 24,
+      "y": 900,
+      "align": "left"
+    },
+    {
+      "speaker": "旁白",
+      "text": "夕阳染红海面，\n王不悔誓承毛帅遗志；\n阿哈玛被押回大营审问。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 280,
+      "x": 801,
+      "y": 1406,
+      "align": "left"
+    }
+  ]
+}

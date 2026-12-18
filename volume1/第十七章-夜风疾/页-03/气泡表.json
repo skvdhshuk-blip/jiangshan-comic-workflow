@@ -1,0 +1,71 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "回到中军帐，\n李怀信仍对阿哈玛\n心存疑虑。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 260,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "李怀信",
+      "text": "大人，\n阿哈玛此人\n可信吗？",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 300,
+      "face": [
+        239,
+        307,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          282,
+          368
+        ]
+      }
+    },
+    {
+      "speaker": "王不悔",
+      "text": "明修栈道，\n暗度陈仓。\n引他来看！",
+      "style": "bare",
+      "size": 26,
+      "max_w": 135,
+      "x": 926,
+      "y": 675,
+      "w": 158,
+      "h": 173,
+      "align": "center"
+    },
+    {
+      "speaker": "旁白",
+      "text": "义州来信：金廷已布局。\n王不悔令商船停航，\n夜风渐起，大战将临。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 280,
+      "x": 24,
+      "y": 1406,
+      "align": "left"
+    }
+  ]
+}

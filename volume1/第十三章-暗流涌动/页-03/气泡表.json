@@ -1,0 +1,80 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "与此同时，朝鲜义州。\n港口又泊来皮岛的商船，\n洪泰猷眉头深锁。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 280,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "属下",
+      "text": "现在该如何\n是好？",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 600,
+      "face": [
+        761,
+        491,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          805,
+          552
+        ]
+      }
+    },
+    {
+      "speaker": "洪泰猷",
+      "text": "睁一只眼，\n闭一只眼。\n派人盯着。",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 900,
+      "face": [
+        761,
+        921,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          805,
+          983
+        ]
+      }
+    },
+    {
+      "speaker": "旁白",
+      "text": "乱世之中，\n且先保全自己吧……",
+      "style": "caption",
+      "size": 21,
+      "max_w": 260,
+      "x": 843,
+      "y": 1434,
+      "align": "left"
+    }
+  ]
+}

@@ -1,0 +1,260 @@
+{
+  "no": 29,
+  "folder": "第二十九章-各怀心思",
+  "title": "各怀心思",
+  "summary": "金廷斥候现身，王不悔加紧布防；商人胡全携火药来访，语带机锋；范文程低声示警，旅顺密室里阿巴泰已暗布对付巴图鲁之计。",
+  "pages": [
+    {
+      "page": "P01",
+      "title_cn": "斥候现身 · 黎明布防",
+      "layout_id": "SB-027",
+      "layout_name": "动作分解",
+      "layout_en": "A 3-panel Chinese historical manhua comic page, 2 panels on top and 1 wide panel below (top-bottom layout), clean black ink panel borders with narrow white gutters.",
+      "setting_en": "Pre-dawn inside the shabby Ning command tent, lamp glow and cold blue shadows; then grey winter dawn over the Ning camp on Pi Island, ragged soldiers drilling and repairing warships on the shore, smoke and frost on the cold sea.",
+      "setting_cn": "拂晓·皮岛中军帐 → 黎明·东江镇大营",
+      "panels": [
+        {
+          "pos": "top left, medium shot",
+          "desc": "Pre-dawn inside the shabby Ning command tent: on the left a panting Ning personal guard in a worn grey-brown padded jacket and cloth cap kneels on one knee by the tent flap, one hand on the floor, his face in the lower-left area of the panel; at the right-center Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, a plain dark sabre scabbard at his waist, stands behind the map table, face grave, brows locked; the oil lamp flickers, maps and a tea cup on the rough wood, cold blue darkness beyond the flap. Leave a clean pale area at the top-left corner and the upper-left of the panel for a caption and a speech balloon."
+        },
+        {
+          "pos": "top right, medium shot",
+          "desc": "Inside the command tent at grey dawn: on the left-center of the panel Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, a plain dark sabre scabbard at his waist, stands leaning over a large wooden sand table dotted with tiny model hills and small plain cloth markers (no writing, no characters), one hand tracing a route, eyes narrowed in deep thought; behind him the tent flap lets in cold grey morning light, an oil lamp still burning at his elbow. Leave a clean pale lamp-lit area at the lower-right of the panel for a speech balloon."
+        },
+        {
+          "pos": "bottom, wide shot",
+          "desc": "Grey winter dawn over the Ning camp on Pi Island: ragged Chinese soldiers of the Ning army in worn grey-brown padded jackets and cloth caps, carrying spears and sabres, drill on the shore while others hammer and caulk moored warships along the beach; thin ice floes drift on the cold sea, smoke from tents; in the right foreground Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, a plain dark sabre scabbard at his waist, stands beside Li Huaixin, a sturdy Chinese cavalry general in his thirties with a broad weathered face, thick dark eyebrows trimmed short, solid jaw with a trimmed beard, wearing steel lamellar armor over a dark red-brown padded coat and a steel helmet with a red tassel, who bows slightly; pale cold sun through mist. Leave a clean pale sky at the lower-right corner for a speech balloon."
+        }
+      ],
+      "leave": "the top-left corner and upper-left of panel 1, the lower-right of panel 2, and the lower-right corner of panel 3",
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "天未亮，亲兵冲入帐中：\n江边发现金人斥候！\n洪台吉的人来得太快了。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "王不悔",
+          "style": "round",
+          "text": "严加巡逻，\n海船泊入\n港内侧，\n莫露虚实。",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-left",
+          "face": [
+            0.26,
+            0.26,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.305,
+            0.305
+          ]
+        },
+        {
+          "speaker": "王不悔",
+          "style": "round",
+          "text": "金军十日\n方到，正好\n修整布防。",
+          "size": 26,
+          "max_w": 170,
+          "bare_box": [
+            0.8502,
+            0.4479,
+            0.1443,
+            0.099
+          ]
+        },
+        {
+          "speaker": "王不悔",
+          "style": "round",
+          "text": "请那位登州\n商人入帐。",
+          "size": 26,
+          "max_w": 170,
+          "bare_box": [
+            0.8143,
+            0.8646,
+            0.1691,
+            0.1029
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P02",
+      "title_cn": "帐中访客 · 火药惊座",
+      "layout_id": "SB-004",
+      "layout_name": "顶部大格开场",
+      "layout_en": "A 3-panel Chinese historical manhua comic page, 1 wide panel on top and 2 panels below (top-bottom layout), clean black ink panel borders with narrow white gutters.",
+      "setting_en": "Morning inside the shabby Ning command tent on Pi Island, pale cold daylight through the tent flap mixing with warm brazier glow, a rough wooden table with tea set and maps, hanging fur cloak and stacked weapons in shadow.",
+      "setting_cn": "清晨·中军大帐·王不悔会胡全",
+      "panels": [
+        {
+          "pos": "top, wide establishing shot",
+          "desc": "Inside the shabby Ning command tent in the morning: on the left-center of the panel Hu Quan, a vigorous old merchant in his late fifties with a short grey beard, bright piercing eyes and a composed smile, wearing a rich dark brocade robe and a plain black merchant's cap, steps in through the tent flap with cupped hands in a polite bow, his face in the upper-left area of the panel; on the right Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, a plain dark sabre scabbard at his waist, sits behind a rough wooden table, one hand gesturing toward a seat, calm and courteous; steam rises from a clay teapot and two cups, maps lie unrolled on the table, a charcoal brazier glows at the edge. Leave a clean pale lamp-lit area at the top-left corner and the upper-left of the panel for a caption and a speech balloon."
+        },
+        {
+          "pos": "bottom left, close-up",
+          "desc": "Close-up inside the tent: on the right-center of the panel Hu Quan, a vigorous old merchant in his late fifties with a short grey beard, bright piercing eyes and a composed smile, wearing a rich dark brocade robe and a plain black merchant's cap, lifts a small tea cup with both hands, eyes half-lidded and unreadable, the faintest smile at the corner of his mouth, his face in the center-right area of the panel; in the left foreground the blurred edge of Wang Buhui's sleeve and the steaming teapot on the table; warm brazier glow from below, cold grey light from the tent flap behind. Leave a clean dark area at the lower-left of the panel for a speech balloon."
+        },
+        {
+          "pos": "bottom right, close-up",
+          "desc": "Close-up inside the tent: on the lower-center-right of the panel Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, a plain dark sabre scabbard at his waist, sits very still, cup paused halfway in his hand, face calm but eyes suddenly sharp as a blade, a slight cold smile on his lips, his face in the lower-center-right area of the panel; on the left edge the blurred brocade shoulder of Hu Quan; warm lamp glow, deep shadow of the tent wall behind. Leave a clean pale area at the lower-right corner of the panel for a speech balloon."
+        }
+      ],
+      "leave": "the top-left corner and upper-left of panel 1, the lower-left of panel 2, and the lower-right corner of panel 3",
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "bare",
+          "text": "锦袍老者入帐，\n自称登州商人\n胡全，目光\n炯炯。",
+          "size": 21,
+          "max_w": 300,
+          "align": "left",
+          "bare_box": [
+            0.0138,
+            0.0176,
+            0.1829,
+            0.0983
+          ]
+        },
+        {
+          "speaker": "胡全",
+          "style": "round",
+          "text": "在下登州\n商人胡全，\n见过王帅。",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-left",
+          "face": [
+            0.22,
+            0.24,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.265,
+            0.285
+          ]
+        },
+        {
+          "speaker": "胡全",
+          "style": "round",
+          "text": "些许丝绸、\n粮食，还有\n火药。",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-left",
+          "face": [
+            0.28,
+            0.62,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.325,
+            0.665
+          ]
+        },
+        {
+          "speaker": "王不悔",
+          "style": "round",
+          "text": "好胆量。\n乱世卖火药\n可要掂量。",
+          "size": 26,
+          "max_w": 170,
+          "bare_box": [
+            0.829,
+            0.8691,
+            0.1636,
+            0.1068
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P03",
+      "title_cn": "三方暗流 · 各自盘算",
+      "layout_id": "SB-023",
+      "layout_name": "三格竖叠",
+      "layout_en": "A 3-panel Chinese historical manhua comic page with three panels stacked vertically from top to bottom, progressing from a wide shot to a closer shot to a dramatic close-up, clean black ink panel borders with narrow white gutters.",
+      "setting_en": "Three secret talks: inside the Ning command tent by morning light, inside another dim tent lit by a single candle, and inside a locked stone chamber in Lushun lit by an oil lamp, night pressing at closed shutters, tense and conspiratorial.",
+      "setting_cn": "中军帐 → 范氏军帐 → 旅顺密室",
+      "panels": [
+        {
+          "pos": "top, wide shot",
+          "desc": "Inside the Ning command tent in the morning: on the left-center of the panel Hu Quan, a vigorous old merchant in his late fifties with a short grey beard, bright piercing eyes and a composed smile, wearing a rich dark brocade robe and a plain black merchant's cap, sets down his tea cup with one hand, calm and confident, his face in the upper-left area of the panel; on the right Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, a plain dark sabre scabbard at his waist, stands facing him across the table, eyes narrowed with interest and suspicion; maps and two cups on the table between them, charcoal brazier glowing, cold grey daylight at the tent flap behind. Leave a clean pale area at the top-left corner and the upper-left of the panel for a caption and a speech balloon."
+        },
+        {
+          "pos": "middle, medium shot",
+          "desc": "Inside another dim tent lit by a single candle: in the left-center of the panel Fan Wencheng, a slender Jin strategist in his forties with a pale refined face, narrow calculating eyes and a thin mustache, wearing a dark scholar's robe over a fur collar and a black cap, paces beside a small table, hands clasped behind his back, leaning slightly forward as he speaks in a low voice, eyes darting with calculation, his face in the center-left area of the panel; maps and a candle stub on the table, fur cloaks hanging from the tent pole, deep shadows and a sliver of cold grey light under the flap. Leave a clean dark area at the left-center of the panel for a speech balloon."
+        },
+        {
+          "pos": "bottom, dramatic close-up",
+          "desc": "Inside a locked stone chamber in Lushun at night, candlelight and deep shadows: in the right-center of the panel Abatai, a tall Jin prince-general in his forties with a narrow face, deep-set eyes and a long mustache, wearing dark blue lamellar armor and a fur-trimmed helmet, sits at a heavy wooden table, a dark fur cloak over his shoulders, leaning back with a cold thin smile, one hand resting on the table, eyes glinting ruthlessly, his face in the lower-right area of the panel; around him two or three trusted Jin officers in dark lamellar armor lean in close, one hesitating with his mouth half open; a single candle flame flickers on the table, iron-bound door and barred window in shadow behind. Leave a clean dark area at the bottom-right corner of the panel for a speech balloon."
+        }
+      ],
+      "leave": "the top-left corner and upper-left of panel 1, the left-center of panel 2, and the bottom-right corner of panel 3",
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "bare",
+          "text": "李怀信来报：\n洪台吉先锋\n已到复州；\n胡全却从容放杯。",
+          "size": 21,
+          "max_w": 260,
+          "align": "left",
+          "bare_box": [
+            0.0202,
+            0.0228,
+            0.1949,
+            0.1296
+          ]
+        },
+        {
+          "speaker": "胡全",
+          "style": "round",
+          "text": "王帅莫忧，\n洪台吉暂时\n不会南下。",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-left",
+          "face": [
+            0.22,
+            0.22,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.265,
+            0.265
+          ]
+        },
+        {
+          "speaker": "范文程",
+          "style": "round",
+          "text": "洪台吉已知\n阿巴泰回城\n不止先锋军",
+          "size": 26,
+          "max_w": 170,
+          "bare_box": [
+            0.0331,
+            0.3685,
+            0.1958,
+            0.1224
+          ]
+        },
+        {
+          "speaker": "阿巴泰",
+          "style": "round",
+          "text": "巴图鲁那边\n自有人对付",
+          "size": 26,
+          "max_w": 170,
+          "bare_box": [
+            0.7583,
+            0.8574,
+            0.2215,
+            0.1243
+          ]
+        }
+      ]
+    }
+  ]
+}

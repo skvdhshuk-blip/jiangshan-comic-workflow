@@ -1,0 +1,186 @@
+{
+  "no": 3,
+  "folder": "第三章-决战皮岛",
+  "title": "决战皮岛",
+  "summary": "王不悔掷匕伤乌云驹逼退阿哈玛，援骑合围后斩臂挑刀擒将；金军溃逃，他誓承毛帅遗志，押阿哈玛回营受审。",
+  "pages": [
+    {
+      "page": "P01",
+      "title_cn": "饮血匕伤马 · 主将落骑",
+      "layout_id": "SB-004",
+      "layout_name": "顶部大格开场",
+      "layout_en": "A 3-panel Chinese historical manhua comic page, 1 wide panel on top and 2 panels below (top-bottom layout), clean black ink panel borders with narrow white gutters.",
+      "setting_en": "the rocky battlefield on Pi Island in early winter, cold grey-blue daylight through drifting smoke and ash, frozen mud, broken white ice floes drifting along the rocky shore, plain dark red banners (empty cloth with no characters, no symbols) in the distance.",
+      "setting_cn": "皮岛战场·冬日午后·短兵初接",
+      "panels": [
+        {
+          "pos": "top, wide establishing action shot",
+          "desc": "Ahama, a huge rugged Jin general in his late thirties, thick eyebrows rising at the outer ends, deep-set narrow eyes, broad square jaw with short stubble, wearing heavy black iron lamellar armor with beast-head shoulder guards and a conical iron helmet, rides a huge jet-black warhorse at right, swinging an exceptionally long spiked iron mace twice the length of ordinary weapons down; at left Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, war robe spattered with soot and blood, torn at the shoulder, a plain dark sabre scabbard at his waist, twists aside, left hand dropping to his belt; plain dark red banners (empty cloth with no characters, no symbols) rise in the smoke. Leave a clean pale strip along the upper-left sky for a caption."
+        },
+        {
+          "pos": "bottom left, low-angle action shot",
+          "desc": "Low on the rocky ground, Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, war robe spattered with soot and blood, torn at the shoulder, a plain dark sabre scabbard at his waist, rolls sideways as the huge jet-black warhorse rears above him and its hooves slam down where he stood a heartbeat ago; in the same motion his left arm whips forward, hurling a short sharp plain dagger straight into the warhorse's chest; on the far left lower foreground a young guard in a worn grey-brown padded jacket and cloth cap crouches beside a rock, face turned toward Wang, mouth open in warning, one hand raised; dust, frost and pebbles fly up from the hooves; cold grey daylight from the upper left. Leave clean pale smoke at the upper-left of the panel for a speech balloon and keep the guard's face in the lower-left clear."
+        },
+        {
+          "pos": "bottom right, dynamic medium shot",
+          "desc": "At right the jet-black warhorse topples, the short sharp plain dagger in its chest; Ahama, a huge rugged Jin general in his late thirties, thick eyebrows rising at the outer ends, deep-set narrow eyes, broad square jaw with short stubble, wearing heavy black iron lamellar armor with beast-head shoulder guards and a conical iron helmet, leaps down, gripping an exceptionally long spiked iron mace twice the length of ordinary weapons; at left Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, war robe spattered with soot and blood, torn at the shoulder, a plain dark sabre scabbard at his waist, crouches low, drawing a plain single-edged long Chinese sabre with a simple dark iron disc guard and dark cloth-wrapped grip, the bare blade clean and unmarked. Leave pale smoke at lower-right for a speech balloon; keep Ahama's face center clear."
+        }
+      ],
+      "leave": "the upper-left sky of panel 1, the upper-left smoke of panel 2, and the lower-right corner of panel 3",
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "狼牙棒迎面砸来，\n王不悔侧身闪过，\n左手抽出饮血匕。",
+          "size": 21,
+          "max_w": 260,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "宁军亲卫",
+          "style": "round",
+          "text": "小心！\n战马人立！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-left",
+          "face": [0.10, 0.70, 0.08, 0.08],
+          "tail_to": [0.14, 0.74]
+        },
+        {
+          "speaker": "阿哈玛",
+          "style": "round",
+          "text": "好小子！\n竟敢伤我\n乌云驹！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-right",
+          "face": [0.70, 0.70, 0.08, 0.08],
+          "tail_to": [0.74, 0.74]
+        }
+      ]
+    },
+    {
+      "page": "P02",
+      "title_cn": "不退反进 · 援骑合围",
+      "layout_id": "SB-033",
+      "layout_name": "左右对峙",
+      "layout_en": "A 3-panel Chinese historical manhua comic page with one tall panel on the left and two panels stacked on the right, dramatic diagonal gutters, clean black ink panel borders with narrow white gutters; the left panel is wide and tall, the two right panels are similar in size.",
+      "setting_en": "the smoky battlefield on Pi Island in early winter, cold grey-blue daylight cutting through drifting smoke and dust, a distant ridge with charging Ning cavalry under plain weathered banners (empty cloth with no writing), sparks and frost in the air.",
+      "setting_cn": "皮岛战场·刀棒相交·援骑杀到",
+      "panels": [
+        {
+          "pos": "left, tall panel, full-body action shot",
+          "desc": "Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, war robe spattered with soot and blood, torn at the shoulder, a plain dark sabre scabbard at his waist, drives forward, bracing a plain single-edged long Chinese sabre with a simple dark iron disc guard and dark cloth-wrapped grip, the bare blade clean and unmarked, on the mace shaft while his left elbow slams Ahama's breastplate; at right Ahama, a huge rugged Jin general in his late thirties, thick eyebrows rising at the outer ends, deep-set narrow eyes, broad square jaw with short stubble, wearing heavy black iron lamellar armor with beast-head shoulder guards and a conical iron helmet, on foot, an exceptionally long spiked iron mace twice the length of ordinary weapons swept aside, rocks back, boots skidding; white sparks burst. Leave pale smoke at upper-left for a caption."
+        },
+        {
+          "pos": "top right, medium-wide action shot",
+          "desc": "From the smoky ridge on the right, Li Huaixin, a sturdy Chinese cavalry general in his thirties with a broad weathered face, thick dark eyebrows trimmed short, solid jaw with a trimmed beard, wearing steel lamellar armor over a dark red-brown padded coat and a steel helmet with a red tassel, charges on a brown warhorse, raising a long spear high, leading a troop of Ning cavalry on brown and grey warhorses under plain weathered banners (empty cloth with no writing) down toward the battlefield; dust and frost fly under the hooves; in the lower-left foreground of the panel a horn blower lifts a curved horn, cheeks puffed; pale cold winter sky behind the ridge, windswept, surging momentum. Leave clean pale sky at the upper-right corner of the panel for a speech balloon and keep Li Huaixin's face at the center-left of the panel clear."
+        },
+        {
+          "pos": "bottom right, medium action shot",
+          "desc": "At right Ahama, a huge rugged Jin general in his late thirties, thick eyebrows rising at the outer ends, deep-set narrow eyes, broad square jaw with short stubble, wearing heavy black iron lamellar armor with beast-head shoulder guards and a conical iron helmet, turns to flee, right arm cut and bleeding, an exceptionally long spiked iron mace twice the length of ordinary weapons spinning from his hand; at left Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, war robe spattered with soot and blood, torn at the shoulder, a plain dark sabre scabbard at his waist, follows through with a plain single-edged long Chinese sabre with a simple dark iron disc guard and dark cloth-wrapped grip, the bare blade clean and unmarked; Ning cavalry close in. Leave pale smoke at lower-right for a shout; keep Ahama's face center-right clear."
+        }
+      ],
+      "leave": "the upper-left corner of panel 1, the upper-right corner of panel 2, and the lower-right corner of panel 3",
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "王不悔不退反进，\n长刀架住狼牙棒，\n左肘猛撞阿哈玛胸甲。",
+          "size": 21,
+          "max_w": 280,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "李怀信",
+          "style": "round",
+          "text": "不悔兄弟，\n我来助你！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-right",
+          "face": [0.64, 0.16, 0.09, 0.09],
+          "tail_to": [0.685, 0.205]
+        },
+        {
+          "speaker": "阿哈玛",
+          "style": "shout",
+          "text": "撤！",
+          "size": 30,
+          "max_w": 160,
+          "slot": "lower-right",
+          "face": [0.66, 0.60, 0.09, 0.09],
+          "tail_to": [0.705, 0.645]
+        }
+      ]
+    },
+    {
+      "page": "P03",
+      "title_cn": "劝降拒降 · 血海誓言",
+      "layout_id": "SB-001",
+      "layout_name": "四格 2×2 收束",
+      "layout_en": "A 4-panel Chinese historical manhua comic page in a 2×2 grid, clean black ink panel borders with narrow white gutters.",
+      "setting_en": "the battlefield and rocky shore of Pi Island from late afternoon into sunset, smoke clearing over a blood-red sea, cold wind, captured Jin soldiers and fleeing ships under plain banners (empty cloth with no writing).",
+      "setting_cn": "皮岛战场至岸边·黄昏日落",
+      "panels": [
+        {
+          "pos": "top left, medium shot",
+          "desc": "On the left of the panel Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, war robe spattered with soot and blood, torn at the shoulder, a plain dark sabre scabbard at his waist, sits astride a dark warhorse and extends a plain single-edged long Chinese sabre with a simple dark iron disc guard and dark cloth-wrapped grip, the bare blade clean and unmarked, pointing toward the right, his eyes steady and cold, mouth set; behind him a troop of Ning cavalry on brown and grey warhorses under plain weathered banners (empty cloth with no writing) forms a line; smoke drifts across the rocky slope, cold late-afternoon light. Leave clean pale sky at the upper-left corner of the panel for a speech balloon and keep Wang's face at the center of the panel clear."
+        },
+        {
+          "pos": "top right, medium shot",
+          "desc": "On the right of the panel Ahama, a huge rugged Jin general in his late thirties, thick eyebrows rising at the outer ends, deep-set narrow eyes, broad square jaw with short stubble, wearing heavy black iron lamellar armor with beast-head shoulder guards and a conical iron helmet, sits astride a huge jet-black warhorse, his right arm bleeding through a cut sleeve, a drawn sword raised in his good hand, face fierce and defiant, mouth wide in a shout; around him ragged Chinese soldiers of the Ning army in worn grey-brown padded jackets and cloth caps, carrying spears and sabres, close in with leveled spears; the rocky slope falls away to a grey sea behind; smoke and dust, cold late-afternoon light. Leave clean pale sky at the upper-right corner of the panel for a shout balloon and keep Ahama's face at the center-left of the panel clear."
+        },
+        {
+          "pos": "bottom left, tight action shot",
+          "desc": "Close action on the rocky ground: on the left Ahama, a huge rugged Jin general in his late thirties, thick eyebrows rising at the outer ends, deep-set narrow eyes, broad square jaw with short stubble, wearing heavy black iron lamellar armor with beast-head shoulder guards and a conical iron helmet, leans back with a small hidden knife pulled from his sleeve pressed toward his own throat, eyes wild; from the right a plain single-edged long Chinese sabre with a simple dark iron disc guard and dark cloth-wrapped grip, the bare blade clean and unmarked, flashes in a rising flick that knocks the small knife spinning out of his hand, a bright spark at the blade's edge; in the foreground two ragged Chinese soldiers of the Ning army in worn grey-brown padded jackets and cloth caps, carrying spears and sabres, lunge in to seize his arms and throw him down; dust and straw fly, cold late-afternoon light. Leave clean pale smoke at the upper-left of the panel for a caption."
+        },
+        {
+          "pos": "bottom right, wide sunset scene",
+          "desc": "Sunset over a blood-red sea; at left Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, war robe spattered with soot and blood, torn at the shoulder, a plain dark sabre scabbard at his waist, holds a plain single-edged long Chinese sabre with a simple dark iron disc guard and dark cloth-wrapped grip, the bare blade clean and unmarked, lowered, gazing at the sea, jaw set with quiet resolve; behind him a captured Jin general bound with rope, armor bloodstained, arms tied behind his back, sits between ragged Ning soldiers; far off, the last Jin warships retreat under smoke. Leave the lower-right corner clean and pale red for a caption."
+        }
+      ],
+      "leave": "the upper-left corner of panel 1, the upper-right corner of panel 2, the upper-left of panel 3, and the lower-right corner of panel 4",
+      "bubbles": [
+        {
+          "speaker": "王不悔",
+          "style": "round",
+          "text": "将军若肯\n投降，本将\n保你全尸！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "top-left",
+          "face": [0.34, 0.18, 0.09, 0.09],
+          "tail_to": [0.385, 0.225]
+        },
+        {
+          "speaker": "阿哈玛",
+          "style": "shout",
+          "text": "来吧！\n死也拉个\n垫背！",
+          "size": 30,
+          "max_w": 170,
+          "slot": "upper-right",
+          "face": [0.62, 0.16, 0.09, 0.09],
+          "tail_to": [0.665, 0.205]
+        },
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "阿哈玛抽刀欲自刎，\n王不悔长刀一挑，\n短刀脱手，\n众人扑上将其制服。",
+          "size": 21,
+          "max_w": 260,
+          "slot": "lower-left",
+          "align": "left"
+        },
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "夕阳染红海面，\n王不悔誓承毛帅遗志；\n阿哈玛被押回大营审问。",
+          "size": 21,
+          "max_w": 280,
+          "slot": "bottom-right",
+          "align": "left"
+        }
+      ]
+    }
+  ]
+}

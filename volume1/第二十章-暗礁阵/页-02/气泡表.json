@@ -1,0 +1,52 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "迷雾中，一百二十艘金军战船\n排成三列，直闯暗礁水道。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 340,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "金军水兵",
+      "text": "撞礁了！\n小心\n暗礁！",
+      "style": "bare",
+      "size": 30,
+      "max_w": 122,
+      "x": 944,
+      "y": 18,
+      "w": 142,
+      "h": 165,
+      "align": "center"
+    },
+    {
+      "speaker": "王不悔",
+      "text": "擂鼓！\n放箭！",
+      "style": "bare",
+      "size": 30,
+      "max_w": 134,
+      "x": 0,
+      "y": 1364,
+      "w": 156,
+      "h": 172,
+      "align": "center"
+    }
+  ]
+}

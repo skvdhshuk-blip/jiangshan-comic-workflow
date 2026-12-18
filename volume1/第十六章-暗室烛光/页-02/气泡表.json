@@ -1,0 +1,82 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "王不悔提起旅顺旧事——\n当年毛帅救阿哈玛，\n早看出他心中不满。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 280,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "王不悔",
+      "text": "当年旅顺，\n毛帅为何\n救你？",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 300,
+      "face": [
+        239,
+        491,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          282,
+          552
+        ]
+      }
+    },
+    {
+      "speaker": "阿哈玛",
+      "text": "你能给我\n什么？",
+      "style": "bare",
+      "size": 26,
+      "max_w": 129,
+      "x": 931,
+      "y": 641,
+      "w": 151,
+      "h": 157,
+      "align": "center"
+    },
+    {
+      "speaker": "王不悔",
+      "text": "真心投效，\n辽东水师\n统领之位，\n非你莫属！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 1344,
+      "face": [
+        805,
+        1167,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          854,
+          1236
+        ]
+      }
+    }
+  ]
+}

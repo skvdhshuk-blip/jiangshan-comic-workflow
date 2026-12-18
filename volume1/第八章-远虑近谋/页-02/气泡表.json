@@ -1,0 +1,80 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "李怀信从黑暗中走来：\n金廷探子已悄然离去。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 280,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "旁白",
+      "text": "最近大批渔船靠岸，\n表面渔获，暗藏军需。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 280,
+      "x": 822,
+      "y": 300,
+      "align": "left"
+    },
+    {
+      "speaker": "李怀信",
+      "text": "金廷会不会\n看穿我们的\n真实意图？",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 900,
+      "face": [
+        217,
+        952,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          261,
+          1013
+        ]
+      }
+    },
+    {
+      "speaker": "王不悔",
+      "text": "走得倒快。\n他们只盯着\n我方水师。",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 1379,
+      "face": [
+        761,
+        1136,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          805,
+          1198
+        ]
+      }
+    }
+  ]
+}

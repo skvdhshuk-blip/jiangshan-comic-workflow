@@ -1,0 +1,207 @@
+{
+  "no": 7,
+  "folder": "第七章-破敌新策",
+  "title": "破敌新策",
+  "summary": "王不悔在帐中定下收民心、设互市、派细作之策，并将计就计向金军探马示形，暗将船场与精锐藏于岛背；夜望渔火，布下新局。",
+  "pages": [
+    {
+      "page": "P01",
+      "title_cn": "帐中议事 · 先收民心",
+      "layout_id": "SB-004",
+      "layout_name": "顶部大格开场",
+      "layout_en": "A 3-panel Chinese historical manhua comic page, 1 wide panel on top and 2 panels below (top-bottom layout), clean black ink panel borders with narrow white gutters.",
+      "setting_en": "inside the shabby Ning command tent on Pi Island, early winter morning, dim warm candle and brazier glow against cold grey daylight seeping through the tent flap, regional maps spread across a rough wooden table.",
+      "setting_cn": "皮岛中军帐·清晨·议事定策",
+      "panels": [
+        {
+          "pos": "top, wide establishing shot",
+          "desc": "In the shabby Ning command tent, a rough wooden table holds captured Jin maps and coastal maps with plain ink lines and small pins. At the head of the table, Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, war robe worn and dusty, a plain dark sabre scabbard at his waist, leans forward, pointing firmly at the Liaodong coast. Beside him stands Li Huaixin, a sturdy Chinese cavalry general in his thirties with a broad weathered face, thick dark eyebrows trimmed short, solid jaw with a trimmed beard, wearing steel lamellar armor over a dark red-brown padded coat and a steel helmet with a red tassel, arms folded; several Ning commanders crowd around the right side of the table, nodding. Warm candlelight flickers over the maps against cold grey morning light. Earnest mood. Leave clean pale canvas at the upper-left corner for a caption."
+        },
+        {
+          "pos": "bottom left, medium shot",
+          "desc": "Bottom-left panel, medium shot: Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, the war robe worn and dusty, a plain dark sabre scabbard at his waist, stands at the left-center behind the map table, face at the left-center of the panel, right hand raised with two fingers pointing firmly at the map, eyes sharp and resolute, mouth open in mid-speech. The candle flame in the left foreground lights the underside of his face against the cold shadow of the tent wall; behind him a hanging fur cloak and stacked spears lean against the grey canvas. Leave clean pale tent canvas along the left edge and the lower-left corner for a speech balloon."
+        },
+        {
+          "pos": "bottom right, medium shot",
+          "desc": "Bottom-right panel, medium shot: Sun Debiao, a stocky Ning general in his thirties with a square face and a short beard, wearing grey iron armor and a steel helmet, sits on the right side of the table, face in the lower-right area of the panel, turning toward the left with a curious frown, one hand resting on the edge of the map. Beside him two Ning commanders in worn grey-brown padded jackets lean in, also looking left. On the left edge of the panel only a pointing hand in a worn dark grey-brown sleeve enters the frame, its finger resting on the map. Warm candlelight from the left, rough timber tent walls and a hanging fur cloak behind. Leave clean pale canvas at the bottom-right corner for a speech balloon."
+        }
+      ],
+      "leave": "the upper-left corner of panel 1, the left edge and lower-left corner of panel 2, and the bottom-right corner of panel 3",
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "bare",
+          "text": "数日后清晨，\n中军帐内。\n案上摊开缴获\n的舆图，\n烛火映出辽东\n轮廓。",
+          "size": 21,
+          "max_w": 280,
+          "align": "left",
+          "bare_box": [
+            0.0009,
+            0.0052,
+            0.159,
+            0.1803
+          ]
+        },
+        {
+          "speaker": "王不悔",
+          "style": "round",
+          "text": "站稳脚跟，\n远远不够。\n学毛帅——\n先收民心！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-left",
+          "face": [
+            0.2,
+            0.62,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.24,
+            0.66
+          ]
+        },
+        {
+          "speaker": "孙德彪",
+          "style": "round",
+          "text": "大人有何\n妙计？",
+          "size": 26,
+          "max_w": 170,
+          "bare_box": [
+            0.8814,
+            0.8639,
+            0.1186,
+            0.1322
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P02",
+      "title_cn": "将计就计 · 示形于敌",
+      "layout_id": "SB-006",
+      "layout_name": "上方双格压底",
+      "layout_en": "A 3-panel Chinese historical manhua comic page, 2 panels on top and 1 wide panel below (top-bottom layout), clean black ink panel borders with narrow white gutters.",
+      "setting_en": "the shabby Ning command tent and then the open training grounds and shipyard of Pi Island in early winter, cold grey daylight, drifting sawdust and breath, pale low winter sun over the rocky island.",
+      "setting_cn": "中军帐→皮岛操练场与船坞·当日",
+      "panels": [
+        {
+          "pos": "top left, medium shot",
+          "desc": "Top-left panel, medium shot: at the tent entrance on the right, a dusty Ning scout messenger in a worn grey-brown padded jacket and cloth cap kneels on one knee, one hand raised in urgent report, face turned toward the left. On the left, Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, the war robe worn and dusty, a plain dark sabre scabbard at his waist, turns sharply from the map table toward the messenger, eyes brightening with a sly spark, one hand still resting on the map. Cold grey morning light spills in behind the messenger while the brazier glows warm on the left; maps and wooden markers cover the table between them. Leave a clean pale canvas strip at the upper-left corner for a caption."
+        },
+        {
+          "pos": "top right, medium close-up",
+          "desc": "Top-right panel, medium close-up: Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, the war robe worn and dusty, a plain dark sabre scabbard at his waist, stands in the right-center of the panel, face in the upper-left-center of this panel turning slightly toward the left, raising one hand in a calm, decisive gesture, a sharp knowing smile at the corner of his mouth, eyes gleaming with scheme. Warm brazier light from the lower left carves deep shadows across his cheek; a fur cloak and rough timber tent poles blur behind him, faint smoke drifting. Leave clean pale tent canvas at the upper-right corner for a speech balloon."
+        },
+        {
+          "pos": "bottom, wide shot",
+          "desc": "Bottom wide panel, wide shot: on the left foreground Li Huaixin, a sturdy Chinese cavalry general in his thirties with a broad weathered face, thick dark eyebrows trimmed short, solid jaw with a trimmed beard, wearing steel lamellar armor over a dark red-brown padded coat and a steel helmet with a red tassel, stands with his right fist cupped in salute, face in the lower-left area of the panel, suddenly understanding. Behind and to the right stretches the rocky training ground of Pi Island, where ragged Chinese soldiers of the Ning army in worn grey-brown padded jackets and cloth caps, carrying spears and sabres, drill in neat ranks; beyond them timber shipyards show half-built wooden hulls, stacked planks and sawdust. Far up on a bare ridge at the far right, two tiny Jin scouts on horseback watch from a distance; hidden behind the ridge in a shadowed cove, a second shipyard with a larger half-built hull is covered under grey canvas and pine branches. Cold grey winter light, breath and dust in the air. Leave clean pale ground at the lower-left corner for a speech balloon."
+        }
+      ],
+      "leave": "the upper-left corner of panel 1, the upper-right corner of panel 2, and the lower-left corner of panel 3",
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "bare",
+          "text": "正议事间，\n帐外急报——\n金军探马在\n附近出没！",
+          "size": 21,
+          "max_w": 280,
+          "align": "left",
+          "bare_box": [
+            0.0,
+            0.0072,
+            0.1489,
+            0.1387
+          ]
+        },
+        {
+          "speaker": "王不悔",
+          "style": "round",
+          "text": "来得正好！\n传令下去，\n都放进来！",
+          "size": 26,
+          "max_w": 170,
+          "bare_box": [
+            0.8563,
+            0.0127,
+            0.1437,
+            0.1471
+          ]
+        },
+        {
+          "speaker": "李怀信",
+          "style": "round",
+          "text": "明白了！\n我这就去\n安排！",
+          "size": 26,
+          "max_w": 170,
+          "bare_box": [
+            0.0,
+            0.8656,
+            0.1296,
+            0.1289
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P03",
+      "title_cn": "月下渔火 · 新局将启",
+      "layout_id": "SB-023",
+      "layout_name": "三格竖叠推进",
+      "layout_en": "A 3-panel Chinese historical manhua comic page with three panels stacked vertically from top to bottom, progressing from a wide night establishing shot to a closer medium shot to a dramatic moonlit wide shot, clean black ink panel borders with narrow white gutters.",
+      "setting_en": "the rocky shore of Pi Island late at night after the camp has quieted, cold silver moonlight over a dark calm sea, dozens of tiny warm fishing-boat lanterns flickering far out on the water, sea wind and soft waves.",
+      "setting_cn": "皮岛海边·深夜·月光渔火",
+      "panels": [
+        {
+          "pos": "top, wide establishing shot",
+          "desc": "Top wide panel, wide establishing shot: late night on the rocky shore of Pi Island. In the lower-left foreground Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, the war robe worn and dusty, a plain dark sabre scabbard at his waist, stands alone on a dark reef, his back half-turned as he gazes out to the right over the sea. Far across the dark water dozens of small fishing boats drift with tiny warm lantern lights like scattered stars, several gliding toward the distant dark coastline. Cold silver moonlight lays a bright path across the waves, and the rocky islet rises in dark silhouette on the far left. Lonely, far-seeing mood. Leave a clean pale night-sky area at the upper-left corner for a caption."
+        },
+        {
+          "pos": "middle, medium shot",
+          "desc": "Middle panel, medium shot: Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, the war robe worn and dusty, a plain dark sabre scabbard at his waist, stands at the left-center of the panel, face in the upper-left-center of the panel, the sea wind lifting loose strands of black hair and the hem of his war robe, his eyes fixed on the distant lanterns with quiet resolve, right hand resting on the plain dark sabre scabbard at his waist; a plain single-edged long Chinese sabre with a simple dark iron disc guard and dark cloth-wrapped grip, the bare blade clean and unmarked, hangs sheathed at his side, not drawn. Behind him the dark sea glitters with fishing-boat lights under silver moonlight, a few cold clouds drifting. Leave a clean pale dark-sea area at the mid-left of the panel for a speech balloon."
+        },
+        {
+          "pos": "bottom, dramatic wide shot",
+          "desc": "Bottom wide panel, dramatic low-angle wide shot: the jagged dark silhouette of Pi Island rises from the moonlit sea in the center-right, shaped like a drawn sword thrusting toward the distant dark coast of Liaodong on the left horizon. Silver moonlight rims the cliff edges and the broken white ice floes drifting along the rocky shore. Tiny fishing-boat lanterns glow like scattered embers across the dark water; cold clouds part around the moon, and thin mist creeps over the waves. No figures in this panel. Ominous, resolute mood. Leave a clean pale dark-water strip at the bottom-left corner for a caption."
+        }
+      ],
+      "leave": "the upper-left sky of panel 1, the mid-left of panel 2, and the bottom-left corner of panel 3",
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "夜深，王不悔独立海边，\n望着远处闪烁的渔火。",
+          "size": 21,
+          "max_w": 280,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "王不悔",
+          "style": "round",
+          "text": "完成毛帅\n未竟之业！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "mid-left",
+          "face": [
+            0.26,
+            0.38,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.3,
+            0.42
+          ]
+        },
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "新的较量，即将开始。\n月光下，皮岛如利剑，\n直指辽东腹地……",
+          "size": 21,
+          "max_w": 260,
+          "slot": "bottom-left",
+          "align": "left"
+        }
+      ]
+    }
+  ]
+}

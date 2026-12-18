@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "王不悔指港口战船：\n退兵五百里，否则\n阿巴泰人头挂船头！",
+      "style": "caption",
+      "size": 21,
+      "max_w": 260,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "阿巴图",
+      "text": "你……\n给我三日！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 300,
+      "face": [
+        239,
+        184,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          282,
+          245
+        ]
+      }
+    },
+    {
+      "speaker": "王不悔",
+      "text": "辽东不是\n他们的天下\n早晚有一天\n我要让这片\n土地姓王！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 600,
+      "face": [
+        304,
+        614,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          348,
+          675
+        ]
+      }
+    },
+    {
+      "speaker": "王不悔",
+      "text": "传令皮岛\n勤练水师！\n明年开春\n反攻辽东！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 1344,
+      "face": [
+        761,
+        1198,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          805,
+          1259
+        ]
+      }
+    }
+  ]
+}

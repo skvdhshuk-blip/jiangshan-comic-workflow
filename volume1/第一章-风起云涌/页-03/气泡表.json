@@ -1,0 +1,66 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 260,
+    "width": 3
+  },
+  "keepout": [
+    [
+      85,
+      1310,
+      220,
+      210
+    ]
+  ],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "硝烟弥漫，王不悔\n握紧手中的刀，目光\n扫视着敌军推进的方向。",
+      "style": "caption",
+      "x": 22,
+      "y": 18,
+      "size": 21,
+      "max_w": 260,
+      "align": "left"
+    },
+    {
+      "speaker": "旁白",
+      "text": "他挺直了身躯，\n仿佛一座不可撼动的山岳。",
+      "style": "caption",
+      "x": 24,
+      "y": 425,
+      "size": 21,
+      "max_w": 270,
+      "align": "left"
+    },
+    {
+      "speaker": "王不悔",
+      "text": "弟兄们！\n守住阵地！",
+      "style": "round",
+      "x": 140,
+      "y": 1000,
+      "size": 30,
+      "max_w": 160,
+      "face": [
+        445,
+        950,
+        235,
+        290
+      ],
+      "tail": {
+        "to": [
+          590,
+          1160
+        ]
+      }
+    }
+  ]
+}

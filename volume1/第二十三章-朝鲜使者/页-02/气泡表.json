@@ -1,0 +1,82 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "王不悔冷笑：当年求援，\n你们转眼就与金人议和。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 280,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "王不悔",
+      "text": "如今金人\n又来了，才\n想起我水师",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 300,
+      "face": [
+        261,
+        522,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          304,
+          583
+        ]
+      }
+    },
+    {
+      "speaker": "李怀信",
+      "text": "大人！金军\n已渡鸭绿江\n直扑平壤！",
+      "style": "bare",
+      "size": 24,
+      "max_w": 123,
+      "x": 932,
+      "y": 453,
+      "w": 144,
+      "h": 166,
+      "align": "center"
+    },
+    {
+      "speaker": "王不悔",
+      "text": "你们的时间\n不多了。我\n可以援助，\n但有条件！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 1344,
+      "face": [
+        239,
+        1167,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          282,
+          1228
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "轰！一支火箭正中桅杆，\n火苗顺着绳索疯狂蔓延。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 280,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "金军水兵",
+      "text": "那是……\n那是……\n宁军的小船！",
+      "style": "bare",
+      "size": 22,
+      "max_w": 136,
+      "x": 929,
+      "y": 2,
+      "w": 159,
+      "h": 148,
+      "align": "center"
+    },
+    {
+      "speaker": "王不悔",
+      "text": "杀！",
+      "style": "bare",
+      "size": 30,
+      "max_w": 130,
+      "x": 0,
+      "y": 1364,
+      "w": 152,
+      "h": 168,
+      "align": "center"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "船厂西侧忽然火起，\n守军工匠纷纷奔救。\n这把火，来得正好。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 260,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "金将",
+      "text": "蓄水池\n被凿破了！",
+      "style": "bare",
+      "size": 26,
+      "max_w": 168,
+      "x": 882,
+      "y": 39,
+      "w": 196,
+      "h": 120,
+      "align": "center"
+    },
+    {
+      "speaker": "王不悔",
+      "text": "撤！",
+      "style": "bare",
+      "size": 30,
+      "max_w": 145,
+      "x": 905,
+      "y": 1362,
+      "w": 169,
+      "h": 127,
+      "align": "center"
+    }
+  ]
+}

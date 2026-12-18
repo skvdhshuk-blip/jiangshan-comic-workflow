@@ -1,0 +1,247 @@
+{
+  "no": 23,
+  "folder": "第二十三章-朝鲜使者",
+  "title": "朝鲜使者",
+  "summary": "朝鲜使臣李勖登岛求援，王不悔冷揭旧账、开出三条件；金军渡江急报传来，王不悔以朝鲜为跳板，携阿巴泰同赴王京。",
+  "pages": [
+    {
+      "page": "P01",
+      "title_cn": "登岛求援",
+      "layout_id": "SB-004",
+      "layout_name": "顶部大格开场",
+      "layout_en": "A 3-panel Chinese historical manhua comic page, 1 wide panel on top and 2 panels below (top-bottom layout), clean black ink panel borders with narrow white gutters.",
+      "setting_en": "inside the Ning council hall on Pi Island on a cold winter day, sandalwood incense smoke curling from a bronze burner, a low wooden table with a tea set and a rolled letter, cold grey-blue light from a lattice window cutting through the warm dim interior, tense silence.",
+      "setting_cn": "皮岛议事厅·冬日·檀香袅袅",
+      "panels": [
+        {
+          "pos": "top, wide establishing shot",
+          "desc": "Wide establishing shot inside a dim timber council hall on Pi Island, incense smoke curling up. On the right Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, the war robe worn and dusty, a plain dark sabre scabbard at his waist, sits behind a low table holding a tea cup, face at upper-right-center, eyes cool and unhurried; on the left Yi Huk, a nervous Korean court envoy in his forties with a thin face and a wispy mustache, wearing a blue Korean official's robe and a black winged official hat, kneels on a mat, face at lower-left-center, sweat on his brow; a blank rolled letter with no writing lies on the table; cold grey-blue window light from the left against warm lamp glow. Testing mood. Leave a clean pale area at the upper-left corner for a caption."
+        },
+        {
+          "pos": "bottom left, medium shot",
+          "desc": "Medium shot on the bottom-left panel: Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, the war robe worn and dusty, a plain dark sabre scabbard at his waist, sets his porcelain tea cup down on the wooden table with two fingers, the cup landing with quiet weight, a faint cold smile curling at the corner of his mouth, his face at the center of the panel, eyes lifting toward the right; an instant before his sleeve hangs motionless above the table, the next moment his gaze sharpens like a drawn blade; sandalwood incense smoke and tea steam drift through the warm lamp glow, the lattice window and a hanging fur cloak blurred behind. Leave a clean pale area at the lower-left corner of the panel for a speech balloon."
+        },
+        {
+          "pos": "bottom right, medium close-up",
+          "desc": "Medium close-up on the bottom-right panel: Yi Huk, a nervous Korean court envoy in his forties with a thin face and a wispy mustache, wearing a blue Korean official's robe and a black winged official hat, presses both palms to the floor and bows low, his forehead nearly touching the mat, his face at the lower-center of the panel, eyes squeezed shut, cold sweat on his temples, sleeves quivering; in the left foreground the dark sleeve of Wang Buhui rests on the edge of the low table; incense smoke curls through the warm lamp glow while cold grey window light rims the Korean envoy's shoulders; the blank letter lies on the floor between them. Leave a clean pale area at the bottom-right corner of the panel for a speech balloon."
+        }
+      ],
+      "leave": "the upper-left smoke area of panel 1, the lower-left corner of panel 2, and the bottom-right corner of panel 3",
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "朝鲜礼曹参议李勖\n登岛求援，王不悔\n却不紧不慢端起茶盏。",
+          "size": 21,
+          "max_w": 260,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "王不悔",
+          "style": "round",
+          "text": "李参议远道\n而来，不知\n所为何事？",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-left",
+          "face": [
+            0.26,
+            0.7,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.3,
+            0.74
+          ]
+        },
+        {
+          "speaker": "李勖",
+          "style": "round",
+          "text": "我朝鲜世代\n臣服大宁，\n金人压境，\n特来请援！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-right",
+          "face": [
+            0.68,
+            0.78,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.72,
+            0.82
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P02",
+      "title_cn": "旧账急报",
+      "layout_id": "SB-006",
+      "layout_name": "上二下一 · 底部大格",
+      "layout_en": "A 3-panel Chinese historical manhua comic page, 2 panels on top and 1 wide panel below (top-bottom layout), clean black ink panel borders with narrow white gutters.",
+      "setting_en": "inside the Ning council hall on Pi Island in winter, cold grey-blue light from the lattice window mixing with warm lamp glow, sandalwood incense smoke drifting across the low table, the air turning cold and sharp.",
+      "setting_cn": "皮岛议事厅·旧账重提·急报忽至",
+      "panels": [
+        {
+          "pos": "top left, medium shot",
+          "desc": "Medium shot on the top-left panel: Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, the war robe worn and dusty, a plain dark sabre scabbard at his waist, rises from behind the low wooden table with one hand resting on the table edge and his shoulders squared, his face in the lower-left-center of the panel, a cold smile on his lips, eyes sharp and mocking as he looks down toward the right; a heartbeat earlier he sat calm and unmoving, now he rises like a drawn blade; steam curls from the tea cup on the table, sandalwood smoke drifts, cold window light from the left cuts across his cheek against the warm lamp glow; the lattice window and a hanging fur cloak behind. Leave a clean pale area at the upper-left corner of the panel for a caption and another clean pale area along the left edge below it for a speech balloon."
+        },
+        {
+          "pos": "top right, medium shot",
+          "desc": "Medium shot on the top-right panel: Li Huaixin, a sturdy Chinese cavalry general in his thirties with a broad weathered face, thick dark eyebrows trimmed short, solid jaw with a trimmed beard, wearing steel lamellar armor over a dark red-brown padded coat and a steel helmet with a red tassel, bursts into the hall from the right, striding forward with one hand raised in urgency, his face in the lower-right-center of the panel, brows knitted, mouth open as he reports, dust of travel on his armor; behind him the heavy door curtain still sways and cold grey winter light spills in from the doorway, while warm lamplight glows on his left side; wooden floorboards and a stack of spears blurred behind. Leave a clean pale area at the right edge of the panel at middle height for a speech balloon."
+        },
+        {
+          "pos": "bottom, wide dramatic shot",
+          "desc": "Wide shot across the bottom panel: on the left Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, the war robe worn and dusty, a plain dark sabre scabbard at his waist, walks slowly to the tall lattice window with his back half turned, gazing at the pale grey line where the winter sea meets the sky, his face at the lower-left-center of the panel, calm and unreadable; on the right kneels Yi Huk, a nervous Korean court envoy in his forties with a thin face and a wispy mustache, wearing a blue Korean official's robe and a black winged official hat, collapsed forward on his mat, face lifted in ashen horror, mouth open without sound; cold grey-blue window light pours over the floor while incense smoke hangs in the warm lamp glow. Ominous stillness. Leave a clean pale area at the bottom-left corner of the panel for a speech balloon."
+        }
+      ],
+      "leave": "the upper-left corner and the left edge below it of panel 1, the right edge at middle height of panel 2, and the bottom-left corner of panel 3",
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "王不悔冷笑：当年求援，\n你们转眼就与金人议和。",
+          "size": 21,
+          "max_w": 280,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "王不悔",
+          "style": "round",
+          "text": "如今金人\n又来了，才\n想起我水师",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-left",
+          "face": [
+            0.24,
+            0.34,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.28,
+            0.38
+          ]
+        },
+        {
+          "speaker": "李怀信",
+          "style": "round",
+          "text": "大人！金军\n已渡鸭绿江\n直扑平壤！",
+          "size": 26,
+          "max_w": 170,
+          "bare_box": [
+            0.8566,
+            0.2949,
+            0.1324,
+            0.1081
+          ]
+        },
+        {
+          "speaker": "王不悔",
+          "style": "round",
+          "text": "你们的时间\n不多了。我\n可以援助，\n但有条件！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-left",
+          "face": [
+            0.22,
+            0.76,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.26,
+            0.8
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P03",
+      "title_cn": "海图定计",
+      "layout_id": "SB-033",
+      "layout_name": "左右对峙",
+      "layout_en": "A 3-panel Chinese historical manhua comic page with one tall panel on the left and two panels stacked on the right, dramatic diagonal gutters, clean black ink panel borders with narrow white gutters; the left panel is wide and tall, the two right panels are similar in size.",
+      "setting_en": "inside the Ning council hall on Pi Island in winter, cold grey-blue window light and warm lamp glow, sandalwood incense smoke drifting over a low table with an unrolled sea chart drawn in plain ink lines with no writing, a tense quiet before nightfall.",
+      "setting_cn": "皮岛议事厅·立约画押·夜海新局",
+      "panels": [
+        {
+          "pos": "left, tall panel, dramatic full shot",
+          "desc": "Tall shot filling the left panel: Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, the war robe worn and dusty, a plain dark sabre scabbard at his waist, stands before the tall lattice window, half turned with three fingers raised as he states his terms, his face at the upper-left-center of the panel, eyes gleaming with cool certainty; below him Yi Huk, a nervous Korean court envoy in his forties with a thin face and a wispy mustache, wearing a blue Korean official's robe and a black winged official hat, kneels at the low table, pressing his thumb onto the blank agreement paper beside a red ink pad; cold window light outlines Wang while warm lamp glow lights the table, pale winter sea beyond the window. Leave a clean pale area at the upper-left corner for a caption and along the left edge above middle height for a speech balloon."
+        },
+        {
+          "pos": "top right, close-up",
+          "desc": "Close-up on the top-right panel: Yi Huk, a nervous Korean court envoy in his forties with a thin face and a wispy mustache, wearing a blue Korean official's robe and a black winged official hat, leans low over the low table with a trembling hand pressing his thumb onto the blank agreement paper beside a red ink pad, no writing on the paper, his face in the upper-center-right of the panel, sweat running down his jaw, eyes fixed nervously on the page, lips tight; the calm hand of Wang Buhui holds the edge of the paper in the left foreground; beside the table Li Huaixin stands watching with arms folded; warm lamplight glows on the paper, sandalwood smoke curls behind. Leave a clean pale area at the lower-right corner of the panel for a speech balloon."
+        },
+        {
+          "pos": "bottom right, atmospheric night shot",
+          "desc": "Night shot in the bottom-right panel: moonlight pours over the quiet harbor of Pi Island, tall masts casting long shadows; on the stone dock Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, the war robe worn and dusty, a plain dark sabre scabbard at his waist, stands holding a rolled sea chart, his face at the lower-center-right of the panel, a faint cold smile toward the dark sea line; beside him Li Huaixin, a sturdy Chinese cavalry general in his thirties with a broad weathered face, thick dark eyebrows trimmed short, solid jaw with a trimmed beard, wearing steel lamellar armor over a dark red-brown padded coat and a steel helmet with a red tassel, listens silently; a guarded tent glows faintly between dark pines; cold pale moonlight from the upper left. Leave a clean pale area at the lower-right corner for a speech balloon."
+        }
+      ],
+      "leave": "the upper-left corner and the left edge above middle height of panel 1, the lower-right corner of panel 2, and the lower-right corner of panel 3",
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "三条件：开放港口、\n水师归我节制、\n王京设大宁商馆。",
+          "size": 21,
+          "max_w": 260,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "王不悔",
+          "style": "round",
+          "text": "三日内，我\n亲赴王京。\n此事且保密",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-left",
+          "face": [
+            0.22,
+            0.3,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.26,
+            0.34
+          ]
+        },
+        {
+          "speaker": "李勖",
+          "style": "round",
+          "text": "三条皆可应\n只求大人\n速速发兵！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "mid-right",
+          "face": [
+            0.7,
+            0.34,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.74,
+            0.38
+          ]
+        },
+        {
+          "speaker": "王不悔",
+          "style": "round",
+          "text": "带上阿巴泰\n让金人知他\n还活着。",
+          "size": 26,
+          "max_w": 170,
+          "bare_box": [
+            0.8263,
+            0.8906,
+            0.1728,
+            0.1055
+          ]
+        }
+      ]
+    }
+  ]
+}

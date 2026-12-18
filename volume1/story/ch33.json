@@ -1,0 +1,261 @@
+{
+  "no": 33,
+  "folder": "第三十三章-辽东总兵",
+  "title": "辽东总兵",
+  "summary": "钦差宣旨，封王不悔为辽东总兵官，赐尚方宝剑；东林许以经略使拉拢，王不悔只知报国婉拒，范文程解围；夜望北方，担子更重。",
+  "pages": [
+    {
+      "page": "P01",
+      "title_cn": "钦差宣旨",
+      "layout_id": "SB-004",
+      "layout_name": "顶部大格开场",
+      "layout_en": "A 3-panel Chinese historical manhua comic page, 1 wide panel on top and 2 panels below (top-bottom layout), clean black ink panel borders with narrow white gutters.",
+      "setting_en": "morning in the government hall of Lushun in winter: grey stone walls and dark timber pillars, a long desk with scrolls, a brazier glowing, cold pale winter daylight through latticed windows, a few guards at the gate, sea haze beyond the wall.",
+      "setting_cn": "清晨·旅顺府衙大堂",
+      "panels": [
+        {
+          "pos": "top, wide establishing shot",
+          "desc": "Inside the Lushun government hall in winter: dark timber pillars, grey stone walls, a long desk with scrolls, a glowing brazier, cold pale daylight from the doorway on the stone floor. On the right-center Zhang Shize, a stern Ming censor in his fifties with a thin face and a short black beard, wearing a deep purple court robe with a square rank badge and a black winged official hat, and Gu Siyuan, a mild-mannered Hanlin scholar-official in his forties with a clean pale face and a thin mustache, wearing a blue scholar's robe and a black cap, step in side by side. On the left-center Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, war robe worn and dusty, a plain dark sabre scabbard at his waist, stands facing them, saluting with clasped hands. Leave clean pale wall at the upper-left corner for a caption."
+        },
+        {
+          "pos": "bottom left, medium shot",
+          "desc": "Medium shot in the hall: at the left-center Gu Siyuan, a mild-mannered Hanlin scholar-official in his forties with a clean pale face and a thin mustache, wearing a blue scholar's robe and a black cap, holds an opened imperial edict scroll of yellow silk with both hands, face in the center-left of the panel, reading aloud with formal gravity; beside him at the right Zhang Shize, a stern Ming censor in his fifties with a thin face and a short black beard, wearing a deep purple court robe with a square rank badge and a black winged official hat, stands erect with hands folded in his sleeves, eyes lowered in solemn respect; behind them dark timber pillars, a glowing brazier and a latticed window with pale winter light. Leave clean pale wall along the left side above the middle of the panel for a speech balloon and the lower-left corner of the panel for a caption."
+        },
+        {
+          "pos": "bottom right, medium shot",
+          "desc": "Medium shot in the hall: at the left Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, war robe worn and dusty, a plain dark sabre scabbard at his waist, bows slightly and receives with both hands a long sword in an ornate scabbard with gold fittings and a red tassel; at the right Zhang Shize, a stern Ming censor in his fifties with a thin face and a short black beard, wearing a deep purple court robe with a square rank badge and a black winged official hat, presents the sword, his face in the lower-right-center of the panel, expression grave; warm brazier glow and pale daylight on the stone wall behind. Leave clean pale wall at the lower-right corner of the panel for a speech balloon."
+        }
+      ],
+      "leave": "the upper-left corner of panel 1, the left side above the middle and the lower-left corner of panel 2, and the lower-right corner of panel 3",
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "东海潮起潮落，旅顺\n已历月余。这日，\n京师钦差到了！",
+          "size": 21,
+          "max_w": 280,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "顾嗣元",
+          "style": "round",
+          "text": "奉天承运，\n皇帝诏曰：\n擢王不悔为\n辽东总兵官",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-left",
+          "face": [
+            0.26,
+            0.62,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.305,
+            0.665
+          ]
+        },
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "王不悔叩首领旨，\n得赐尚方宝剑、白银千两、\n缎匹五十。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "bottom-left",
+          "align": "left"
+        },
+        {
+          "speaker": "张世泽",
+          "style": "round",
+          "text": "尚方宝剑，\n可先斩后奏\n将军善用之",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-right",
+          "face": [
+            0.7,
+            0.79,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.745,
+            0.835
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P02",
+      "title_cn": "东林拉拢",
+      "layout_id": "SB-006",
+      "layout_name": "上二下一 · 底部大格",
+      "layout_en": "A 3-panel Chinese historical manhua comic page, 2 panels on top and 1 wide panel below (top-bottom layout), clean black ink panel borders with narrow white gutters.",
+      "setting_en": "afternoon inside the government hall of Lushun in winter: dark timber pillars, latticed windows casting pale slanted daylight on the stone floor, a glowing brazier, a long desk with scrolls and a tea tray, hanging landscape paintings on the wall, guarded quiet atmosphere.",
+      "setting_cn": "午后·府衙大堂·宾主对坐",
+      "panels": [
+        {
+          "pos": "top left, medium shot",
+          "desc": "Medium shot in the hall: at the left-center of the panel Gu Siyuan, a mild-mannered Hanlin scholar-official in his forties with a clean pale face and a thin mustache, wearing a blue scholar's robe and a black cap, leans slightly forward with one hand raised in earnest appeal, his face in the center-left of the panel, eyes warm and persuasive; behind him dark timber pillars and a latticed window with pale winter daylight, a brazier glowing low; a corner of the long desk with a rolled sea chart at the lower right. Leave clean pale wall at the upper-left corner of the panel for a caption and along the left edge below it for a speech balloon."
+        },
+        {
+          "pos": "top right, medium shot",
+          "desc": "Medium shot in the hall: at the right-center of the panel Zhang Shize, a stern Ming censor in his fifties with a thin face and a short black beard, wearing a deep purple court robe with a square rank badge and a black winged official hat, stands with hands folded in his sleeves, chin slightly lifted, his face in the upper-right-center of the panel, eyes narrow and measuring, a thin cold smile; behind him a latticed window and a hanging landscape scroll, pale afternoon light on his purple robe, a brazier glowing at the far left. Leave clean pale wall at the right side below the middle of the panel for a speech balloon."
+        },
+        {
+          "pos": "bottom, medium shot",
+          "desc": "Medium shot in the hall: at the center-left of the panel Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, war robe worn and dusty, a plain dark sabre scabbard at his waist, stands facing right, left hand cupped over his right fist in a firm military salute, back straight, his face in the upper-center-left of the panel, eyes steady and calm, neither bowed nor defiant; at the far right edge the backs and sleeves of two officials in purple and blue robes, half in shadow; the long desk and brazier at the left edge, pale winter light from the right throwing his long shadow across the stone floor. Leave clean pale stone floor at the lower-left corner of the panel for a speech balloon."
+        }
+      ],
+      "leave": "the upper-left corner and the left edge below it of panel 1, the right side below the middle of panel 2, and the lower-left corner of panel 3",
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "礼毕，顾嗣元提起朝局：\n毛帅遇难，辽东危如累卵；\n周延儒等奸佞当道。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "顾嗣元",
+          "style": "round",
+          "text": "光复旅顺，\n将军正可\n恢复辽东！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-left",
+          "face": [
+            0.26,
+            0.27,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.305,
+            0.315
+          ]
+        },
+        {
+          "speaker": "张世泽",
+          "style": "round",
+          "text": "保举将军为\n辽东经略使\n须同进退！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "mid-right",
+          "face": [
+            0.7,
+            0.3,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.745,
+            0.345
+          ]
+        },
+        {
+          "speaker": "王不悔",
+          "style": "round",
+          "text": "臣一介武夫\n只知报国，\n朝中之事\n恕难从命！",
+          "size": 26,
+          "max_w": 170,
+          "bare_box": [
+            0.0055,
+            0.8568,
+            0.1792,
+            0.1139
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P03",
+      "title_cn": "夜望辽东",
+      "layout_id": "SB-023",
+      "layout_name": "三格竖叠推进",
+      "layout_en": "A 3-panel Chinese historical manhua comic page with three panels stacked vertically from top to bottom, progressing from a wide shot to a closer shot to a dramatic close-up, clean black ink panel borders with narrow white gutters.",
+      "setting_en": "late afternoon into deep night over Lushun in winter: the government hall doorway with pale daylight fading, then the stone city wall under a dark blue night sky, stars and a cold moon over the black northern sea, sea wind, torchlight orange along the battlements.",
+      "setting_cn": "黄昏至深夜·府衙门口·旅顺城头",
+      "panels": [
+        {
+          "pos": "top, wide interior shot",
+          "desc": "At the hall doorway in parting light: at the left-center Fan Wencheng, a slender Jin strategist in his forties with a pale refined face, narrow calculating eyes and a thin mustache, wearing a dark scholar's robe over a fur collar and a black cap, stands at the threshold, bowing slightly with hands clasped in formal greeting, his face in the upper-left-center of the panel, a faint composed smile in his narrow eyes; inside the hall at the right Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, war robe worn and dusty, a plain dark sabre scabbard at his waist, turns from the desk with a glint of relief in his eyes; at the far right edge two envoys in purple and blue robes turn their heads toward the door; pale dusk light and brazier glow. Leave clean pale wall at the upper-left corner of the panel for a speech balloon."
+        },
+        {
+          "pos": "middle, medium shot",
+          "desc": "Middle of the hall as the envoys take their leave: on the left Zhang Shize, a stern Ming censor in his fifties with a thin face and a short black beard, wearing a deep purple court robe with a square rank badge and a black winged official hat, walks toward the door; at the left-center Gu Siyuan, a mild-mannered Hanlin scholar-official in his forties with a clean pale face and a thin mustache, wearing a blue scholar's robe and a black cap, pauses and turns his head back, his face in the center-left of the panel, eyes full of unspoken meaning; behind them dark timber pillars, the open doorway with pale dusk light and a glowing brazier. Leave clean pale wall along the left side at mid-height of the panel for a speech balloon."
+        },
+        {
+          "pos": "bottom, dramatic night shot",
+          "desc": "Night on the Lushun city wall: at the left-center of the panel Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, war robe worn and dusty, a plain dark sabre scabbard at his waist, stands in three-quarter profile facing right, hands clasped behind his back, face in the center-left of the panel, eyes calm and deep, gazing north over the dark sea; torch flames flicker along the battlements, wind stirring his loose hair; behind him a ragged Chinese soldier of the Ning army in a worn grey-brown padded jacket and cloth cap stands guard with a spear; on the right the vast black northern sea under a starry night sky, the dark Liaodong coast faint on the horizon, cold moonlight on the waves. Leave clean dark shadow at the lower-left corner for a speech balloon and clean dark night sky at the lower-right corner for a caption."
+        }
+      ],
+      "leave": "the upper-left corner of panel 1, the left side at mid-height of panel 2, and the lower-left corner and lower-right corner of panel 3",
+      "bubbles": [
+        {
+          "speaker": "范文程",
+          "style": "round",
+          "text": "说得极是！\n草民范文程\n金寇当前，\n内争是大忌",
+          "size": 26,
+          "max_w": 170,
+          "slot": "top-left",
+          "face": [
+            0.24,
+            0.1,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.285,
+            0.145
+          ]
+        },
+        {
+          "speaker": "顾嗣元",
+          "style": "round",
+          "text": "将军珍重。\n他日若有需\n东林同僚\n必当效力。",
+          "size": 26,
+          "max_w": 170,
+          "slot": "mid-left",
+          "face": [
+            0.26,
+            0.4,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.305,
+            0.445
+          ]
+        },
+        {
+          "speaker": "王不悔",
+          "style": "round",
+          "text": "辽东总兵，\n看似荣耀，\n担子却更重\n金寇不除，\n何以安民？",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-left",
+          "face": [
+            0.24,
+            0.78,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.285,
+            0.825
+          ]
+        },
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "夜色渐深，海潮声声。\n东林、周党、金廷，\n各方角力未歇……",
+          "size": 21,
+          "max_w": 280,
+          "slot": "bottom-right",
+          "align": "left"
+        }
+      ]
+    }
+  ]
+}

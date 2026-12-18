@@ -1,0 +1,75 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "王不悔指着\n舆图：托尔恭\n调走主力，\n旅顺守军\n必然空虚。",
+      "style": "bare",
+      "size": 21,
+      "max_w": 147,
+      "x": 6,
+      "y": 11,
+      "w": 172,
+      "h": 255,
+      "align": "center"
+    },
+    {
+      "speaker": "王不悔",
+      "text": "攻取旅顺，\n时机到了！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 300,
+      "face": [
+        217,
+        460,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          261,
+          522
+        ]
+      }
+    },
+    {
+      "speaker": "李怀信",
+      "text": "战船待修，\n火炮不足，\n大人三思！",
+      "style": "bare",
+      "size": 26,
+      "max_w": 130,
+      "x": 931,
+      "y": 520,
+      "w": 152,
+      "h": 216,
+      "align": "center"
+    },
+    {
+      "speaker": "王不悔",
+      "text": "不打水战\n放阿巴泰\n回去策反\n旅顺守军",
+      "style": "bare",
+      "size": 26,
+      "max_w": 122,
+      "x": 940,
+      "y": 1269,
+      "w": 143,
+      "h": 239,
+      "align": "center"
+    }
+  ]
+}

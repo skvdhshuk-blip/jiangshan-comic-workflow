@@ -1,0 +1,250 @@
+{
+  "no": 30,
+  "folder": "第三十章-两封密信",
+  "title": "两封密信",
+  "summary": "范文程密信点破洪台吉一箭双雕，胡全密信又牵出范府与东林；王不悔当机立断，深夜荒庙改约明晚动手，胡全现身请托看住范文程。",
+  "pages": [
+    {
+      "page": "P01",
+      "title_cn": "两封密信 · 一箭双雕",
+      "layout_id": "SB-001",
+      "layout_name": "四格 2×2",
+      "layout_en": "A 4-panel Chinese historical manhua comic page in a 2×2 grid, clean black ink panel borders with narrow white gutters.",
+      "setting_en": "Inside the shabby Ning command tent on Pi Island in the morning, a rough wooden table with letters, candle stub and tea cups, warm lamp glow against cold grey winter daylight, paper and broken wax seals scattered on the wood.",
+      "setting_cn": "清晨·皮岛中军帐·案上两封密信",
+      "panels": [
+        {
+          "pos": "top left, close shot",
+          "desc": "Inside the shabby Ning command tent: on the left-center of the panel Li Huaixin, a sturdy Chinese cavalry general in his thirties with a broad weathered face, thick dark eyebrows trimmed short, solid jaw with a trimmed beard, wearing steel lamellar armor over a dark red-brown padded coat and a steel helmet with a red tassel, hands a sealed bamboo letter tube across the table; on the right Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, a plain dark sabre scabbard at his waist, takes the tube with both hands, eyes already fixed on the red wax seal; a rough wooden table below with an oil lamp, a candle stub and scattered letters; cold grey morning light through the tent flap, warm lamp glow. Leave a clean pale area at the top-left corner of the panel for a caption."
+        },
+        {
+          "pos": "top right, close-up",
+          "desc": "Inside the tent, close-up: in the center-left of the panel Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, a plain dark sabre scabbard at his waist, holds the opened letter in one hand and taps its edge with the other, lips curled in a cold knowing sneer, eyes glinting, his face in the center-left area of the panel; the broken red wax seal lying on the table below, an oil lamp glowing warm at the lower left; the blurred tent wall and a hanging fur cloak behind. Leave a clean dark area at the upper-right of the panel for a speech balloon."
+        },
+        {
+          "pos": "bottom left, close shot",
+          "desc": "Inside the tent: on the right side of the panel Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, a plain dark sabre scabbard at his waist, leans over the table, feeding a second letter into the flame of a candle stub, the paper curling and glowing orange at the edges, his face in the upper-right area of the panel lit from below, grim and unreadable; on the left edge the blurred armored arm of Li Huaixin holding the empty letter tube; ash flakes and smoke curling upward, scattered maps and tea cups on the wood, deep shadows. Leave a clean dark area at the bottom-left corner of the panel for a caption."
+        },
+        {
+          "pos": "bottom right, medium shot",
+          "desc": "Inside the tent: in the center of the panel Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, a plain dark sabre scabbard at his waist, slams his palm down on the wooden table and rises decisively, sleeves flaring, face set with fierce resolve, his face in the center-left area of the panel; on the right Li Huaixin, a sturdy Chinese cavalry general in his thirties with a broad weathered face, thick dark eyebrows trimmed short, solid jaw with a trimmed beard, wearing steel lamellar armor over a dark red-brown padded coat and a steel helmet with a red tassel, starts in surprise, half rising; the oil lamp jumps on the table, letters scattering. Leave a clean dark area at the lower-right of the panel for a speech balloon."
+        }
+      ],
+      "leave": "the top-left corner of panel 1, the upper-right of panel 2, the bottom-left corner of panel 3, and the lower-right of panel 4",
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "范文程密信送到。\n王不悔验过火漆，\n展开细读，眉头紧锁。",
+          "size": 21,
+          "max_w": 260,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "王不悔",
+          "style": "round",
+          "text": "一箭双雕！\n借萨尔虎部\n除掉托尔恭\n逼旅顺自乱",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-right",
+          "face": [
+            0.64,
+            0.22,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.685,
+            0.265
+          ]
+        },
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "第二封信来自胡全：\n他自称奉范府密令而来，\n东林党也插手辽东了。",
+          "size": 21,
+          "max_w": 280,
+          "slot": "bottom-left",
+          "align": "left"
+        },
+        {
+          "speaker": "王不悔",
+          "style": "round",
+          "text": "备马！\n我要去见\n阿巴泰。",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-right",
+          "face": [
+            0.64,
+            0.64,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.685,
+            0.685
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P02",
+      "title_cn": "深夜荒庙 · 改约明晚",
+      "layout_id": "SB-033",
+      "layout_name": "左右对峙",
+      "layout_en": "A 3-panel Chinese historical manhua comic page with one tall panel on the left and two panels stacked on the right, dramatic diagonal gutters, clean black ink panel borders with narrow white gutters.",
+      "setting_en": "Deep night inside a ruined wayside shrine outside Lushun, cold moonlight through broken roof beams, a small fire flickering among fallen tiles, peeling mud walls and a cracked altar, shadows and wind; then the dark temple doorway open to the night hills.",
+      "setting_cn": "深夜·旅顺城外荒庙",
+      "panels": [
+        {
+          "pos": "left, tall panel, medium-wide shot",
+          "desc": "Deep night inside a ruined wayside shrine outside Lushun: cold moonlight slants through broken roof beams, a small fire flickers between two men; on the left-center of the panel Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, a plain dark sabre scabbard at his waist, sits on a broken step leaning forward, hands clasped, eyes urgent and firm, his face in the upper-left area of the panel; on the right Abatai, a tall Jin prince-general in his forties with a narrow face, deep-set eyes and a long mustache, wearing dark blue lamellar armor and a fur-trimmed helmet, a dark cloak over his shoulders, sits opposite him across the fire, tense and wary, hand near his belt, his face in the center-right area; peeling mud walls behind. Leave a clean dark area at the top-left corner and upper-left of the panel for a caption and a speech balloon."
+        },
+        {
+          "pos": "top right, medium shot",
+          "desc": "Inside the ruined shrine: in the left-center of the panel Abatai, a tall Jin prince-general in his forties with a narrow face, deep-set eyes and a long mustache, wearing dark blue lamellar armor and a fur-trimmed helmet, a dark cloak over his shoulders, his face in the center-left area of the panel, rises from the fire-lit floor, one hand pressed to his chest in a quick salute, eyes narrowing as he makes up his mind, then nodding firmly; behind him the cracked mud wall and a broken lattice window frame the cold moonlit night; embers drift through the air. Leave a clean dark area at the lower-right of the panel for a speech balloon."
+        },
+        {
+          "pos": "bottom right, medium shot",
+          "desc": "At the doorway of the ruined shrine deep in the night: in the left-center of the panel Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, a plain dark sabre scabbard at his waist, has half turned toward the door, hand dropping to his belt, eyes sharp with sudden alertness, his face in the center-left area of the panel; in the doorway on the right Hu Quan, a vigorous old merchant in his late fifties with a short grey beard, bright piercing eyes and a composed smile, wearing a rich dark brocade robe and a plain black merchant's cap, stands silently in the cold moonlight, hands tucked into his sleeves, his face in the lower-right area of the panel, eyes bright with amusement; the broken door frame, dark moonlit hills and thin night mist beyond. Leave a clean dark area at the lower-right corner of the panel for a speech balloon."
+        }
+      ],
+      "leave": "the top-left corner and upper-left of panel 1, the lower-right of panel 2, and the lower-right corner of panel 3",
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "bare",
+          "text": "旅顺荒庙，\n王不悔赶来，\n与阿巴泰\n密会。",
+          "size": 21,
+          "max_w": 260,
+          "align": "left",
+          "bare_box": [
+            0.0303,
+            0.026,
+            0.1434,
+            0.1016
+          ]
+        },
+        {
+          "speaker": "王不悔",
+          "style": "round",
+          "text": "计划有变，\n明晚动手。",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-left",
+          "face": [
+            0.26,
+            0.3,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.305,
+            0.345
+          ]
+        },
+        {
+          "speaker": "阿巴泰",
+          "style": "round",
+          "text": "好！我这就\n回去安排。",
+          "size": 26,
+          "max_w": 170,
+          "bare_box": [
+            0.8355,
+            0.4115,
+            0.1425,
+            0.0924
+          ]
+        },
+        {
+          "speaker": "胡全",
+          "style": "round",
+          "text": "王帅好\n魄力啊。",
+          "size": 26,
+          "max_w": 170,
+          "bare_box": [
+            0.8382,
+            0.8854,
+            0.1379,
+            0.0938
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P03",
+      "title_cn": "荒庙夜谈 · 看住一人",
+      "layout_id": "SB-027",
+      "layout_name": "动作分解",
+      "layout_en": "A 3-panel Chinese historical manhua comic page, 2 panels on top and 1 wide panel below (top-bottom layout), clean black ink panel borders with narrow white gutters.",
+      "setting_en": "Inside the ruined wayside shrine outside Lushun at deep night, small firelight on cracked walls and broken tiles, cold moonlight through the doorway; far off through the open door, the dark Jin camp on the edge of the city with one silent unlit tent under the cold moon.",
+      "setting_cn": "深夜·旅顺城外荒庙 → 远处金营",
+      "panels": [
+        {
+          "pos": "top left, medium shot",
+          "desc": "Inside the ruined wayside shrine at deep night: on the right-center of the panel Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, a plain dark sabre scabbard at his waist, sits by the small fire, leaning forward with his elbows on his knees, one hand raised in a calm questioning gesture, eyes steady and testing, his face in the upper-right area of the panel; on the left edge the blurred brocade sleeve of Hu Quan; cracked mud walls, drifting embers, cold moonlight through the broken roof. Leave a clean dark area at the top-left corner and the upper-left of the panel for a caption and a speech balloon."
+        },
+        {
+          "pos": "top right, close-up",
+          "desc": "Inside the ruined shrine, close-up: in the center-left of the panel Hu Quan, a vigorous old merchant in his late fifties with a short grey beard, bright piercing eyes and a composed smile, wearing a rich dark brocade robe and a plain black merchant's cap, folds his hands into his sleeves with an unhurried, knowing smile, firelight flickering in his bright eyes, his face in the center-left area of the panel; behind him the cracked mud wall and a broken lattice window showing the cold moonlit night; embers glowing. Leave a clean pale firelit area at the lower-right of the panel for a speech balloon."
+        },
+        {
+          "pos": "bottom, wide shot",
+          "desc": "A wide shot inside the ruined shrine at night, looking out through the broken doorway: on the left-center of the panel Hu Quan, a vigorous old merchant in his late fifties with a short grey beard, bright piercing eyes and a composed smile, wearing a rich dark brocade robe and a plain black merchant's cap, stands with hands folded in his sleeves, calm and smiling, his face in the center-left area of the panel; on the right-center Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, a plain dark sabre scabbard at his waist, stands facing him, eyes cold and calculating, his face in the center-right area of the panel; beyond the broken door the distant Jin camp outside Lushun, one unlit silent tent under moonlight, mist drifting; a few embers in the foreground. Leave a clean dark area at the lower-left of the panel for a speech balloon."
+        }
+      ],
+      "leave": "the top-left corner and upper-left of panel 1, the lower-right of panel 2, and the lower-left of panel 3",
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "胡全不请自来，立于庙门；\n王不悔淡然试探，\n两人心照不宣。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "王不悔",
+          "style": "round",
+          "text": "明晚动手，\n请先生看住\n一个人。",
+          "size": 26,
+          "max_w": 170,
+          "bare_box": [
+            0.0276,
+            0.1562,
+            0.1553,
+            0.0866
+          ]
+        },
+        {
+          "speaker": "胡全",
+          "style": "round",
+          "text": "饮食里做了\n手脚，此刻\n正在昏睡。",
+          "size": 26,
+          "max_w": 170,
+          "bare_box": [
+            0.8033,
+            0.373,
+            0.1801,
+            0.1139
+          ]
+        },
+        {
+          "speaker": "胡全",
+          "style": "round",
+          "text": "等他醒来，\n旅顺已是\n王帅的了。",
+          "size": 26,
+          "max_w": 170,
+          "bare_box": [
+            0.0101,
+            0.8034,
+            0.1903,
+            0.1133
+          ]
+        }
+      ]
+    }
+  ]
+}

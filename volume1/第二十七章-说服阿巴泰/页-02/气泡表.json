@@ -1,0 +1,84 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "王不悔立军令状\n家眷留岛为质，\n破城团聚；金廷\n易主，可位列\n王侯。",
+      "style": "bare",
+      "size": 20,
+      "max_w": 152,
+      "x": 2,
+      "y": 12,
+      "w": 177,
+      "h": 170,
+      "align": "center"
+    },
+    {
+      "speaker": "王不悔",
+      "text": "你的旧部，\n已成弃子。\n会怎么想？",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 300,
+      "face": [
+        217,
+        368,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          261,
+          430
+        ]
+      }
+    },
+    {
+      "speaker": "阿巴泰",
+      "text": "想让我回去\n策反旅顺？\n痴人说梦！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 900,
+      "face": [
+        282,
+        921,
+        108,
+        153
+      ],
+      "tail": {
+        "to": [
+          337,
+          998
+        ]
+      }
+    },
+    {
+      "speaker": "王不悔",
+      "text": "三日后，\n送你回旅顺\n依计行事。",
+      "style": "bare",
+      "size": 26,
+      "max_w": 147,
+      "x": 912,
+      "y": 1329,
+      "w": 172,
+      "h": 183,
+      "align": "center"
+    }
+  ]
+}

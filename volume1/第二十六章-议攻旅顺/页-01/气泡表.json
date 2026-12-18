@@ -1,0 +1,75 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "夜深人静，\n中军帐灯火\n犹明。探子\n急报：金军\n主力撤离\n旅顺。",
+      "style": "bare",
+      "size": 21,
+      "max_w": 114,
+      "x": 12,
+      "y": 12,
+      "w": 133,
+      "h": 278,
+      "align": "center"
+    },
+    {
+      "speaker": "探子",
+      "text": "紧急军报！\n托尔恭主力\n已撤旅顺\n调往盛京！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 300,
+      "face": [
+        261,
+        522,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          304,
+          583
+        ]
+      }
+    },
+    {
+      "speaker": "王不悔",
+      "text": "传令：三更\n众将议事！",
+      "style": "bare",
+      "size": 25,
+      "max_w": 129,
+      "x": 12,
+      "y": 1288,
+      "w": 150,
+      "h": 197,
+      "align": "center"
+    },
+    {
+      "speaker": "旁白",
+      "text": "子时刚过，\n李怀信带将校\n入帐分列，\n王不悔在舆图\n前沉吟。",
+      "style": "bare",
+      "size": 21,
+      "max_w": 131,
+      "x": 923,
+      "y": 1336,
+      "w": 153,
+      "h": 188,
+      "align": "center"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [
+    [
+      455,
+      1035,
+      70,
+      110
+    ]
+  ],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "大宁永和十年，初冬。辽东与朝鲜之间的皮岛，\n海面浮着薄冰。金军船队压境，桅杆如林。",
+      "style": "caption",
+      "x": 300,
+      "y": 20,
+      "size": 21,
+      "max_w": 470,
+      "align": "left"
+    },
+    {
+      "speaker": "宁军士兵",
+      "text": "大人，敌军\n来得好快！",
+      "style": "round",
+      "x": 318,
+      "y": 842,
+      "size": 26,
+      "max_w": 160,
+      "face": [
+        335,
+        1005,
+        80,
+        80
+      ],
+      "tail": {
+        "to": [
+          375,
+          1030
+        ]
+      }
+    },
+    {
+      "speaker": "王不悔",
+      "text": "通知兄弟们，\n准备迎战！",
+      "style": "round",
+      "x": 18,
+      "y": 1070,
+      "size": 26,
+      "max_w": 170,
+      "face": [
+        140,
+        870,
+        115,
+        122
+      ],
+      "tail": {
+        "to": [
+          232,
+          965
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "no": 22,
+  "folder": "第二十二章-旧恨新愁",
+  "title": "旧恨新愁",
+  "summary": "皮岛大胜，王不悔于夕阳下忆起毛帅托孤与蒙冤旧事，怒斥党争误国，立誓守住海疆，又令朝鲜使者先从阿巴泰囚室前经过。",
+  "pages": [
+    {
+      "page": "P01",
+      "title_cn": "夕阳高崖 · 恍如隔世",
+      "layout_id": "SB-033",
+      "layout_name": "左大竖格 · 右双格",
+      "layout_en": "A 3-panel Chinese historical manhua comic page with one tall panel on the left and two panels stacked on the right, dramatic diagonal gutters, clean black ink panel borders with narrow white gutters.",
+      "setting_en": "sunset over the high cliff of Pi Island camp: the low red-orange sun sinking toward the sea, long shadows across the frozen grass and rocks, the camp wharf and moored captured warships glowing amber below, cold blue dusk gathering at the edges, thin ice along the shore.",
+      "setting_cn": "黄昏·皮岛大营高崖·夕阳",
+      "panels": [
+        {
+          "pos": "left, tall panel, wide establishing shot",
+          "desc": "Tall establishing shot from the high cliff above the Ning camp: the setting sun hangs low over the cold sea, staining the sky orange and crimson; far below on the right the wharf of a ragged Chinese military camp is crowded with cheering soldiers of the Ning army in worn grey-brown padded jackets and cloth caps, hauling captured Jin warships into the timber dock with ropes, hulls packed side by side; on the cliff edge at the upper centre stands Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, war robe spattered with soot and blood, torn at the shoulder, a plain dark sabre scabbard at his waist, hands clasped behind his back, face in the centre-right area turned toward the sunset, expression quiet and solemn; sparse dry pines and frozen grass on the rocky summit. Leave clean pale sky at the upper-left of the panel for a caption."
+        },
+        {
+          "pos": "top right, medium shot",
+          "desc": "Medium shot on the cliff edge at sunset: on the right side of the panel Li Huaixin, a sturdy Chinese cavalry general in his thirties with a broad weathered face, thick dark eyebrows trimmed short, solid jaw with a trimmed beard, wearing steel lamellar armor over a dark red-brown padded coat and a steel helmet with a red tassel, stands a few paces behind with a respectful, worried face, his mouth slightly open as he calls softly, one hand lifted tentatively; in the left foreground the back and shoulder of Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, war robe spattered with soot and blood, torn at the shoulder, fill the frame, unmoving; behind them the orange sun sinks over the cold grey sea, dry grass and rock edges rimmed with warm light. Leave clean warm sky at the upper-right corner of the panel for a speech balloon."
+        },
+        {
+          "pos": "bottom right, close-up",
+          "desc": "Close-up at sunset: in the centre-right of the panel Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, war robe spattered with soot and blood, torn at the shoulder, a plain dark sabre scabbard at his waist, does not turn his head, his profile lit by the low orange sun, eyes distant with old memories, loose strands of his topknot in the sea wind; in the lower-left foreground the blurred armoured shoulder of Li Huaixin, a sturdy Chinese cavalry general in his thirties with a broad weathered face, thick dark eyebrows trimmed short, solid jaw with a trimmed beard, wearing steel lamellar armor over a dark red-brown padded coat and a steel helmet with a red tassel; behind him the darkening sea and first faint lanterns glowing along the wharf below. Leave clean dark sea at the lower-right of the panel for a speech balloon."
+        }
+      ],
+      "leave": "the upper-left of panel 1, the upper-right corner of panel 2, and the lower-right of panel 3",
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "夕阳西下，皮岛大营。\n生擒阿巴泰，缴获三十余艘战船，\n王不悔却负手立于高崖，默然不语。",
+          "size": 21,
+          "max_w": 380,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "李怀信",
+          "style": "round",
+          "text": "大人……",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-right",
+          "face": [0.66, 0.27, 0.08, 0.08],
+          "tail_to": [0.70, 0.31]
+        },
+        {
+          "speaker": "王不悔",
+          "style": "round",
+          "text": "这八年，恍如隔世啊。\n毛帅常说，水师就是\n咱们东江镇的根本。",
+          "size": 26,
+          "max_w": 330,
+          "slot": "bottom-right",
+          "face": [0.70, 0.76, 0.09, 0.09],
+          "tail_to": [0.745, 0.805]
+        }
+      ]
+    },
+    {
+      "page": "P02",
+      "title_cn": "永和寒冬 · 毛帅托孤",
+      "layout_id": "SB-006",
+      "layout_name": "上二下一 · 底部大格",
+      "layout_en": "A 3-panel Chinese historical manhua comic page, 2 panels on top and 1 wide panel below (top-bottom layout), clean black ink panel borders with narrow white gutters.",
+      "setting_en": "a memory of eight winters past on Pi Island: a cold grey winter sky over a timber quay and moored warships, frozen shore and bare hills, muted sepia-grey flashback tone, soft pale vignette around the edges, cold sea wind and thin snow dust in the air.",
+      "setting_cn": "回忆·八年前寒冬·皮岛码头",
+      "panels": [
+        {
+          "pos": "top left, medium-wide memory shot",
+          "desc": "Memory flashback, muted sepia-grey tone: on a windswept timber quay in winter, Mao Wenlong stands in the centre-right of the panel, shown as in a portrait of the late General Mao Wenlong, a weather-beaten old general in his fifties with a square beard, wearing an old general's armor and a fur-trimmed helmet, one hand resting on the shoulder of a kneeling young officer, his face calm and trusting; before him kneels Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, war robe worn and dusty, a plain dark sabre scabbard at his waist, face lifted up earnestly, hands clasped in salute; two other trusted officers stand behind, and moored warships with plain weathered banners (empty cloth, no writing) line the frozen quay; cold grey winter light. Leave clean pale sky at the upper-left of the panel for a caption."
+        },
+        {
+          "pos": "top right, medium two-shot",
+          "desc": "Memory flashback, muted sepia-grey tone: on the left side of the panel Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, war robe worn and dusty, a plain dark sabre scabbard at his waist, kneels on the frozen ground with his face in the centre-left area turned up in desperate plea, hands raised together, brows knitted with fear for his lord; on the right side Mao Wenlong stands, shown as in a portrait of the late General Mao Wenlong, a weather-beaten old general in his fifties with a square beard, wearing an old general's armor and a fur-trimmed helmet, looking down at him with steady, resolute eyes and a firm hand on his shoulder; moored warships and a pale winter sky behind them, thin snow blowing across the quay. Leave clean pale sky at the upper-right corner of the panel for a speech balloon."
+        },
+        {
+          "pos": "bottom, wide memory close-up",
+          "desc": "Memory flashback, muted sepia-grey tone: in the centre-right of the panel Mao Wenlong stands, shown as in a portrait of the late General Mao Wenlong, a weather-beaten old general in his fifties with a square beard, wearing an old general's armor and a fur-trimmed helmet, face in the centre-right area lit by cold winter light, one open hand raised in a calm, gently dismissive gesture, eyes serene and unshaken; far behind him on the left the small kneeling figure of Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, war robe worn and dusty, watches helplessly; moored warships with plain weathered banners (empty cloth, no writing), bare hills and a grey winter sea stretch across the background. Cold, sorrowful, solemn mood. Leave clean pale sea at the lower-right of the panel for a speech balloon."
+        }
+      ],
+      "leave": "the upper-left of panel 1, the upper-right corner of panel 2, and the lower-right of panel 3",
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "记忆回到八年前的寒冬。\n毛帅被召上岸议事，临行前\n将水师托付给心腹王不悔。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "王不悔",
+          "style": "round",
+          "text": "大帅，此去恐有不测！\n至少让属下护送……",
+          "size": 26,
+          "max_w": 300,
+          "slot": "upper-right",
+          "face": [0.60, 0.30, 0.08, 0.08],
+          "tail_to": [0.64, 0.34]
+        },
+        {
+          "speaker": "毛帅",
+          "style": "round",
+          "text": "去，虽凶险，\n却还有一线生机。\n记住，无论如何，\n都要保住这支水师！",
+          "size": 26,
+          "max_w": 280,
+          "slot": "lower-right",
+          "face": [0.62, 0.64, 0.09, 0.09],
+          "tail_to": [0.665, 0.685]
+        }
+      ]
+    },
+    {
+      "page": "P03",
+      "title_cn": "旧恨难平 · 贵客将至",
+      "layout_id": "SB-023",
+      "layout_name": "三格竖叠推进",
+      "layout_en": "A 3-panel Chinese historical manhua comic page with three panels stacked vertically from top to bottom, clean black ink panel borders with narrow white gutters. The top and middle panels are wide strips, and the bottom panel is the largest.",
+      "setting_en": "dusk turning to night on the high cliff above Pi Island camp: the last red-orange glow of sunset fading into deep blue evening, lanterns and torches beginning to light along the wharf and camp paths, cold sea wind, dark waves breaking on the rocks below.",
+      "setting_cn": "入夜·皮岛高崖·灯火次第",
+      "panels": [
+        {
+          "pos": "top strip, medium shot",
+          "desc": "Dusk on the cliff edge: in the centre-right of the panel Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, war robe spattered with soot and blood, torn at the shoulder, a plain dark sabre scabbard at his waist, has turned sharply from the sunset, face in the upper centre-right area lit by the last orange glow, eyes flashing cold as steel, one hand clenched into a fist at his side; on the left side Li Huaixin, a sturdy Chinese cavalry general in his thirties with a broad weathered face, thick dark eyebrows trimmed short, solid jaw with a trimmed beard, wearing steel lamellar armor over a dark red-brown padded coat and a steel helmet with a red tassel, stands with head lowered and eyes shadowed, silent; the sky burns crimson and violet over the darkening sea. Leave clean dim sky at the upper-right of the panel for a speech balloon."
+        },
+        {
+          "pos": "middle strip, medium two-shot",
+          "desc": "Dusk on the cliff: on the left side of the panel Li Huaixin, a sturdy Chinese cavalry general in his thirties with a broad weathered face, thick dark eyebrows trimmed short, solid jaw with a trimmed beard, wearing steel lamellar armor over a dark red-brown padded coat and a steel helmet with a red tassel, shakes his head with a heavy sigh, eyes lowered; on the right side Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, war robe spattered with soot and blood, torn at the shoulder, a plain dark sabre scabbard at his waist, stands tall with his chin lifted, face in the centre-right area, eyes burning with resolve, one hand pressed over his chest; behind them the camp wharf far below begins to glow with scattered lanterns under a violet-blue dusk sky. Leave clean dim sky at the right edge of the panel for a speech balloon."
+        },
+        {
+          "pos": "bottom strip, medium-wide night shot",
+          "desc": "Night falls over Pi Island: in the centre-right of the panel Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, war robe spattered with soot and blood, torn at the shoulder, a plain dark sabre scabbard at his waist, turns toward the left with a cold, hard face, one arm pointing down toward the camp paths; on the left side a Ning bodyguard in a worn grey-brown padded jacket and cloth cap bows hastily with cupped hands, face in the left-centre area; far below, torches bloom along the wharf, where a guarded prison hut stands ringed by torch-bearing guards, and on the dark water a lantern-lit boat with plain banners (empty cloth, no writing) glides toward the quay; black waves break white against the rocks. Leave clean dark night sky at the bottom-left corner for a caption and at the bottom-right corner for a speech balloon."
+        }
+      ],
+      "leave": "the upper-right of panel 1, the right edge of panel 2, the bottom-left corner and the bottom-right corner of panel 3",
+      "bubbles": [
+        {
+          "speaker": "王不悔",
+          "style": "round",
+          "text": "平反？平反又有何用？\n能让毛帅活过来吗？",
+          "size": 26,
+          "max_w": 300,
+          "slot": "upper-right",
+          "face": [0.60, 0.12, 0.08, 0.08],
+          "tail_to": [0.64, 0.16]
+        },
+        {
+          "speaker": "王不悔",
+          "style": "round",
+          "text": "所以我们更要把\n这支水师带好，\n替毛帅守住海疆！",
+          "size": 26,
+          "max_w": 260,
+          "slot": "mid-right",
+          "face": [0.64, 0.43, 0.08, 0.08],
+          "tail_to": [0.68, 0.47]
+        },
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "亲兵急报：朝鲜使者求见。\n王不悔神色骤冷，望向囚室。",
+          "size": 21,
+          "max_w": 320,
+          "slot": "bottom-left",
+          "align": "left"
+        },
+        {
+          "speaker": "王不悔",
+          "style": "round",
+          "text": "先让他们从阿巴泰的\n囚室前走一趟，\n看看我皮岛水师的实力。",
+          "size": 26,
+          "max_w": 330,
+          "slot": "bottom-right",
+          "face": [0.70, 0.76, 0.09, 0.09],
+          "tail_to": [0.745, 0.805]
+        }
+      ]
+    }
+  ]
+}

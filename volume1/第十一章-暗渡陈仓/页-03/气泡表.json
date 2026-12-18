@@ -1,0 +1,80 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "返航回望：\n金廷船厂大火冲天，\n筹建多时毁去大半。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 260,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "王不悔",
+      "text": "明面上的戏\n不过是幌子\n好戏在后头",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 300,
+      "face": [
+        217,
+        460,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          261,
+          522
+        ]
+      }
+    },
+    {
+      "speaker": "旁白",
+      "text": "三日后，复州大乱：\n民夫越狱劫走军饷。\n声东击西，杀招在复州。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 280,
+      "x": 801,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "王不悔",
+      "text": "让沿海据点\n准备接应\n投诚之人",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 900,
+      "face": [
+        228,
+        1013,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          272,
+          1075
+        ]
+      }
+    }
+  ]
+}

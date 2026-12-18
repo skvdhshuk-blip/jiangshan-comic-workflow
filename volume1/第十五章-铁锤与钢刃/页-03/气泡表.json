@@ -1,0 +1,82 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "暗礁、浅滩、春末海雾，\n金廷水师的安全航道，\n尽在我们掌控之中。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 280,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "王不悔",
+      "text": "传令长山岛\n见金廷斥候\n即燃狼烟！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 300,
+      "face": [
+        239,
+        184,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          282,
+          245
+        ]
+      }
+    },
+    {
+      "speaker": "李怀信",
+      "text": "妙！如此\n便能争取\n更多时间。",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 600,
+      "face": [
+        718,
+        460,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          761,
+          522
+        ]
+      }
+    },
+    {
+      "speaker": "王不悔",
+      "text": "毛帅，您看着\n吧，我绝不负\n您的重托！",
+      "style": "bare",
+      "size": 26,
+      "max_w": 168,
+      "x": 7,
+      "y": 767,
+      "w": 196,
+      "h": 151,
+      "align": "center"
+    }
+  ]
+}

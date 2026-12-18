@@ -1,0 +1,61 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "王不悔",
+      "text": "这是搜出的\n密信。金廷\n在为入关\n做准备吧？",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 18,
+      "face": [
+        391,
+        199,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          435,
+          261
+        ]
+      }
+    },
+    {
+      "speaker": "阿哈玛",
+      "text": "你既知道，\n何必\n明知故问？",
+      "style": "bare",
+      "size": 26,
+      "max_w": 155,
+      "x": 892,
+      "y": 37,
+      "w": 181,
+      "h": 147,
+      "align": "center"
+    },
+    {
+      "speaker": "旁白",
+      "text": "帐外脚步急促，\n李怀信入帐低语，\n王不悔眉头紧锁。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 280,
+      "x": 864,
+      "y": 900,
+      "align": "left"
+    }
+  ]
+}

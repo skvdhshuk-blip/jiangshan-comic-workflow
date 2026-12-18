@@ -1,0 +1,70 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "深夜，油灯照亮案上海图。\n王不悔在舆图前来回踱步。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "李怀信",
+      "text": "皮岛是最后堡垒，\n獐子岛有新船，\n长山岛是前哨。",
+      "style": "round",
+      "size": 26,
+      "max_w": 260,
+      "x": 24,
+      "y": 900,
+      "face": [
+        152,
+        1105,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          195,
+          1167
+        ]
+      }
+    },
+    {
+      "speaker": "王不悔",
+      "text": "金廷分三路来攻：\n阿巴泰走中路，\n旅顺水师包抄。",
+      "style": "round",
+      "size": 26,
+      "max_w": 260,
+      "x": 816,
+      "y": 1379,
+      "face": [
+        805,
+        1167,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          848,
+          1228
+        ]
+      }
+    }
+  ]
+}

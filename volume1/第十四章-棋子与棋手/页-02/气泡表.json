@@ -1,0 +1,82 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "三十年前，毛帅渡江\n助朝鲜抗倭；\n如今李倧左右摇摆，\n朝臣分作两派。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 260,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "洪泰猷",
+      "text": "这盘棋\n该怎么下？",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 300,
+      "face": [
+        739,
+        245,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          783,
+          307
+        ]
+      }
+    },
+    {
+      "speaker": "亲信",
+      "text": "金廷骑兵\n正往义州来",
+      "style": "bare",
+      "size": 26,
+      "max_w": 135,
+      "x": 32,
+      "y": 1309,
+      "w": 158,
+      "h": 130,
+      "align": "center"
+    },
+    {
+      "speaker": "洪泰猷",
+      "text": "清港！赶走\n可疑船只\n商船半时辰\n离港",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 1344,
+      "face": [
+        761,
+        1198,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          805,
+          1259
+        ]
+      }
+    }
+  ]
+}

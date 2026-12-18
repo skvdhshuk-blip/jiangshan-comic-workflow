@@ -1,0 +1,70 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "皮岛西营密议：\n三百二十名工匠投诚，\n家眷已安置獐子长山。\n复州劫得军饷五万两。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 260,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "李怀信",
+      "text": "船匠十二名\n炮匠八名\n皆是好手",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 900,
+      "face": [
+        250,
+        921,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          293,
+          983
+        ]
+      }
+    },
+    {
+      "speaker": "王不悔",
+      "text": "三成扩船场\n三成赏三军\n余下留作\n收买人心",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 1344,
+      "face": [
+        783,
+        1213,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          826,
+          1274
+        ]
+      }
+    }
+  ]
+}

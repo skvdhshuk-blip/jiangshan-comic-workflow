@@ -1,0 +1,75 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "入夜将发，\n王不悔传令：\n先控港口，\n断敌水路，\n照原计划\n行事。",
+      "style": "bare",
+      "size": 20,
+      "max_w": 138,
+      "x": 0,
+      "y": 8,
+      "w": 161,
+      "h": 208,
+      "align": "center"
+    },
+    {
+      "speaker": "王不悔",
+      "text": "按原计划！\n各船备好\n子时一过，\n直取旅顺港\n先断其水路",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 300,
+      "face": [
+        272,
+        430,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          320,
+          499
+        ]
+      }
+    },
+    {
+      "speaker": "胡全",
+      "text": "巴图鲁那份\n礼物，已让\n铁骑瘫痪。",
+      "style": "bare",
+      "size": 26,
+      "max_w": 141,
+      "x": 924,
+      "y": 492,
+      "w": 164,
+      "h": 235,
+      "align": "center"
+    },
+    {
+      "speaker": "胡全",
+      "text": "范文程的酒\n我已加了料\n此刻正昏睡\n等他醒来，\n旅顺已归您",
+      "style": "bare",
+      "size": 26,
+      "max_w": 178,
+      "x": 839,
+      "y": 813,
+      "w": 208,
+      "h": 250,
+      "align": "center"
+    }
+  ]
+}

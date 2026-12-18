@@ -1,0 +1,205 @@
+{
+  "no": 13,
+  "folder": "第十三章-暗流涌动",
+  "title": "暗流涌动",
+  "summary": "盛京金廷震怒，郑明远献计暂放朝鲜；努尔夏定一月合围，遣快马分赴山东、义州；义州洪泰猷面对皮岛商船左右为难。",
+  "pages": [
+    {
+      "page": "P01",
+      "title_cn": "盛京震怒 · 郑明远进言",
+      "layout_id": "SB-004",
+      "layout_name": "顶部大格开场",
+      "layout_en": "A 3-panel Chinese historical manhua comic page, 1 wide panel on top and 2 panels below (top-bottom layout), clean black ink panel borders with narrow white gutters.",
+      "setting_en": "the Jin governor's yamen hall in Shengjing in winter, dark timber pillars, braziers burning with orange firelight, a heavy desk piled with scrolls, high lattice windows letting in cold grey winter light, tense atmosphere.",
+      "setting_cn": "盛京·金廷总督衙门·冬日",
+      "panels": [
+        {
+          "pos": "top, wide establishing shot",
+          "desc": "Inside the Jin governor's yamen hall in Shengjing: dark timber pillars rise on both sides, braziers burn with orange firelight, and a heavy dark desk piled with scrolls stands at the center; behind the desk at the right-center of the panel Nurxia, a burly Jin governor-general in his fifties with a broad weathered face, heavy brows and a thick grey-streaked beard, wearing dark purple-black lamellar armor and a black fur-trimmed helmet, slams one palm down on the desk, his face twisted with fury, a scroll jumping under his hand; along the left side of the hall Jin officers in dark armor stand with heads lowered, silent and cowed; near them Zheng Mingyuan, a lean Han Chinese general in his forties who serves the Jin, with a narrow clever face, a thin mustache and a short beard, wearing a dark grey-blue lamellar coat over a black robe and a black cap, watches quietly with folded hands; cold winter light from the high lattice windows clashes with the orange braziers. Leave clean pale smoke and wall at the upper-left and upper-right of the panel for a caption and a speech balloon."
+        },
+        {
+          "pos": "bottom left, medium shot",
+          "desc": "In the lower-left panel a Jin scout in a dark riding coat and fur cap kneels on one knee on the stone floor at the left-center of the panel, cupping his hands in report, his face tense and out of breath; behind him a row of armored Jin guards and dark pillars recede into the dim hall, braziers casting orange glints on the stone paving; cold grey light falls from a high window above him. Leave clean pale wall and smoke at the lower-left corner of the panel for a speech balloon."
+        },
+        {
+          "pos": "bottom right, medium shot",
+          "desc": "In the lower-right panel Zheng Mingyuan, a lean Han Chinese general in his forties who serves the Jin, with a narrow clever face, a thin mustache and a short beard, wearing a dark grey-blue lamellar coat over a black robe and a black cap, half turns at the center of the panel and raises his folded hands in a respectful salute, his clever eyes calm and calculating as he speaks softly; at the right edge of the panel the armored shoulder and stern profile of Nurxia listen from behind the desk; dark pillars, a glowing brazier and the cold high window behind; warm orange firelight and cold grey daylight meeting. Leave clean pale smoke at the lower-right corner of the panel for a speech balloon."
+        }
+      ],
+      "leave": "the upper-left and upper-right of panel 1, the lower-left corner of panel 2, and the lower-right corner of panel 3",
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "盛京，金廷总督衙门。\n旅顺船厂被毁，\n复州军饷被劫，\n堂内众将噤若寒蝉。",
+          "size": 21,
+          "max_w": 260,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "努尔夏",
+          "style": "round",
+          "text": "大胆叛逆！\n毁我船厂\n劫我军饷！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-right",
+          "face": [0.70, 0.18, 0.08, 0.08],
+          "tail_to": [0.74, 0.22]
+        },
+        {
+          "speaker": "斥候",
+          "style": "round",
+          "text": "朝鲜来信\n工匠并未\n经其境逃窜",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-left",
+          "face": [0.23, 0.60, 0.08, 0.08],
+          "tail_to": [0.27, 0.64]
+        },
+        {
+          "speaker": "郑明远",
+          "style": "round",
+          "text": "王不悔此计\n是要朝鲜\n保持中立",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-right",
+          "face": [0.70, 0.78, 0.08, 0.08],
+          "tail_to": [0.74, 0.82]
+        }
+      ]
+    },
+    {
+      "page": "P02",
+      "title_cn": "请战 · 急报 · 一月合围",
+      "layout_id": "SB-001",
+      "layout_name": "规则网格",
+      "layout_en": "A 4-panel Chinese historical manhua comic page in a 2×2 grid, clean black ink panel borders with narrow white gutters.",
+      "setting_en": "the Jin governor's yamen hall in Shengjing, braziers glowing orange in the dim hall, cold winter daylight at the high windows, then night over Shengjing with torchlight and cold moonlight on frost-dusted streets.",
+      "setting_cn": "盛京总督衙门·议事·当夜快马",
+      "panels": [
+        {
+          "pos": "top left, medium shot",
+          "desc": "In the top-left panel Abatai, a tall Jin prince-general in his forties with a narrow face, deep-set eyes and a long mustache, wearing dark blue lamellar armor and a fur-trimmed helmet, steps forward at the center of the panel and strikes one fist against his palm in a bold salute, chin lifted, eyes fierce and eager to fight; behind him at the left several Jin officers in dark armor lower their heads and draw back, still silent; at the far right edge the dark desk and a corner of Nurxia's armored shoulder; braziers glow orange, cold grey light from a high window. Leave clean pale smoke and wall at the upper-left and left-middle of the panel for a speech balloon."
+        },
+        {
+          "pos": "top right, medium shot",
+          "desc": "In the top-right panel a Jin scout in a dark riding coat and fur cap kneels at the left-center of the panel, one hand pressed to the floor, reporting urgently with a worried face; behind him Zheng Mingyuan, a lean Han Chinese general in his forties who serves the Jin, with a narrow clever face, a thin mustache and a short beard, wearing a dark grey-blue lamellar coat over a black robe and a black cap, stands with narrowed thoughtful eyes, one hand stroking his beard; at the far right behind the desk Nurxia, a burly Jin governor-general in his fifties with a broad weathered face, heavy brows and a thick grey-streaked beard, wearing dark purple-black lamellar armor and a black fur-trimmed helmet, frowns deeply, a scroll crushed in his fist; braziers glow orange against the cold grey window light. Leave clean pale smoke and wall at the upper-right corner of the panel for a caption."
+        },
+        {
+          "pos": "bottom left, medium shot",
+          "desc": "In the bottom-left panel Nurxia, a burly Jin governor-general in his fifties with a broad weathered face, heavy brows and a thick grey-streaked beard, wearing dark purple-black lamellar armor and a black fur-trimmed helmet, stands at the left-center of the panel beside the map table, one arm raised in a decisive gesture as he issues his order, his heavy brows set in cold resolve; behind him two Jin officers in dark armor bow and withdraw toward the door, and a large wall map of the Liaodong coast and the sea hangs half in shadow; warm brazier light from below, cold blue-grey light from the high window. Leave clean pale smoke at the lower-left corner of the panel for a speech balloon."
+        },
+        {
+          "pos": "bottom right, wide night shot",
+          "desc": "A night scene outside the yamen of Shengjing: under a cold dark blue night sky and a pale moon, three mounted messengers in dark riding coats and fur caps spur their horses apart at the foot of the yamen steps, hooves kicking up frost and dust, torchlight from the gate lanterns glowing orange on the horses' steaming flanks; snow-dusted tiled roofs and watchtowers of Shengjing loom behind under the stars; one rider gallops right toward the coast road with a sealed dispatch held high, the others wheel toward the distant gate; a sense of a great storm about to break. Leave clean dark sky and mist at the lower-right corner of the panel for a caption."
+        }
+      ],
+      "leave": "the upper-left and left-middle of panel 1, the upper-right corner of panel 2, the lower-left corner of panel 3, and the lower-right corner of panel 4",
+      "bubbles": [
+        {
+          "speaker": "阿巴泰",
+          "style": "round",
+          "text": "乌合之众\n何足惧哉\n请兵五千\n立斩叛首！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-left",
+          "face": [0.21, 0.25, 0.08, 0.08],
+          "tail_to": [0.25, 0.29]
+        },
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "探子急报：皮岛正在\n獐子岛长山岛操练水师。\n郑明远点破：\n劫走的工匠才是要害。",
+          "size": 21,
+          "max_w": 280,
+          "slot": "top-right",
+          "align": "left"
+        },
+        {
+          "speaker": "努尔夏",
+          "style": "round",
+          "text": "调集水师\n一月合围\n先惩皮岛",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-left",
+          "face": [0.23, 0.61, 0.08, 0.08],
+          "tail_to": [0.27, 0.65]
+        },
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "当夜，数骑快马\n分头而出。\n一场惊天大战的序幕，\n正徐徐拉开……",
+          "size": 21,
+          "max_w": 260,
+          "slot": "bottom-right",
+          "align": "left"
+        }
+      ]
+    },
+    {
+      "page": "P03",
+      "title_cn": "义州难局 · 且自保全",
+      "layout_id": "SB-033",
+      "layout_name": "左右对峙",
+      "layout_en": "A 3-panel Chinese historical manhua comic page with one tall panel on the left and two panels stacked on the right, dramatic diagonal gutters, clean black ink panel borders with narrow white gutters; the left panel is wide and tall, the two right panels are similar in size.",
+      "setting_en": "the harbour of Uiju on the Yalu river in cold winter daylight, grey stone walls and tiled roofs, moored merchant junks, cold grey winter sky, wind off the grey water, a worried border town under quiet tension.",
+      "setting_cn": "朝鲜义州·港口·冷灰冬日",
+      "panels": [
+        {
+          "pos": "left, tall panel, wide shot",
+          "desc": "A wide view of the harbour of Uiju on the Yalu river in cold winter daylight: grey stone walls and tiled roofs of the border town rise behind the quay, and three merchant junks lie moored at the wooden docks, their crews rolling barrels and bales ashore while Korean port guards in dark blue padded armor and black conical hats keep a wary eye; on the stone embankment in the left-middle area of the panel Hong Tae-hyu, a worried Korean magistrate in his fifties, thin face with a wispy beard, wearing a dark green Korean official's robe and a black winged official hat, stands with hands clasped behind his back, staring at the ships with knitted brows; cold grey wind ripples the river and lifts his sleeves, bare winter trees on the wall, pale low sun behind thin clouds. Leave clean pale sky at the upper-left corner and pale river mist at the left-middle of the panel for a caption."
+        },
+        {
+          "pos": "top right, medium shot",
+          "desc": "In the top-right panel, a Korean harbor clerk in a grey-green official's robe and a black cap stands at the left-center of the panel, bowing slightly with a helpless shrug, his face anxious and uncertain; behind him the moored merchant junks and their plain cloth banners (empty cloth with no characters, no symbols, no patterns, no emblems) rock gently on the cold grey river, Korean guards and dock workers in padded clothes moving along the quay; pale cold daylight from the left, breath misting in the chill air. Leave clean pale river mist at the middle-right of the panel for a speech balloon."
+        },
+        {
+          "pos": "bottom right, medium shot",
+          "desc": "In the lower-right panel Hong Tae-hyu, a worried Korean magistrate in his fifties, thin face with a wispy beard, wearing a dark green Korean official's robe and a black winged official hat, stands at the left-center of the panel by the cold grey river, his face turned in profile toward the water, eyes half closed in tired resignation, one hand lifted in a small dismissive wave; behind him the moored merchant junks and the grey stone wall of Uiju fade into winter haze; pale cold light on the grey water, wind stirring his robe. Leave clean pale river mist at the middle-right and lower-right of the panel for a speech balloon and a caption."
+        }
+      ],
+      "leave": "the upper-left corner and left-middle of panel 1, the middle-right of panel 2, and the middle-right and lower-right of panel 3",
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "与此同时，朝鲜义州。\n港口又泊来皮岛的商船，\n洪泰猷眉头深锁。",
+          "size": 21,
+          "max_w": 280,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "属下",
+          "style": "round",
+          "text": "现在该如何\n是好？",
+          "size": 26,
+          "max_w": 170,
+          "slot": "mid-right",
+          "face": [0.70, 0.32, 0.08, 0.08],
+          "tail_to": [0.74, 0.36]
+        },
+        {
+          "speaker": "洪泰猷",
+          "style": "round",
+          "text": "睁一只眼，\n闭一只眼。\n派人盯着。",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-right",
+          "face": [0.70, 0.60, 0.08, 0.08],
+          "tail_to": [0.74, 0.64]
+        },
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "乱世之中，\n且先保全自己吧……",
+          "size": 21,
+          "max_w": 260,
+          "slot": "bottom-right",
+          "align": "left"
+        }
+      ]
+    }
+  ]
+}

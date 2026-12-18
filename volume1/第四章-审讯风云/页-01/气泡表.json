@@ -1,0 +1,61 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "中军帐灯火通明，\n王不悔端坐案后，\n阿哈玛被缚仍倨傲。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 260,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "王不悔",
+      "text": "阿将军，何必\n执拗？我军\n并非不讲情理。",
+      "style": "bare",
+      "size": 26,
+      "max_w": 216,
+      "x": 6,
+      "y": 752,
+      "w": 252,
+      "h": 162,
+      "align": "center"
+    },
+    {
+      "speaker": "阿哈玛",
+      "text": "少在这里\n假仁假义！\n要杀要剐，\n尽管动手！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 1344,
+      "face": [
+        739,
+        1228,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          788,
+          1297
+        ]
+      }
+    }
+  ]
+}

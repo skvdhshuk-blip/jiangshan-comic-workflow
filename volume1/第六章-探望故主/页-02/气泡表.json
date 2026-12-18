@@ -1,0 +1,62 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "闻听毛帅之名，\n阿哈玛眉头一跳；\n王不悔道：民心向宁，\n岂容金廷铁蹄踏平？",
+      "style": "caption",
+      "size": 21,
+      "max_w": 280,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "阿哈玛",
+      "text": "王将军有\n胆识，何必\n为腐朽大宁\n卖命？不如",
+      "style": "bare",
+      "size": 20,
+      "max_w": 146,
+      "x": 918,
+      "y": 29,
+      "w": 170,
+      "h": 138,
+      "align": "center"
+    },
+    {
+      "speaker": "王不悔",
+      "text": "住口！\n大逆不道！",
+      "style": "bare",
+      "size": 26,
+      "max_w": 147,
+      "x": 915,
+      "y": 705,
+      "w": 171,
+      "h": 135,
+      "align": "center"
+    },
+    {
+      "speaker": "旁白",
+      "text": "阿哈玛大笑：永和昏聩，\n王不悔拂袖而出。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 280,
+      "x": 801,
+      "y": 1434,
+      "align": "left"
+    }
+  ]
+}

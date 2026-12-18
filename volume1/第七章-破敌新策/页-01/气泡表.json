@@ -1,0 +1,63 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "数日后清晨，\n中军帐内。\n案上摊开缴获\n的舆图，\n烛火映出辽东\n轮廓。",
+      "style": "bare",
+      "size": 21,
+      "max_w": 148,
+      "x": 1,
+      "y": 8,
+      "w": 173,
+      "h": 277,
+      "align": "center"
+    },
+    {
+      "speaker": "王不悔",
+      "text": "站稳脚跟，\n远远不够。\n学毛帅——\n先收民心！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 900,
+      "face": [
+        217,
+        952,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          261,
+          1013
+        ]
+      }
+    },
+    {
+      "speaker": "孙德彪",
+      "text": "大人有何\n妙计？",
+      "style": "bare",
+      "size": 26,
+      "max_w": 110,
+      "x": 959,
+      "y": 1327,
+      "w": 129,
+      "h": 203,
+      "align": "center"
+    }
+  ]
+}

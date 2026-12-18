@@ -1,0 +1,70 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "朝鲜礼曹参议李勖\n登岛求援，王不悔\n却不紧不慢端起茶盏。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 260,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "王不悔",
+      "text": "李参议远道\n而来，不知\n所为何事？",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 900,
+      "face": [
+        282,
+        1075,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          326,
+          1136
+        ]
+      }
+    },
+    {
+      "speaker": "李勖",
+      "text": "我朝鲜世代\n臣服大宁，\n金人压境，\n特来请援！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 1344,
+      "face": [
+        739,
+        1198,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          783,
+          1259
+        ]
+      }
+    }
+  ]
+}

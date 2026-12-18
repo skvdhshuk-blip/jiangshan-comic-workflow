@@ -1,0 +1,70 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "江南，某处雅致别院。\n一场秘密会谈正在进行。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 280,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "刘同章",
+      "text": "王将军密信\n诸位都看过\n了吧？",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 900,
+      "face": [
+        217,
+        952,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          261,
+          1013
+        ]
+      }
+    },
+    {
+      "speaker": "吴鸿文",
+      "text": "此子竟想到\n以渔商为网\n织情报之局\n有毛帅之风",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 1344,
+      "face": [
+        761,
+        1105,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          805,
+          1167
+        ]
+      }
+    }
+  ]
+}

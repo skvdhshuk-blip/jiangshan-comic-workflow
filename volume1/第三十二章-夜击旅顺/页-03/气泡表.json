@@ -1,0 +1,80 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "天将破晓，旅顺城下：\n阵亡三十余，伤近百，\n擒获金兵千余。\n范文程醒来登城归顺。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 280,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "范文程",
+      "text": "不杀之恩，\n范某谨记。\n今后任凭\n王帅差遣！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 300,
+      "face": [
+        739,
+        460,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          788,
+          529
+        ]
+      }
+    },
+    {
+      "speaker": "旁白",
+      "text": "半月后，徐敷奏亲至旅顺，\n密报：圣上将派钦差宣诏，\n封王不悔为辽东总兵官！",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 900,
+      "align": "left"
+    },
+    {
+      "speaker": "王不悔",
+      "text": "旅顺有我在\n绝不落入\n金人之手！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 1379,
+      "face": [
+        750,
+        1213,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          799,
+          1282
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "金军主将阿哈玛，\n骑一匹漆黑战马，\n身披重甲，\n手执加长狼牙棒，\n率精锐直逼大营。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 260,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "王不悔",
+      "text": "传令下去！\n随我绕山脊\n包抄敌将！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 900,
+      "face": [
+        228,
+        890,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          272,
+          952
+        ]
+      }
+    },
+    {
+      "speaker": "宁军亲卫",
+      "text": "大人，敌军\n主将来了！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 1414,
+      "face": [
+        65,
+        1167,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          108,
+          1228
+        ]
+      }
+    },
+    {
+      "speaker": "旁白",
+      "text": "他亲点二十名精锐，\n沿山脊悄然绕向敌侧。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 280,
+      "x": 822,
+      "y": 900,
+      "align": "left"
+    }
+  ]
+}

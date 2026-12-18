@@ -1,0 +1,80 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "待胡全离去，\n李怀信低声发问。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 260,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "李怀信",
+      "text": "大人为何\n如此防范\n范文程？",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 600,
+      "face": [
+        282,
+        583,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          331,
+          652
+        ]
+      }
+    },
+    {
+      "speaker": "王不悔",
+      "text": "此人墙头草\n来投非真心\n不过借我们\n谋些筹码。\n不可不防。",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 1309,
+      "face": [
+        261,
+        1198,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          310,
+          1267
+        ]
+      }
+    },
+    {
+      "speaker": "旁白",
+      "text": "子时将至，十几艘\n战船将无声驶向旅顺……\n夜袭，就在今夜！",
+      "style": "caption",
+      "size": 21,
+      "max_w": 280,
+      "x": 801,
+      "y": 1406,
+      "align": "left"
+    }
+  ]
+}

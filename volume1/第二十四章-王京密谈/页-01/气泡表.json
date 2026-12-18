@@ -1,0 +1,61 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "朝鲜王宫，麻芳阁。\n国王李倧召见李勖，\n细问王不悔所提条件。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 260,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "李倧",
+      "text": "王参将提的\n三个条件？",
+      "style": "bare",
+      "size": 26,
+      "max_w": 148,
+      "x": 7,
+      "y": 1303,
+      "w": 173,
+      "h": 225,
+      "align": "center"
+    },
+    {
+      "speaker": "李倧",
+      "text": "召东江镇\n王参将入殿",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 1414,
+      "face": [
+        739,
+        1259,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          783,
+          1320
+        ]
+      }
+    }
+  ]
+}

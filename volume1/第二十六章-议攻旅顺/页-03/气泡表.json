@@ -1,0 +1,75 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "帐外脚步急响\n金廷范文程\n深夜来访，\n盛京内乱，\n愿为内应。",
+      "style": "bare",
+      "size": 21,
+      "max_w": 135,
+      "x": 5,
+      "y": 7,
+      "w": 157,
+      "h": 182,
+      "align": "center"
+    },
+    {
+      "speaker": "范文程",
+      "text": "盛京内乱，\n托尔恭大帅\n凶多吉少。",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 300,
+      "face": [
+        282,
+        368,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          326,
+          430
+        ]
+      }
+    },
+    {
+      "speaker": "王不悔",
+      "text": "此事重大，\n容我考虑\n几日。",
+      "style": "bare",
+      "size": 24,
+      "max_w": 120,
+      "x": 944,
+      "y": 584,
+      "w": 140,
+      "h": 182,
+      "align": "center"
+    },
+    {
+      "speaker": "王不悔",
+      "text": "明日一早\n带阿巴泰来\n旅顺之战\n就此开始！",
+      "style": "bare",
+      "size": 26,
+      "max_w": 150,
+      "x": 897,
+      "y": 1285,
+      "w": 175,
+      "h": 191,
+      "align": "center"
+    }
+  ]
+}

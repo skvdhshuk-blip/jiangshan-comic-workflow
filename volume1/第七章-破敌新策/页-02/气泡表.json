@@ -1,0 +1,54 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "正议事间，\n帐外急报——\n金军探马在\n附近出没！",
+      "style": "bare",
+      "size": 21,
+      "max_w": 139,
+      "x": 0,
+      "y": 11,
+      "w": 162,
+      "h": 213,
+      "align": "center"
+    },
+    {
+      "speaker": "王不悔",
+      "text": "来得正好！\n传令下去，\n都放进来！",
+      "style": "bare",
+      "size": 26,
+      "max_w": 134,
+      "x": 932,
+      "y": 20,
+      "w": 156,
+      "h": 226,
+      "align": "center"
+    },
+    {
+      "speaker": "李怀信",
+      "text": "明白了！\n我这就去\n安排！",
+      "style": "bare",
+      "size": 26,
+      "max_w": 121,
+      "x": 0,
+      "y": 1330,
+      "w": 141,
+      "h": 198,
+      "align": "center"
+    }
+  ]
+}

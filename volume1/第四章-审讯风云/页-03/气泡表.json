@@ -1,0 +1,80 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "王不悔",
+      "text": "朝鲜水师\n已在附近\n海域现身。\n是敌是友，\n这可说不准",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 18,
+      "face": [
+        369,
+        245,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          413,
+          307
+        ]
+      }
+    },
+    {
+      "speaker": "阿哈玛",
+      "text": "你这话\n什么意思？",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 300,
+      "face": [
+        674,
+        245,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          723,
+          314
+        ]
+      }
+    },
+    {
+      "speaker": "旁白",
+      "text": "王不悔令押下阿哈玛，\n与李怀信展开舆图定计：\n趁金军残部渡海立足未稳，\n连夜整军，主动出击。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 900,
+      "align": "left"
+    },
+    {
+      "speaker": "旁白",
+      "text": "次日拂晓，海雾弥漫。\n王不悔登台远望，\n誓驱敌卫土，告慰毛帅。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 801,
+      "y": 1406,
+      "align": "left"
+    }
+  ]
+}

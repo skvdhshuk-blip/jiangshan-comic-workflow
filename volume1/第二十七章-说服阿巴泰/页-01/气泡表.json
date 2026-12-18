@@ -1,0 +1,73 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "东江镇大牢阴暗潮湿。\n金将阿巴泰被俘已久，\n衣衫褴褛仍傲然端坐。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "狱卒",
+      "text": "大人，\n王帅要见你",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 300,
+      "face": [
+        141,
+        552,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          190,
+          622
+        ]
+      }
+    },
+    {
+      "speaker": "王不悔",
+      "text": "阿将军，\n这大半年\n受苦了。",
+      "style": "bare",
+      "size": 26,
+      "max_w": 148,
+      "x": 896,
+      "y": 612,
+      "w": 173,
+      "h": 133,
+      "align": "center"
+    },
+    {
+      "speaker": "阿巴泰",
+      "text": "王帅客气，\n有话直说。",
+      "style": "bare",
+      "size": 26,
+      "max_w": 154,
+      "x": 887,
+      "y": 1344,
+      "w": 180,
+      "h": 144,
+      "align": "center"
+    }
+  ]
+}

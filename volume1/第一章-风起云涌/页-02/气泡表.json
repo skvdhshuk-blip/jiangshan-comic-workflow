@@ -1,0 +1,76 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 240,
+    "width": 3
+  },
+  "keepout": [
+    [
+      15,
+      305,
+      125,
+      175
+    ]
+  ],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "王不悔抽出腰间\n佩刀，刀身刻着\n“忠义”二字，\n在火光中泛着\n冷冽的光。",
+      "style": "caption",
+      "x": 346,
+      "y": 14,
+      "size": 21,
+      "max_w": 155,
+      "align": "left"
+    },
+    {
+      "speaker": "王不悔",
+      "text": "弟兄们，\n随我来！",
+      "style": "round",
+      "x": 384,
+      "y": 360,
+      "size": 26,
+      "max_w": 110,
+      "face": [
+        185,
+        152,
+        160,
+        168
+      ],
+      "tail": {
+        "to": [
+          296,
+          288
+        ]
+      }
+    },
+    {
+      "speaker": "旁白",
+      "text": "战斗异常惨烈，\n刀光剑影中，\n鲜血染红了沙滩。",
+      "style": "caption",
+      "x": 770,
+      "y": 20,
+      "size": 21,
+      "max_w": 240,
+      "align": "left"
+    },
+    {
+      "speaker": "旁白",
+      "text": "金军精锐步步推进，\n主将阿哈玛身披重甲，\n狼牙棒长逾寻常。",
+      "style": "caption",
+      "x": 26,
+      "y": 786,
+      "size": 21,
+      "max_w": 260,
+      "align": "left"
+    }
+  ]
+}

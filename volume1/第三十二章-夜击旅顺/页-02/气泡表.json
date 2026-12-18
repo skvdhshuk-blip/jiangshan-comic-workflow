@@ -1,0 +1,73 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "阿巴泰",
+      "text": "巴图鲁！\n你我本袍泽\n何须刀剑？",
+      "style": "bare",
+      "size": 22,
+      "max_w": 112,
+      "x": 63,
+      "y": 66,
+      "w": 131,
+      "h": 155,
+      "align": "center"
+    },
+    {
+      "speaker": "巴图鲁",
+      "text": "你身为勇士\n却甘做走狗\n也配提袍泽",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 900,
+      "face": [
+        293,
+        921,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          342,
+          990
+        ]
+      }
+    },
+    {
+      "speaker": "旁白",
+      "text": "王不悔一声令下，\n十几门红夷大炮轰然\n开火，炮弹砸向金营！",
+      "style": "caption",
+      "size": 21,
+      "max_w": 280,
+      "x": 822,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "李怀信",
+      "text": "围住他！\n莫放走了\n巴图鲁！",
+      "style": "bare",
+      "size": 26,
+      "max_w": 131,
+      "x": 935,
+      "y": 1324,
+      "w": 153,
+      "h": 186,
+      "align": "center"
+    }
+  ]
+}

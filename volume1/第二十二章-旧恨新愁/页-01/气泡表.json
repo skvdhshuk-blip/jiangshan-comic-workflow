@@ -1,0 +1,70 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "夕阳西下，皮岛大营。\n生擒阿巴泰，缴获三十余艘战船，\n王不悔却负手立于高崖，默然不语。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 380,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "李怀信",
+      "text": "大人……",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 920,
+      "y": 300,
+      "face": [
+        718,
+        414,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          761,
+          476
+        ]
+      }
+    },
+    {
+      "speaker": "王不悔",
+      "text": "这八年，恍如隔世啊。\n毛帅常说，水师就是\n咱们东江镇的根本。",
+      "style": "round",
+      "size": 26,
+      "max_w": 330,
+      "x": 764,
+      "y": 1379,
+      "face": [
+        761,
+        1167,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          810,
+          1236
+        ]
+      }
+    }
+  ]
+}

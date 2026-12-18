@@ -1,0 +1,228 @@
+{
+  "no": 6,
+  "folder": "第六章-探望故主",
+  "title": "探望故主",
+  "summary": "夜访囚帐，王不悔以毛帅遗志驳斥阿哈玛劝降；朝鲜副将李尚贞深夜跪见，献上金廷布防图，王不悔烛下定计，誓复辽东。",
+  "pages": [
+    {
+      "page": "P01",
+      "title_cn": "夜访囚帐 · 故帅之问",
+      "layout_id": "SB-004",
+      "layout_name": "顶部大格开场",
+      "layout_en": "A 3-panel Chinese historical manhua comic page, 1 wide panel on top and 2 panels below (top-bottom layout), clean black ink panel borders with narrow white gutters.",
+      "setting_en": "night at a ragged Chinese military camp on the island: worn canvas tents, crude timber huts, wooden palisade and barricades, old mismatched weapons and armor, torches and lanterns glowing orange, cold dark blue winter sky, a lone guard at the prisoner tent.",
+      "setting_cn": "皮岛大营·夜·囚帐",
+      "panels": [
+        {
+          "pos": "top, wide establishing shot",
+          "desc": "Night exterior of the Pi Island camp: torches and lanterns glow orange on worn canvas tents and a wooden palisade under a cold dark blue winter sky; at center-left Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, war robe spattered with soot and blood, torn at the shoulder, a plain dark sabre scabbard at his waist, walks alone toward a roped prisoner tent on the right, face thoughtful and shadowed, one hand on his belt; two ragged Chinese soldiers of the Ning army in worn grey-brown padded jackets and cloth caps, carrying spears and sabres, stand guard beside the tent flap; frosted ground. Leave clean dark sky at the upper-left corner for a caption."
+        },
+        {
+          "pos": "bottom left, medium shot",
+          "desc": "Inside the prisoner tent, dim oil-lamp light: at center-left Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, war robe spattered with soot and blood, torn at the shoulder, a plain dark sabre scabbard at his waist, lifts the tent flap and steps in; on the right Ahama, a huge rugged Jin general in his late thirties, thick eyebrows rising at the outer ends, deep-set narrow eyes, broad square jaw with short stubble, wearing heavy black iron lamellar armor with beast-head shoulder guards and a conical iron helmet, bound with rope, armor bloodstained, arms tied behind his back, sits against a straw pile, chin raised, eyes proud; a single oil lamp on a crate glows between them, cold blue night at the flap. Leave pale tent-cloth at upper-left for a speech balloon; keep Wang's face at center clear."
+        },
+        {
+          "pos": "bottom right, close-up",
+          "desc": "Close-up in the dim tent: at center-left Ahama, a huge rugged Jin general in his late thirties, thick eyebrows rising at the outer ends, deep-set narrow eyes, broad square jaw with short stubble, wearing heavy black iron lamellar armor with beast-head shoulder guards and a conical iron helmet, bound with rope, armor bloodstained, arms tied behind his back, leans back against a straw pile, a harsh mocking snort twisting his mouth, eyes hard and contemptuous, lit warmly from the left by a single oil lamp; straw, a wooden crate and a dark tent wall behind, cold blue shadow on the right. Leave clean dim tent cloth at the bottom-right corner for a speech balloon; keep Ahama's face at center-left clear."
+        }
+      ],
+      "leave": "the upper-left sky of panel 1, the upper-left of panel 2, and the bottom-right corner of panel 3",
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "夜，王不悔独往囚帐。\n白日朝鲜水师的暧昧，\n令他心中已有定计。",
+          "size": 21,
+          "max_w": 280,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "王不悔",
+          "style": "round",
+          "text": "今日海战，\n阿将军想必\n也听说了。",
+          "size": 26,
+          "max_w": 170,
+          "bare_box": [
+            0.0,
+            0.4528,
+            0.1425,
+            0.0957
+          ]
+        },
+        {
+          "speaker": "阿哈玛",
+          "style": "round",
+          "text": "朝鲜鼠辈，\n果然靠不住\n小小皮岛，\n撼不动大金",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-right",
+          "face": [
+            0.66,
+            0.78,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.705,
+            0.825
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P02",
+      "title_cn": "论势招降 · 拂袖而去",
+      "layout_id": "SB-003",
+      "layout_name": "左大竖格 · 右两格叠",
+      "layout_en": "A 3-panel Chinese historical manhua comic page with one tall panel on the left and two panels stacked on the right, dramatic diagonal gutters, clean black ink panel borders with narrow white gutters; the left panel is wide and tall, the two right panels are similar in size.",
+      "setting_en": "inside the dim prisoner tent on Pi Island at night, a single oil lamp glowing warm, straw scattered on the packed earth floor, cold blue shadows on the canvas walls, tense air between the two men.",
+      "setting_cn": "囚帐内·夜·论势与招降",
+      "panels": [
+        {
+          "pos": "left, tall panel, medium two-shot",
+          "desc": "Two-shot in the left tall panel: at upper-center Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, war robe spattered with soot and blood, torn at the shoulder, a plain dark sabre scabbard at his waist, sits on a wooden stool facing right, leaning forward, eyes calm and probing; at lower left Ahama, a huge rugged Jin general in his late thirties, thick eyebrows rising at the outer ends, deep-set narrow eyes, broad square jaw with short stubble, wearing heavy black iron lamellar armor with beast-head shoulder guards and a conical iron helmet, bound with rope, armor bloodstained, arms tied behind his back, sits against a straw pile, brow twitching, jaw tight; a single oil lamp on a crate casts warm light between them, dark tent canvas behind. Leave pale tent-cloth at upper-left for a caption; keep Wang's face at upper-center clear."
+        },
+        {
+          "pos": "top right, close-up",
+          "desc": "Close-up: Ahama, a huge rugged Jin general in his late thirties, thick eyebrows rising at the outer ends, deep-set narrow eyes, broad square jaw with short stubble, wearing heavy black iron lamellar armor with beast-head shoulder guards and a conical iron helmet, bound with rope, armor bloodstained, arms tied behind his back, leans forward with a sharp glint in his eyes, a sly tempting smile curling his lips, warm lamp light from the lower left on his face, cold blue shadow behind; blurred tent canvas and straw. Leave clean dim tent-cloth at the upper-right corner for a speech balloon; keep Ahama's face at center-left clear."
+        },
+        {
+          "pos": "bottom right, medium shot",
+          "desc": "Medium shot: Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, war robe spattered with soot and blood, torn at the shoulder, a plain dark sabre scabbard at his waist, rises abruptly from the stool, one clenched fist at his side, face stern and angry, eyes flashing, looking down toward the lower left; behind him the tent flap lifts slightly to the cold blue night, the oil lamp flickers on the crate, straw and dark canvas around. Leave clean dim area at the upper-right of the panel for a speech balloon and at the bottom-right corner for a caption; keep Wang's face at center-left clear."
+        }
+      ],
+      "leave": "the upper-left corner of panel 1, the upper-right corner of panel 2, and the upper-right and bottom-right corner of panel 3",
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "闻听毛帅之名，\n阿哈玛眉头一跳；\n王不悔道：民心向宁，\n岂容金廷铁蹄踏平？",
+          "size": 21,
+          "max_w": 280,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "阿哈玛",
+          "style": "round",
+          "text": "王将军有\n胆识，何必\n为腐朽大宁\n卖命？不如",
+          "size": 26,
+          "max_w": 170,
+          "bare_box": [
+            0.8436,
+            0.0186,
+            0.1564,
+            0.0898
+          ]
+        },
+        {
+          "speaker": "王不悔",
+          "style": "round",
+          "text": "住口！\n大逆不道！",
+          "size": 26,
+          "max_w": 170,
+          "bare_box": [
+            0.8413,
+            0.4593,
+            0.1572,
+            0.0879
+          ]
+        },
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "阿哈玛大笑：永和昏聩，\n王不悔拂袖而出。",
+          "size": 21,
+          "max_w": 280,
+          "slot": "bottom-right",
+          "align": "left"
+        }
+      ]
+    },
+    {
+      "page": "P03",
+      "title_cn": "夜风遗志 · 跪献舆图",
+      "layout_id": "SB-001",
+      "layout_name": "四格 2×2 收束",
+      "layout_en": "A 4-panel Chinese historical manhua comic page in a 2×2 grid, clean black ink panel borders with narrow white gutters.",
+      "setting_en": "first outside a prisoner tent under a cold dark blue winter sky, then inside the shabby Ning command tent: a rough wooden table spread with maps, a brazier of glowing charcoal, hanging fur cloaks and stacked weapons, dim warm lamp light against cold winter air.",
+      "setting_cn": "囚帐外·中军帐·夜",
+      "panels": [
+        {
+          "pos": "top left, medium shot",
+          "desc": "Night exterior outside the prisoner tent: cold wind whips the canvas; Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, war robe spattered with soot and blood, torn at the shoulder, a plain dark sabre scabbard at his waist, stands at center, one fist clenched, looking up at the dark blue winter sky, face grave and resolute; behind him the tent flap glows warm, a guard's torch flickers orange, frosted ground and a bare dark ridge against the night sky. Leave clean dark sky at the upper-left corner for a caption; keep Wang's face at center clear."
+        },
+        {
+          "pos": "top right, medium shot",
+          "desc": "Medium shot outside the tent: a young soldier of the Ning army in a worn grey-brown padded jacket and cloth cap hurries in from the right with a torch, bowing low, one hand pointing back toward the camp, breath steaming in the cold night air, face urgent; behind him torchlit tents, a wooden palisade and dark blue night sky, warm orange torch flames against cold shadows. Leave clean dark sky at the upper-right corner for a speech balloon; keep the soldier's face at center-left clear."
+        },
+        {
+          "pos": "bottom left, medium shot",
+          "desc": "Medium shot inside the command tent lit by a single candle: at the left Yi Sang-jung, a lean Korean naval vice-admiral in his forties with narrow wary eyes, a thin mustache, wearing dark blue Korean lamellar armor and a black helmet with a small plume, a curved Korean sword at his belt, kneels on one knee before the table, holding up a rolled parchment map with both hands, head bowed, face earnest; at the right the rough wooden table spread with maps and a warm candle, the hands and sleeve of a seated Chinese officer reaching to receive the map; a charcoal brazier glows faintly, tent canvas and fur cloak behind, cold blue night at the flap. Leave clean pale tent cloth at the upper-left for a speech balloon; keep Yi Sang-jung's face at center-left clear."
+        },
+        {
+          "pos": "bottom right, close-up",
+          "desc": "Close-up by candlelight in the command tent: Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, war robe spattered with soot and blood, torn at the shoulder, a plain dark sabre scabbard at his waist, bends over the rough wooden table, both hands spreading a large unmarked parchment map with simple drawn lines and no writing on it, candle flame lighting his face from the lower left, eyes fixed and resolute; a celadon teacup and a charcoal brazier beside the map, dark tent canvas behind, cold blue night at the edge of the flap. Leave clean dim area at the lower-right corner for a caption; keep Wang's face at center-left clear."
+        }
+      ],
+      "leave": "the upper-left corner of panel 1, the upper-right corner of panel 2, the upper-left of panel 3, and the lower-right corner of panel 4",
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "夜风扑面，王不悔\n想起毛帅临终嘱托：\n卫我华夏，复我河山！",
+          "size": 21,
+          "max_w": 280,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "宁军亲兵",
+          "style": "round",
+          "text": "大人！\n李尚贞\n深夜求见。",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-right",
+          "face": [
+            0.62,
+            0.16,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.665,
+            0.205
+          ]
+        },
+        {
+          "speaker": "李尚贞",
+          "style": "round",
+          "text": "愿暗中\n相助，献上\n布防图。",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-left",
+          "face": [
+            0.2,
+            0.62,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.24,
+            0.66
+          ]
+        },
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "烛火映着舆图，\n王不悔目光渐定——\n光复辽东，\n这场仗才刚开始。",
+          "size": 21,
+          "max_w": 280,
+          "slot": "bottom-right",
+          "align": "left"
+        }
+      ]
+    }
+  ]
+}

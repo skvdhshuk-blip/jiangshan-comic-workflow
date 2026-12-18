@@ -1,0 +1,70 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "记忆回到八年前的寒冬。\n毛帅被召上岸议事，临行前\n将水师托付给心腹王不悔。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "王不悔",
+      "text": "大帅，此去恐有不测！\n至少让属下护送……",
+      "style": "round",
+      "size": 26,
+      "max_w": 300,
+      "x": 764,
+      "y": 300,
+      "face": [
+        652,
+        460,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          696,
+          522
+        ]
+      }
+    },
+    {
+      "speaker": "毛帅",
+      "text": "去，虽凶险，\n却还有一线生机。\n记住，无论如何，\n都要保住这支水师！",
+      "style": "round",
+      "size": 26,
+      "max_w": 280,
+      "x": 790,
+      "y": 900,
+      "face": [
+        674,
+        983,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          723,
+          1052
+        ]
+      }
+    }
+  ]
+}

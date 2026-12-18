@@ -1,0 +1,69 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "战鼓震天，宁军战船\n破雾直扑金军残部；\n首炮轰响，敌阵大乱。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 280,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "王不悔",
+      "text": "投降\n不杀！",
+      "style": "shout",
+      "size": 30,
+      "max_w": 160,
+      "x": 885,
+      "y": 300,
+      "face": [
+        674,
+        276,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          723,
+          345
+        ]
+      }
+    },
+    {
+      "speaker": "旁白",
+      "text": "王不悔亲率五船楔入敌阵，\n李怀信侧翼包抄合围；\n远处朝师悄然调转船头。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 900,
+      "align": "left"
+    },
+    {
+      "speaker": "旁白",
+      "text": "正午战毕，金军残部尽灭。\n王不悔遥望朝舰远去——\n光复辽东，这只是开始。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 780,
+      "y": 1406,
+      "align": "left"
+    }
+  ]
+}

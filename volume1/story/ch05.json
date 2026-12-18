@@ -1,0 +1,193 @@
+{
+  "no": 5,
+  "folder": "第五章-海雾迷踪",
+  "title": "海雾迷踪",
+  "summary": "破晓海雾中，李尚贞登舰试探；王不悔严词立威，识破朝师两边下注，挥军破雾合击，逼降金军残部。",
+  "pages": [
+    {
+      "page": "P01",
+      "title_cn": "雾锁海面 · 朝使登舰",
+      "layout_id": "SB-004",
+      "layout_name": "顶部大格开场",
+      "layout_en": "A 3-panel Chinese historical manhua comic page, 1 wide panel on top and 2 panels below (top-bottom layout), clean black ink panel borders with narrow white gutters.",
+      "setting_en": "at dawn, thick cold sea fog over a grey winter sea, visibility only a few boat-lengths, ghostly masts and hulls looming through the mist, Korean naval warships with turtle-boat style deck shields and dark blue banners (plain cloth, no writing), wet frosted wooden deck of a Ning warship.",
+      "setting_cn": "皮岛外海·破晓·浓雾",
+      "panels": [
+        {
+          "pos": "top, wide establishing shot",
+          "desc": "Wide shot through thick cold sea fog over a grey winter sea at dawn, visibility only a few boat-lengths: on the right foreground the wet wooden deck of a Ning warship, Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, war robe spattered with soot and blood, torn at the shoulder, a plain dark sabre scabbard at his waist, stands at the rail, eyes fixed into the mist; in the middle distance ghostly masts and hulls loom through the mist, Korean naval warships with turtle-boat style deck shields and dark blue banners (plain cloth, no writing), Korean sailors in dark blue armor on the decks, keeping their distance; pale cold dawn light, frosted ropes, silent wary mood. Leave a clean pale band of fog at the upper-left for a caption."
+        },
+        {
+          "pos": "bottom left, medium shot",
+          "desc": "Medium shot on the foggy deck: a young Chinese soldier of the Ning army in a worn grey-brown padded jacket and cloth cap hurries up from the left, one hand on his cap, the other pointing back toward the mist where the Korean ships loom, mouth open in urgent report, breath steaming in the cold; frosted ropes, a wooden mast and coiled cable behind him, soft grey fog rolling across the wet planks. Leave clean pale fog at the upper-left of the panel for a caption; keep the soldier's face at center clear."
+        },
+        {
+          "pos": "bottom right, medium shot",
+          "desc": "Medium shot on deck: at center-left Yi Sang-jung, a lean Korean naval vice-admiral in his forties with narrow wary eyes, a thin mustache, wearing dark blue Korean lamellar armor and a black helmet with a small plume, a curved Korean sword at his belt, steps aboard with two Korean naval soldiers in dark blue padded armor and black conical hats, carrying bows, spears and curved sabres behind him, both hands raised in a formal clasped salute, face composed but eyes uneasy; in the left foreground the armored shoulder of a Chinese officer half-turned toward him; ghostly Korean warships and fog behind, wet planks, cold dawn light. Leave clean pale fog at the lower-right for a speech balloon; keep Yi Sang-jung's face at center-left clear."
+        }
+      ],
+      "leave": "the upper-left fog of panel 1, the upper-left of panel 2, and the lower-right of panel 3",
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "破晓时分，海雾更浓。\n王不悔立于战船甲板，\n凝望雾中若隐若现的朝舰。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "亲兵匆匆来报，\n朝师遣使登舰。",
+          "size": 21,
+          "max_w": 260,
+          "slot": "lower-left",
+          "align": "left"
+        },
+        {
+          "speaker": "李尚贞",
+          "style": "round",
+          "text": "在下\n李尚贞，\n见过将军。",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-right",
+          "face": [0.62, 0.60, 0.08, 0.08],
+          "tail_to": [0.665, 0.645]
+        }
+      ]
+    },
+    {
+      "page": "P02",
+      "title_cn": "两边下注 · 严词立威",
+      "layout_id": "SB-006",
+      "layout_name": "上二下一 · 底部大格",
+      "layout_en": "A 3-panel Chinese historical manhua comic page, 2 panels on top and 1 wide panel below (top-bottom layout), clean black ink panel borders with narrow white gutters.",
+      "setting_en": "thick cold sea fog over a grey winter sea, visibility only a few boat-lengths, ghostly masts and hulls looming through the mist, the wet frosted deck of a Ning warship at dawn, Korean naval warships with dark blue banners (plain cloth, no writing) shadowed in the distance.",
+      "setting_cn": "战船甲板·雾中对话",
+      "panels": [
+        {
+          "pos": "top left, medium shot",
+          "desc": "Medium shot on the foggy deck: at center-right Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, war robe spattered with soot and blood, torn at the shoulder, a plain dark sabre scabbard at his waist, faces left with arms folded, eyes sharp and stern, jaw tight; on the left edge the blurred shoulder and black helmet plume of the Korean envoy; wet deck planks, rigging and pale grey fog behind. Leave clean pale fog at the upper-left corner for a speech balloon; keep Wang's face at center clear."
+        },
+        {
+          "pos": "top right, close-up",
+          "desc": "Close-up on the foggy deck: Yi Sang-jung, a lean Korean naval vice-admiral in his forties with narrow wary eyes, a thin mustache, wearing dark blue Korean lamellar armor and a black helmet with a small plume, a curved Korean sword at his belt, stands facing left, eyes lowered and uneasy, brows drawn, lips pressed thin, one hand rubbing the other wrist inside his sleeve; grey sea fog drifts behind him, the hull of a Korean warship and a dark blue banner (plain cloth, no writing) faintly visible through the mist; cold pale dawn light on his cheek. Leave clean pale fog at the upper-right corner for a caption; keep Yi Sang-jung's face at center-left clear."
+        },
+        {
+          "pos": "bottom, wide shot",
+          "desc": "Wide shot on the foggy deck: at center-left Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, war robe spattered with soot and blood, torn at the shoulder, a plain dark sabre scabbard at his waist, stands tall at the rail, one arm extended in a stern warning toward the right, face hard and commanding; on the right, seen from behind, a small boat with a lone Korean officer in dark blue armor rows away into thick cold sea fog toward Korean naval warships with turtle-boat style deck shields and dark blue banners (plain cloth, no writing); wet planks, coiled ropes and a lantern post in the foreground, grey fog over the grey winter sea. Leave clean pale fog at the upper-left for a speech balloon and at the lower-right corner for a caption; keep Wang's face at center-left clear."
+        }
+      ],
+      "leave": "the upper-left corner of panel 1, the upper-right corner of panel 2, the upper-left of panel 3, and the lower-right corner of panel 3",
+      "bubbles": [
+        {
+          "speaker": "王不悔",
+          "style": "round",
+          "text": "金军残部，\n可在贵国\n水师船上？",
+          "size": 26,
+          "max_w": 170,
+          "slot": "top-left",
+          "face": [0.34, 0.20, 0.08, 0.08],
+          "tail_to": [0.385, 0.24]
+        },
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "李尚贞面露难色，\n欲言又止。",
+          "size": 21,
+          "max_w": 260,
+          "slot": "top-right",
+          "align": "left"
+        },
+        {
+          "speaker": "王不悔",
+          "style": "round",
+          "text": "若肯旁观，\n王某必铭记\n若要阻拦，\n休怪无情！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-left",
+          "face": [0.28, 0.64, 0.08, 0.08],
+          "tail_to": [0.32, 0.68]
+        },
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "李尚贞告辞回船。\n王不悔看透朝师两边下注，\n只要速胜，自会倒向我们。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "bottom-right",
+          "align": "left"
+        }
+      ]
+    },
+    {
+      "page": "P03",
+      "title_cn": "破雾合击 · 降者不杀",
+      "layout_id": "SB-001",
+      "layout_name": "四格 2×2 收束",
+      "layout_en": "A 4-panel Chinese historical manhua comic page in a 2×2 grid, clean black ink panel borders with narrow white gutters.",
+      "setting_en": "at morning, thick cold sea fog over a grey winter sea, visibility only a few boat-lengths, ghostly masts and hulls looming through the mist, a vast fleet of dark wooden warships with plain dark red banners (empty cloth with no writing), bursts of orange cannon fire and drifting smoke, cold pale morning light.",
+      "setting_cn": "雾海战场·晨至黄昏",
+      "panels": [
+        {
+          "pos": "top left, wide action shot",
+          "desc": "Wide action shot: a Ning warship bursts out of the fog at the left foreground, ragged Chinese soldiers of the Ning army in worn grey-brown padded jackets and cloth caps, carrying spears and sabres, crowd its deck; late-Ming red-coated cannons with dark red-bronze barrels on wooden carriages, orange muzzle flashes and thick smoke fire from its gunwales toward the right, where dark wooden Jin warships with plain dark red banners (empty cloth with no writing) scatter in confusion through the thick cold sea fog, visibility only a few boat-lengths; ghostly Korean naval warships with turtle-boat style deck shields and dark blue banners (plain cloth, no writing) hover far off; pale morning light, flying spray. Leave clean pale fog at the upper-left corner for a caption."
+        },
+        {
+          "pos": "top right, medium shot",
+          "desc": "Medium shot on a warship deck: Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, war robe spattered with soot and blood, torn at the shoulder, a plain dark sabre scabbard at his waist, stands at the bow, raising a plain single-edged long Chinese sabre with a simple dark iron disc guard and dark cloth-wrapped grip, the bare blade clean and unmarked, high in one hand, mouth open in a shout, face fierce and commanding; around him ragged Chinese soldiers of the Ning army in worn grey-brown padded jackets and cloth caps, carrying spears and sabres, loose arrows and raise their weapons; fog, mast ropes and a dark Jin warship looming ahead in the mist. Leave clean pale fog at the upper-right corner for a shout balloon; keep Wang's face at center-left clear."
+        },
+        {
+          "pos": "bottom left, wide shot",
+          "desc": "Wide shot: at left a Ning flagship drives into the center of the scattered Jin fleet, while Li Huaixin, a sturdy Chinese cavalry general in his thirties with a broad weathered face, thick dark eyebrows trimmed short, solid jaw with a trimmed beard, wearing steel lamellar armor over a dark red-brown padded coat and a steel helmet with a red tassel, commands another Ning ship sweeping around the right flank; Jin sailors and gunners in dark short jackets and leather vests drop their weapons and kneel on the decks of burning Jin ships, plain dark red banners (empty cloth with no writing) falling into the sea; far off at right, ghostly Korean naval warships with turtle-boat style deck shields and dark blue banners (plain cloth, no writing) turn their prows away in the fog; thick smoke, orange fire glow, cold grey morning light. Leave clean pale smoke at the upper-left of the panel for a caption."
+        },
+        {
+          "pos": "bottom right, wide sunset scene",
+          "desc": "Sunset over a blood-red sea; on the deck of a Ning warship at the left Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, war robe spattered with soot and blood, torn at the shoulder, a plain dark sabre scabbard at his waist, stands at the wooden rail, gazing right where the last Korean warships slowly sail away into the red distance; beside him Li Huaixin, a sturdy Chinese cavalry general in his thirties with a broad weathered face, thick dark eyebrows trimmed short, solid jaw with a trimmed beard, wearing steel lamellar armor over a dark red-brown padded coat and a steel helmet with a red tassel, stands a step behind, watching the same horizon; golden-red sunset light on the waves, thin smoke drifting, quiet and thoughtful mood. Leave clean pale red sky at the lower-right corner of the panel for a caption."
+        }
+      ],
+      "leave": "the upper-left corner of panel 1, the upper-right corner of panel 2, the upper-left of panel 3, and the lower-right corner of panel 4",
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "战鼓震天，宁军战船\n破雾直扑金军残部；\n首炮轰响，敌阵大乱。",
+          "size": 21,
+          "max_w": 280,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "王不悔",
+          "style": "shout",
+          "text": "投降\n不杀！",
+          "size": 30,
+          "max_w": 160,
+          "slot": "upper-right",
+          "face": [0.62, 0.18, 0.09, 0.09],
+          "tail_to": [0.665, 0.225]
+        },
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "王不悔亲率五船楔入敌阵，\n李怀信侧翼包抄合围；\n远处朝师悄然调转船头。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "lower-left",
+          "align": "left"
+        },
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "正午战毕，金军残部尽灭。\n王不悔遥望朝舰远去——\n光复辽东，这只是开始。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "bottom-right",
+          "align": "left"
+        }
+      ]
+    }
+  ]
+}

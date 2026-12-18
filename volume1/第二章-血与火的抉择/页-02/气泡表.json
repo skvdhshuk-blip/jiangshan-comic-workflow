@@ -1,0 +1,59 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "王不悔率小队侧翼杀出，\n直插金军阵脚。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 300,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "旁白",
+      "text": "狼牙棒横扫而至，\n王不悔被震退数步。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 240,
+      "x": 843,
+      "y": 300,
+      "align": "left"
+    },
+    {
+      "speaker": "阿哈玛",
+      "text": "有意思。\n你这把刀\n不错。",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 920,
+      "y": 900,
+      "face": [
+        761,
+        1013,
+        108,
+        153
+      ],
+      "tail": {
+        "to": [
+          816,
+          1090
+        ]
+      }
+    }
+  ]
+}

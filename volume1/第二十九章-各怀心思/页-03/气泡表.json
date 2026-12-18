@@ -1,0 +1,75 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "李怀信来报：\n洪台吉先锋\n已到复州；\n胡全却从容放杯。",
+      "style": "bare",
+      "size": 21,
+      "max_w": 182,
+      "x": 22,
+      "y": 35,
+      "w": 212,
+      "h": 199,
+      "align": "center"
+    },
+    {
+      "speaker": "胡全",
+      "text": "王帅莫忧，\n洪台吉暂时\n不会南下。",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 300,
+      "face": [
+        239,
+        337,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          288,
+          407
+        ]
+      }
+    },
+    {
+      "speaker": "范文程",
+      "text": "洪台吉已知\n阿巴泰回城\n不止先锋军",
+      "style": "bare",
+      "size": 26,
+      "max_w": 183,
+      "x": 36,
+      "y": 566,
+      "w": 213,
+      "h": 188,
+      "align": "center"
+    },
+    {
+      "speaker": "阿巴泰",
+      "text": "巴图鲁那边\n自有人对付",
+      "style": "bare",
+      "size": 26,
+      "max_w": 207,
+      "x": 825,
+      "y": 1317,
+      "w": 241,
+      "h": 191,
+      "align": "center"
+    }
+  ]
+}

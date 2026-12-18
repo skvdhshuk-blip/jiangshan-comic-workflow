@@ -1,0 +1,80 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "獐子岛船场，\n数百工匠赶造十艘战船。\n赵怀玉献上三层船板。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 280,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "旁白",
+      "text": "王不悔赞叹好手艺，\n赵怀玉却压低声音。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 260,
+      "x": 24,
+      "y": 900,
+      "align": "left"
+    },
+    {
+      "speaker": "赵怀玉",
+      "text": "为省木料，\n船底只用了\n单层板！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 900,
+      "face": [
+        696,
+        890,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          745,
+          960
+        ]
+      }
+    },
+    {
+      "speaker": "王不悔",
+      "text": "切勿声张，\n带可靠工匠\n密造一批\n铁蒺藜。",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 1344,
+      "face": [
+        870,
+        1167,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          919,
+          1236
+        ]
+      }
+    }
+  ]
+}

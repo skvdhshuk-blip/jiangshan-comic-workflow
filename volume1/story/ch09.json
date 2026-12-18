@@ -1,0 +1,182 @@
+{
+  "no": 9,
+  "folder": "第九章-棋落东林",
+  "title": "棋落东林",
+  "summary": "东林诸公在江南别院密议王不悔来信，严纯一决意借商号大船暗送火药铁料；皮岛接应商船，王不悔夜书回信，棋子落向江南。",
+  "pages": [
+    {
+      "page": "P01",
+      "title_cn": "江南别院 · 密信传阅",
+      "layout_id": "SB-004",
+      "layout_name": "顶部大格开场",
+      "layout_en": "A 3-panel Chinese historical manhua comic page, 1 wide panel on top and 2 panels below (top-bottom layout), clean black ink panel borders with narrow white gutters.",
+      "setting_en": "an elegant Jiangnan mansion's inner hall on a cold winter afternoon, grey-tiled roofs and bare plum branches outside lattice windows, a low rosewood table with a tea set and a wax-sealed letter, soft daylight mixed with warm lantern glow, thin incense smoke.",
+      "setting_cn": "江南某处雅致别院·内堂·密会",
+      "panels": [
+        {
+          "pos": "top, wide establishing shot",
+          "desc": "Top wide panel, establishing interior shot: an elegant Jiangnan mansion's inner hall on a cold winter afternoon, lattice windows showing bare plum branches and grey-tiled roofs, a low rosewood table set with a tea service and a single folded letter sealed with red wax. Around the table sit Liu Tongzhang, Yan Chunyi and Zhao Duanfang, elderly Donglin officials in dark blue and grey scholar's robes and black caps, grave and composed; Liu Tongzhang on the left leans forward to place the sealed letter on the table, while Yan Chunyi sits in the seat of honor at the center, stroking his beard in thought, and Zhao Duanfang on the right watches in silence. Beside them sits Wu Hongwen, a dignified Donglin elder in his sixties with a long white beard, wearing a dark blue scholar's robe and a black cap, hands folded calmly; a bronze incense burner trails thin smoke. Leave clean pale wall at the upper-left corner for a caption."
+        },
+        {
+          "pos": "bottom left, medium shot",
+          "desc": "Bottom-left panel, medium shot: Liu Tongzhang, a grave Donglin official in his fifties or sixties with a thin beard, wearing a dark scholar's robe and a black cap, sits at the left-center of the panel, face at the left-center, one hand pressing the wax-sealed letter flat on the low table toward the others, the other hand raised as he speaks, eyes calm and probing. Warm lantern light from the right glows on the polished tabletop; lattice windows with bare plum branches behind him, cold daylight blue against the warm room. Leave clean pale wall along the left edge and the lower-left corner for a speech balloon."
+        },
+        {
+          "pos": "bottom right, medium close-up",
+          "desc": "Bottom-right panel, medium close-up: Wu Hongwen, a dignified Donglin elder in his sixties with a long white beard, wearing a dark blue scholar's robe and a black cap, sits at the right-center of the panel, face in the lower-right-center, slowly stroking his long white beard with a thoughtful, slightly amused glint in his eyes, head tilted a little toward the left. Lantern light warms one cheek while the other stays in soft shadow; behind him a lattice window and a blank hanging scroll. Leave clean pale shadowed wall at the bottom-right corner for a speech balloon."
+        }
+      ],
+      "leave": "the upper-left corner of panel 1, the left edge and lower-left corner of panel 2, and the bottom-right corner of panel 3",
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "江南，某处雅致别院。\n一场秘密会谈正在进行。",
+          "size": 21,
+          "max_w": 280,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "刘同章",
+          "style": "round",
+          "text": "王将军密信\n诸位都看过\n了吧？",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-left",
+          "face": [0.20, 0.62, 0.08, 0.08],
+          "tail_to": [0.24, 0.66]
+        },
+        {
+          "speaker": "吴鸿文",
+          "style": "round",
+          "text": "此子竟想到\n以渔商为网\n织情报之局\n有毛帅之风",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-right",
+          "face": [0.70, 0.72, 0.08, 0.08],
+          "tail_to": [0.74, 0.76]
+        }
+      ]
+    },
+    {
+      "page": "P02",
+      "title_cn": "东林下注 · 火药铁料",
+      "layout_id": "SB-033",
+      "layout_name": "左大竖格 · 右双格",
+      "layout_en": "A 3-panel Chinese historical manhua comic page with one tall panel on the left and two panels stacked on the right, dramatic diagonal gutters, clean black ink panel borders with narrow white gutters.",
+      "setting_en": "the same elegant inner hall of the Jiangnan mansion in the late afternoon, slanted cold daylight through carved lattice windows, warm lantern light on dark wood, a low table with tea cups and a sealed letter, drifting incense smoke and shadowed beams.",
+      "setting_cn": "江南别院·内堂·决意下注",
+      "panels": [
+        {
+          "pos": "left, tall panel, full-length medium shot",
+          "desc": "Left tall panel, full-length medium shot: Yan Chunyi, a grave Donglin official in his fifties or sixties with a thin beard, wearing a dark scholar's robe and a black cap, rises from the seat of honor in the center of the hall and paces slowly with his hands clasped behind his back, brows drawn in thought, face in the upper-center of the panel; behind him around the low table sit Liu Tongzhang and Zhao Duanfang, elderly Donglin officials in dark blue and grey scholar's robes and black caps, grave and composed, and beside them Wu Hongwen, a dignified Donglin elder in his sixties with a long white beard, wearing a dark blue scholar's robe and a black cap, all watching him in silence. Carved lattice windows on the left cut cold pale daylight into slanted bars across the dark timber floor; a bronze incense burner smokes softly, and a blank hanging scroll rests on the wall. Leave clean pale wall at the upper-left corner for a caption."
+        },
+        {
+          "pos": "top right, medium shot",
+          "desc": "Top-right panel, medium shot: Zhao Duanfang, a grave Donglin official in his fifties or sixties with a thin beard, wearing a dark scholar's robe and a black cap, leans forward over the low table from the left side of the panel, face in the upper-left-center, one hand raised with an open palm in urgent emphasis, the other pressed on the table edge, eyes intense. Beside him Liu Tongzhang listens with folded arms, and on the right edge the dark sleeve of Yan Chunyi's robe suggests he has stopped pacing. Warm lantern glow from below, cold daylight striping the lattice window behind. Leave clean pale wall at the upper-right corner for a speech balloon."
+        },
+        {
+          "pos": "bottom right, close-up",
+          "desc": "Bottom-right panel, close-up: Yan Chunyi, a grave Donglin official in his fifties or sixties with a thin beard, wearing a dark scholar's robe and a black cap, stands at the left-center of the panel facing left, face in the lower-left-center, eyes burning with resolve, one hand lifted with two fingers extended as he gives the order. The lantern flame in the lower-left foreground throws sharp warm light across his cheek, and the blurred heads and shoulders of the other three elders fill the right foreground, turning toward him in silent agreement. Leave clean pale dark wall at the lower-right corner for a speech balloon."
+        }
+      ],
+      "leave": "the upper-left corner of panel 1, the upper-right corner of panel 2, and the lower-right corner of panel 3",
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "朝廷虽有意支持辽东，\n严纯一却碍于朝中形势，\n沉吟再三。",
+          "size": 21,
+          "max_w": 280,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "赵端方",
+          "style": "round",
+          "text": "辽东若失，\n江南危矣！\n以互市为名\n暗助皮岛！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-right",
+          "face": [0.70, 0.16, 0.08, 0.08],
+          "tail_to": [0.74, 0.20]
+        },
+        {
+          "speaker": "严纯一",
+          "style": "round",
+          "text": "派船去登州\n假称买海货\n暗舱里装满\n火药，还有\n江南好铁料",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-right",
+          "face": [0.70, 0.64, 0.08, 0.08],
+          "tail_to": [0.74, 0.68]
+        }
+      ]
+    },
+    {
+      "page": "P03",
+      "title_cn": "商船靠岸 · 棋落江南",
+      "layout_id": "SB-007",
+      "layout_name": "上方双格压底",
+      "layout_en": "A 3-panel Chinese historical manhua comic page, 2 panels on top and 1 wide panel below (top-bottom layout), clean black ink panel borders with narrow white gutters.",
+      "setting_en": "the rough shipyard on Pi Island harbour in cold grey winter daylight, then the lamp-lit interior of Wang Buhui's study hut at night, wooden walls, a writing desk with inkstone and brushes, an open door showing a dark pier and a distant lantern.",
+      "setting_cn": "皮岛船场·白天→王不悔书房·当夜",
+      "panels": [
+        {
+          "pos": "top left, medium-wide shot",
+          "desc": "Top-left panel, medium-wide shot: the rough shipyard on the shore of Pi Island in cold grey winter daylight; several newly built wooden warships, lighter and narrower than great war galleys, rest on timber slipways and at a crude pier, their plain wooden hulls and bare masts unpainted. Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, war robe worn and dusty, a plain dark sabre scabbard at his waist, stands on the stony shore in the left-center, hands clasped behind his back, examining the new hulls with quiet satisfaction; carpenters in rough padded jackets plane planks and coil ropes around him, sawdust drifting in the cold wind, grey sea behind. Leave clean pale sky at the upper-left corner for a caption."
+        },
+        {
+          "pos": "top right, medium shot",
+          "desc": "Top-right panel, medium shot: Li Huaixin, a sturdy Chinese cavalry general in his thirties with a broad weathered face, thick dark eyebrows trimmed short, solid jaw with a trimmed beard, wearing steel lamellar armor over a dark red-brown padded coat and a steel helmet with a red tassel, strides in from the left and leans close, face in the upper-left-center, one hand cupped beside his mouth as he speaks in a lowered, urgent voice, eyes bright with excitement; behind him wooden masts, stacked planks and cold grey sky blur, and a few ragged soldiers and carpenters turn to look. Leave clean pale sky at the upper-right corner for a speech balloon."
+        },
+        {
+          "pos": "bottom, medium shot at night",
+          "desc": "Bottom wide panel, medium shot at night: inside Wang Buhui's lamp-lit study hut, a rough writing desk with an inkstone, brushes and paper. Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, war robe worn and dusty, a plain dark sabre scabbard at his waist, stands at the left-center of the panel, face in the lower-left-center, holding out a freshly sealed letter with both hands to a burly sailor in a rough padded jacket and cloth cap who bows and receives it. Through the open door on the right, a dark pier, a single lantern and the tall masts of a newly arrived merchant ship under the cold moon; warm lamplight fills the hut. Leave clean pale dark wall at the lower-left corner for a speech balloon and at the bottom-right corner for a caption."
+        }
+      ],
+      "leave": "the upper-left corner of panel 1, the upper-right corner of panel 2, and the lower-left and bottom-right corners of panel 3",
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "王不悔查看新造战船。\n虽不及金廷主力，\n却胜在轻巧灵活。",
+          "size": 21,
+          "max_w": 280,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "李怀信",
+          "style": "round",
+          "text": "大人！江南\n商船靠岸，\n说要和我们\n做买卖。",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-right",
+          "face": [0.70, 0.20, 0.08, 0.08],
+          "tail_to": [0.74, 0.24]
+        },
+        {
+          "speaker": "王不悔",
+          "style": "round",
+          "text": "务必亲手\n交到严大人\n手上。",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-left",
+          "face": [0.22, 0.64, 0.08, 0.08],
+          "tail_to": [0.26, 0.68]
+        },
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "王不悔的棋子，\n终于落在了江南……",
+          "size": 21,
+          "max_w": 280,
+          "slot": "bottom-right",
+          "align": "left"
+        }
+      ]
+    }
+  ]
+}

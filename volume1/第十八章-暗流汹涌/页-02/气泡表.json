@@ -1,0 +1,91 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "洪台吉召来心腹谋士\n郑明远，问计皮岛之役。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 280,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "洪台吉",
+      "text": "你觉得，\n皮岛之战\n胜算几何？",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 300,
+      "face": [
+        261,
+        460,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          304,
+          522
+        ]
+      }
+    },
+    {
+      "speaker": "郑明远",
+      "text": "王不悔此人\n智计过人，\n又熟水战。",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 600,
+      "face": [
+        718,
+        460,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          761,
+          522
+        ]
+      }
+    },
+    {
+      "speaker": "洪台吉",
+      "text": "去义州，\n盯紧阿巴泰\n让他们看看\n事与愿违！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 894,
+      "y": 1344,
+      "face": [
+        761,
+        1198,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          810,
+          1267
+        ]
+      }
+    }
+  ]
+}

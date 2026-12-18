@@ -1,0 +1,261 @@
+{
+  "no": 15,
+  "folder": "第十五章-铁锤与钢刃",
+  "title": "铁锤与钢刃",
+  "summary": "獐子岛船场赶工，赵怀玉献三层船板并透露金船船底弱点，王不悔密令造铁蒺藜、守航道、点狼烟，誓在战前完工。",
+  "pages": [
+    {
+      "page": "P01",
+      "title_cn": "锤声震天",
+      "layout_id": "SB-004",
+      "layout_name": "顶部大格开场",
+      "layout_en": "A 3-panel Chinese historical manhua comic page, 1 wide panel on top and 2 panels below (top-bottom layout), clean black ink panel borders with narrow white gutters.",
+      "setting_en": "the shipyard on Zhangzi Island in late spring, cold sea wind and pale morning light, timber slipways crowded with half-built warship hulls, sawdust drifting in the air, grey-green sea and low mist beyond the rocky shore.",
+      "setting_cn": "春末·獐子岛船场·白日赶工",
+      "panels": [
+        {
+          "pos": "top, wide establishing shot",
+          "desc": "A wide establishing shot of the busy shipyard on Zhangzi Island: hundreds of carpenters in coarse cloth jackets swarm over timber slipways, ten long warship keels laid in rows with fresh ribs rising, stacks of pale planks and drifting sawdust; in the middle distance on the right, Zhao Huaiyu, an old shipwright in his sixties with a weathered face, a white beard and calloused hands, wearing a dark cotton jacket with rolled-up sleeves and a cloth apron, walks beside Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, war robe worn and dusty, a plain dark sabre scabbard at his waist; pale cold morning light from the upper left, sea mist and tall masts behind. Leave a clean pale sky corner at the upper-left of the panel for a caption."
+        },
+        {
+          "pos": "bottom left, medium shot",
+          "desc": "Medium shot at a timber workbench below the slipway, both figures waist-up: on the left-center Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, war robe worn and dusty, a plain dark sabre scabbard at his waist, leans in and taps a thick laminated wooden plank with his knuckle, eyes narrowed in appreciation, his face in the upper-left-center of the panel; on the right Zhao Huaiyu, an old shipwright in his sixties with a weathered face, a white beard and calloused hands, wearing a dark cotton jacket with rolled-up sleeves and a cloth apron, holds the thick three-layer plank up in both hands with pride, his face in the upper-right of the panel; behind them the ribbed skeleton of a half-built warship and blurred carpenters, soft cold daylight from the left. Leave a clean pale area at the upper-left of the panel for a caption."
+        },
+        {
+          "pos": "bottom right, close-up two-shot",
+          "desc": "Close two-shot in the dim corner of the shipyard shed: on the left Zhao Huaiyu, an old shipwright in his sixties with a weathered face, a white beard and calloused hands, wearing a dark cotton jacket with rolled-up sleeves and a cloth apron, leans in with a guarded, secretive look, one finger pointing down at a rough hull sketch on a board (no writing), his face in the upper-left of the panel; on the right Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, war robe worn and dusty, a plain dark sabre scabbard at his waist, turns toward him, listening intently, his face in the lower-right of the panel, eyes sharpening; warm lantern light from the lower left cuts through cool shadows, blurred planks behind. Leave clean pale areas at the upper-right and bottom-right corners of the panel for two speech balloons."
+        }
+      ],
+      "leave": "the upper-left sky of panel 1, the upper-left of panel 2, and the upper-right and bottom-right corners of panel 3",
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "獐子岛船场，\n数百工匠赶造十艘战船。\n赵怀玉献上三层船板。",
+          "size": 21,
+          "max_w": 280,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "王不悔赞叹好手艺，\n赵怀玉却压低声音。",
+          "size": 21,
+          "max_w": 260,
+          "slot": "lower-left",
+          "align": "left"
+        },
+        {
+          "speaker": "赵怀玉",
+          "style": "round",
+          "text": "为省木料，\n船底只用了\n单层板！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-right",
+          "face": [
+            0.64,
+            0.58,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.685,
+            0.625
+          ]
+        },
+        {
+          "speaker": "王不悔",
+          "style": "round",
+          "text": "切勿声张，\n带可靠工匠\n密造一批\n铁蒺藜。",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-right",
+          "face": [
+            0.8,
+            0.76,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.845,
+            0.805
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P02",
+      "title_cn": "明白人与时间",
+      "layout_id": "SB-033",
+      "layout_name": "左右对峙",
+      "layout_en": "A 3-panel Chinese historical manhua comic page with one tall panel on the left and two panels stacked on the right, dramatic diagonal gutters, clean black ink panel borders with narrow white gutters; the left panel is wide and tall, the two right panels are similar in size.",
+      "setting_en": "the shipyard on Zhangzi Island in late spring, cold sea wind carrying sawdust, half-built warship ribs on timber slipways, pale grey daylight over the grey-green sea, thin mist drifting across the yard.",
+      "setting_cn": "獐子岛船场·船架前·午后",
+      "panels": [
+        {
+          "pos": "left, tall panel, medium vertical shot",
+          "desc": "Medium vertical shot beside the tall ribs of a half-built warship: on the left Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, war robe worn and dusty, a plain dark sabre scabbard at his waist, stands calm, hands clasped behind his back, his face in the upper-left area turned toward the right; behind him on the right Li Huaixin, a sturdy Chinese cavalry general in his thirties with a broad weathered face, thick dark eyebrows trimmed short, solid jaw with a trimmed beard, wearing steel lamellar armor over a dark red-brown padded coat and a steel helmet with a red tassel, frowns with worry, his face in the upper-right area; behind them carpenters climb the hull ribs, pale cold daylight, sawdust in the wind. Leave a clean pale area at the upper-left corner for a caption and along the left edge at middle height for a speech balloon."
+        },
+        {
+          "pos": "top right, medium shot",
+          "desc": "Medium shot at the edge of the slipway: Li Huaixin, a sturdy Chinese cavalry general in his thirties with a broad weathered face, thick dark eyebrows trimmed short, solid jaw with a trimmed beard, wearing steel lamellar armor over a dark red-brown padded coat and a steel helmet with a red tassel, strides in from the left, leaning forward out of breath, one hand raised in urgent report, his face at the center-left of the panel, mouth open; behind him a blurred wooden fence, stacked timber and the cold grey sea; pale daylight from the right, sawdust in the air. Leave a clean pale area at the upper-right of the panel for a speech balloon."
+        },
+        {
+          "pos": "bottom right, medium shot",
+          "desc": "Medium shot over a rough sea chart spread on a wooden barrel: on the left Li Huaixin, a sturdy Chinese cavalry general in his thirties with a broad weathered face, thick dark eyebrows trimmed short, solid jaw with a trimmed beard, wearing steel lamellar armor over a dark red-brown padded coat and a steel helmet with a red tassel, looks down at the chart puzzled, his face in the middle-left of the panel; on the right Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, war robe worn and dusty, a plain dark sabre scabbard at his waist, bends over the chart and points at a small red cloth marker with one finger, a faint knowing smile on his face in the lower-right of the panel; warm lantern glow on the paper chart, curved ship ribs behind. Leave a clean pale area at the bottom-right corner of the panel for a speech balloon."
+        }
+      ],
+      "leave": "the upper-left corner and the left edge at middle height of panel 1, the upper-right of panel 2, and the bottom-right corner of panel 3",
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "bare",
+          "text": "李怀信急匆匆\n赶到船场，\n带来义州急报。",
+          "size": 21,
+          "max_w": 280,
+          "align": "left",
+          "bare_box": [
+            0.0156,
+            0.0573,
+            0.1829,
+            0.1048
+          ]
+        },
+        {
+          "speaker": "李怀信",
+          "style": "round",
+          "text": "大人！\n金廷骑兵\n已到义州！",
+          "size": 26,
+          "max_w": 170,
+          "bare_box": [
+            0.7481,
+            0.0212,
+            0.2197,
+            0.1009
+          ]
+        },
+        {
+          "speaker": "王不悔",
+          "style": "round",
+          "text": "洪泰猷\n赶走可疑船\n倒是个\n明白人。",
+          "size": 26,
+          "max_w": 170,
+          "slot": "mid-left",
+          "face": [
+            0.2,
+            0.36,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.24,
+            0.4
+          ]
+        },
+        {
+          "speaker": "王不悔",
+          "style": "round",
+          "text": "金廷大军，\n不会那么快\n到皮岛。",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-right",
+          "face": [
+            0.8,
+            0.76,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.84,
+            0.8
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P03",
+      "title_cn": "夜海立誓",
+      "layout_id": "SB-027",
+      "layout_name": "动作分解",
+      "layout_en": "A 3-panel Chinese historical manhua comic page, 2 panels on top and 1 wide panel below (top-bottom layout), clean black ink panel borders with narrow white gutters.",
+      "setting_en": "the shipyard on Zhangzi Island at night in late spring, cold mist rolling in over the dark grey-green sea, torchlight and lantern glow on the slipways, a starry cold night sky and rising sea wind.",
+      "setting_cn": "春末·獐子岛船场·入夜",
+      "panels": [
+        {
+          "pos": "top left, medium shot",
+          "desc": "Medium shot over a rough sea chart spread on a timber table lit by a lantern: on the left Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, war robe worn and dusty, a plain dark sabre scabbard at his waist, leans over the chart and plants his finger on a small red cloth marker, his face in the upper-left area of the panel, eyes steady; on the right Li Huaixin, a sturdy Chinese cavalry general in his thirties with a broad weathered face, thick dark eyebrows trimmed short, solid jaw with a trimmed beard, wearing steel lamellar armor over a dark red-brown padded coat and a steel helmet with a red tassel, leans in to look, his face in the upper-right area of the panel; warm lantern glow from below. Leave a clean pale area at the upper-left corner for a caption and along the left edge below it for a speech balloon."
+        },
+        {
+          "pos": "top right, medium shot",
+          "desc": "Medium shot under flaring torches on the night slipway: on the left of the panel Li Huaixin, a sturdy Chinese cavalry general in his thirties with a broad weathered face, thick dark eyebrows trimmed short, solid jaw with a trimmed beard, wearing steel lamellar armor over a dark red-brown padded coat and a steel helmet with a red tassel, stands with his face in the center-left of the panel, lit warm orange from the right, eyes brightening with sudden understanding and a relieved smile; behind him carpenters hammer on the ribs of a nearly finished warship, sparks and torch flames glowing orange against the dark blue night sky and the cold sea; a lantern hangs from a timber post. Leave a clean pale area at the lower-right corner of the panel for a speech balloon."
+        },
+        {
+          "pos": "bottom, wide dramatic night shot",
+          "desc": "Wide dramatic night shot across the shipyard: in the left-center foreground Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, war robe worn and dusty, a plain dark sabre scabbard at his waist, stands alone on a high jagged rock, robe and loose hair streaming in the sea wind, head tilted up toward the star-filled sky, his face in profile in the upper-left-center of the panel; far below, the shipyard glows with rows of torches and lanterns, tiny carpenters still hammering around the rising hulls, cold white mist drifting over the dark sea, a bright band of stars above. Leave a clean pale area at the upper-left side of the panel beside the rock for a speech balloon."
+        }
+      ],
+      "leave": "the upper-left corner and the left edge below it of panel 1, the lower-right corner of panel 2, and the upper-left side of panel 3",
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "暗礁、浅滩、春末海雾，\n金廷水师的安全航道，\n尽在我们掌控之中。",
+          "size": 21,
+          "max_w": 280,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "王不悔",
+          "style": "round",
+          "text": "传令长山岛\n见金廷斥候\n即燃狼烟！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-left",
+          "face": [
+            0.22,
+            0.12,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.26,
+            0.16
+          ]
+        },
+        {
+          "speaker": "李怀信",
+          "style": "round",
+          "text": "妙！如此\n便能争取\n更多时间。",
+          "size": 26,
+          "max_w": 170,
+          "slot": "mid-right",
+          "face": [
+            0.66,
+            0.3,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.7,
+            0.34
+          ]
+        },
+        {
+          "speaker": "王不悔",
+          "style": "round",
+          "text": "毛帅，您看着\n吧，我绝不负\n您的重托！",
+          "size": 26,
+          "max_w": 170,
+          "bare_box": [
+            0.0064,
+            0.4993,
+            0.1801,
+            0.0983
+          ]
+        }
+      ]
+    }
+  ]
+}

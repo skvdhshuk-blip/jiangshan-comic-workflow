@@ -1,0 +1,238 @@
+{
+  "no": 32,
+  "folder": "第三十二章-夜击旅顺",
+  "title": "夜击旅顺",
+  "summary": "夜雾奇袭旅顺：火箭焚船、火炮轰营；阿巴泰截斗巴图鲁，李怀信射马破围；克城后范文程归顺，徐敷奏密报将封辽东总兵。",
+  "pages": [
+    {
+      "page": "P01",
+      "title_cn": "月夜奇袭",
+      "layout_id": "SB-004",
+      "layout_name": "顶部大格开场",
+      "layout_en": "A 3-panel Chinese historical manhua comic page, 1 wide panel on top and 2 panels below (top-bottom layout), clean black ink panel borders with narrow white gutters.",
+      "setting_en": "night over Lushun harbour in winter: pale moonlight and drifting sea fog over dark water, dozens of Jin warships moored at the quay with masts like a forest, cold dark blue night sky, dim torchlight on the shore; fire arrows streak down and burning ships glow orange through thick smoke.",
+      "setting_cn": "冬日深夜·旅顺港·月色海雾",
+      "panels": [
+        {
+          "pos": "top, wide establishing shot",
+          "desc": "Night wide shot of Lushun harbour: rows of dark wooden Jin warships moored along the quay, towering masts like a forest, plain dark red banners (empty cloth with no characters, no symbols, no patterns, no emblems) hanging limp in the night air; a few sleepy Jin sailors and gunners in dark short jackets and leather vests doze on the decks and beside a brazier on the quay; on the left a line of dark Chinese-style warships glides silently out of thick pale sea fog toward the harbour, lanterns shuttered, crouched figures at the bows; the moon half veiled by cloud, cold silver light on the water, faint orange glow of shore torches; tensely hushed mood. Leave clean dark night sky at the upper-left corner of the panel for a caption."
+        },
+        {
+          "pos": "bottom left, medium shot",
+          "desc": "Medium shot on the bow of the leading warship sliding through sea fog: Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, war robe worn and dusty, dark black-iron scale armor over it, a plain dark sabre scabbard at his waist with a small pale night-pearl glowing faintly in the pommel, stands erect, face in the upper-left-center of the panel, eyes fixed forward through the mist, right hand slowly raising a plain signal flag of dark cloth with no characters; behind him a few Ning naval soldiers crouch low in the fog, masts and rigging looming; cold moonlight from the right rimming his armor. Leave clean pale fog along the left side above the middle of the panel for a speech balloon."
+        },
+        {
+          "pos": "bottom right, wide action shot",
+          "desc": "Fiery arrows streak down like a meteor shower onto the Jin fleet, and two Jin warships burst into orange flame; in the foreground right Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, war robe spattered with soot and blood, torn at the shoulder, dark black-iron scale armor over it, his scabbard at his waist, leaps onto an enemy deck, his plain single-edged long Chinese sabre with a simple dark iron disc guard and dark cloth-wrapped grip, the bare blade clean and unmarked sweeping down in a silver arc, face in the lower-center-right of the panel, mouth open in a fierce shout; a Jin sailor in a dark short jacket and leather vest recoils; others scramble over the burning rail; smoke and embers swirl in orange firelight. Leave clean pale smoke at the lower-right corner for a shout balloon."
+        }
+      ],
+      "leave": "the upper-left corner of panel 1, the left side above the middle of panel 2, and the lower-right corner of panel 3",
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "月夜，旅顺港。\n数十艘金军战船静泊，\n守夜兵丁困倦打盹。",
+          "size": 21,
+          "max_w": 280,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "王不悔",
+          "style": "round",
+          "text": "时辰到了，\n传令放箭！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-left",
+          "face": [
+            0.25,
+            0.62,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.295,
+            0.665
+          ]
+        },
+        {
+          "speaker": "王不悔",
+          "style": "shout",
+          "text": "杀！",
+          "size": 30,
+          "max_w": 170,
+          "slot": "bottom-right",
+          "face": [
+            0.68,
+            0.84,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.725,
+            0.885
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P02",
+      "title_cn": "炮震西城",
+      "layout_id": "SB-033",
+      "layout_name": "左右对峙",
+      "layout_en": "A 3-panel Chinese historical manhua comic page with one tall panel on the left and two panels stacked on the right, dramatic diagonal gutters, clean black ink panel borders with narrow white gutters; the left panel is wide and tall, the two right panels are similar in size.",
+      "setting_en": "night in Lushun: inside the stone west gate tunnel and moonlit street torches flare orange and blades clash, while on the harbour bastion late-Ming red-coated cannons fire orange flashes and thick smoke over the city wall toward the burning Jin camp under a cold dark blue night sky.",
+      "setting_cn": "夜·旅顺西城门与港口炮位",
+      "panels": [
+        {
+          "pos": "left, tall panel, night duel",
+          "desc": "Tall night duel at the west gate: in the grey stone gate tunnel and moonlit street, torches in iron brackets flare orange on the walls. On the upper-left-center of the panel Abatai, a tall Jin prince-general in his forties with a narrow face, deep-set eyes and a long mustache, wearing dark blue lamellar armor and a fur-trimmed helmet, a pale scar across one cheek, sits astride a dark warhorse and levels a long curved sabre, his face in the upper-left-center, eyes cold and steady. On the right of the panel Baturu, a fierce burly Jin cavalry general in his thirties with a weathered round face, heavy brows and a thick braid, wearing dark lamellar armor with a red fur collar, sits astride a warhorse with a flame-red mane, his face in the center-left area, mouth twisted in scorn, his long sabre raised to strike; the two horses rear toward each other, sparks about to fly; behind them city walls and shut gates, dark blue night sky. Leave clean dark smoke at the upper-left corner for a speech balloon and clean dark stone wall at the lower-left for another."
+        },
+        {
+          "pos": "top right, wide shot",
+          "desc": "Night artillery battery on the harbour bastion: a row of late-Ming red-coated cannons with dark red-bronze barrels on wooden carriages, orange muzzle flashes and thick smoke lighting up the night; Ming gunners in grey-brown padded jackets and cloth caps ram home charges and cover their ears; beyond the stone city wall orange flames and black smoke rise from the Jin camp under terrible arcs of shot; cold dark blue night sky split by orange flashes, embers drifting. Leave clean dark sky at the upper-right corner of the panel for a caption."
+        },
+        {
+          "pos": "bottom right, dynamic action shot",
+          "desc": "Night action in the west gate tunnel: in the right foreground Li Huaixin, a sturdy Chinese cavalry general in his thirties with a broad weathered face, thick dark eyebrows trimmed short, solid jaw with a trimmed beard, wearing steel lamellar armor over a dark red-brown padded coat and a steel helmet with a red tassel, charges on a brown warhorse, his face in the lower-right-center of the panel, mouth open in a shout, raising a long spear; at the left-center midground Baturu, a fierce burly Jin cavalry general in his thirties with a weathered round face, heavy brows and a thick braid, wearing dark lamellar armor with a red fur collar, is thrown from the saddle of a warhorse with a flame-red mane that rears high, an iron arrow buried in its chest, his long sabre flying; behind them ragged Chinese soldiers of the Ning army in worn grey-brown padded jackets and cloth caps, carrying spears and sabres pour through the tunnel with torches; stone walls, orange sparks and smoke. Leave clean pale smoke at the lower-right corner for a speech balloon."
+        }
+      ],
+      "leave": "the upper-left and lower-left of panel 1, the upper-right corner of panel 2, and the lower-right corner of panel 3",
+      "bubbles": [
+        {
+          "speaker": "阿巴泰",
+          "style": "round",
+          "text": "巴图鲁！\n你我本袍泽\n何须刀剑？",
+          "size": 26,
+          "max_w": 170,
+          "bare_box": [
+            0.0579,
+            0.043,
+            0.1204,
+            0.1009
+          ]
+        },
+        {
+          "speaker": "巴图鲁",
+          "style": "round",
+          "text": "你身为勇士\n却甘做走狗\n也配提袍泽",
+          "size": 26,
+          "max_w": 170,
+          "slot": "lower-left",
+          "face": [
+            0.27,
+            0.6,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.315,
+            0.645
+          ]
+        },
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "王不悔一声令下，\n十几门红夷大炮轰然\n开火，炮弹砸向金营！",
+          "size": 21,
+          "max_w": 280,
+          "slot": "top-right",
+          "align": "left"
+        },
+        {
+          "speaker": "李怀信",
+          "style": "round",
+          "text": "围住他！\n莫放走了\n巴图鲁！",
+          "size": 26,
+          "max_w": 170,
+          "bare_box": [
+            0.8594,
+            0.862,
+            0.1406,
+            0.1211
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P03",
+      "title_cn": "破晓密报",
+      "layout_id": "SB-027",
+      "layout_name": "动作分解",
+      "layout_en": "A 3-panel Chinese historical manhua comic page, 2 panels on top and 1 wide panel below (top-bottom layout), clean black ink panel borders with narrow white gutters.",
+      "setting_en": "dawn breaking over Lushun: pale cold blue sky with the morning star fading, golden sunrise light on the stone city wall and harbour; half a month later at sunset the sky turns amber over the sea, gulls wheeling, warm fading light on the repaired battlements and new warships in the harbour.",
+      "setting_cn": "破晓至黄昏·旅顺城头与府衙",
+      "panels": [
+        {
+          "pos": "top left, medium shot",
+          "desc": "Dawn on the Lushun city wall: the morning star still pale in the cold blue-grey sky, a plain dark banner (empty cloth with no characters, no symbols) hanging torn from a pole at the right, smoke rising from the city below and first golden light along the horizon. At center-left Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, war robe spattered with soot and blood, torn at the shoulder, dark iron scale armor over it spattered with blood, a plain dark sabre scabbard at his waist, stands on the stone battlements, face in the lower-left-center of the panel, looking north with tired, steady eyes; behind him a ragged Chinese soldier of the Ning army in a worn grey-brown padded jacket and cloth cap reports with a spear. Leave clean pale dawn sky at the upper-left corner of the panel for a caption."
+        },
+        {
+          "pos": "top right, medium shot",
+          "desc": "Sunrise washes the stone battlements and harbour in golden light. On the right-center Fan Wencheng, a slender Jin strategist in his forties with a pale refined face, narrow calculating eyes and a thin mustache, wearing a dark scholar's robe over a fur collar and a black cap, pale and haggard, plain robe disheveled, supported by two ragged Chinese soldiers of the Ning army in worn grey-brown padded jackets and cloth caps, bows deeply with clasped hands, face in the upper-right-center, eyes lowered; on the left Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, war robe spattered with soot and blood, torn at the shoulder, a plain dark sabre scabbard at his waist, stands calm, one hand on his belt, watching with cool, knowing eyes. Leave clean golden sky at the upper-right side of the panel for a speech balloon."
+        },
+        {
+          "pos": "bottom, wide sunset scene",
+          "desc": "Half a month later, sunset on the Lushun city wall: the western sky burns amber over the cold sea, gulls wheeling, the repaired stone wall lined with plain dark banners (empty cloth with no characters, no symbols), new warships anchored in the harbour below. On the right-center Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, war robe worn and dusty, a plain dark sabre scabbard at his waist, stands by the battlement, face in the lower-right-center of the panel, one hand on the stone, loose hair stirring in the sea wind, gazing north; at the left a departing official procession with a canopied carriage winds away through the gate; warm amber glow from the left. Leave clean amber sky at the upper-left for a caption and clean dark battlement at the lower-right corner for a speech balloon."
+        }
+      ],
+      "leave": "the upper-left corner of panel 1, the upper-right side of panel 2, the upper-left area and the lower-right corner of panel 3",
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "天将破晓，旅顺城下：\n阵亡三十余，伤近百，\n擒获金兵千余。\n范文程醒来登城归顺。",
+          "size": 21,
+          "max_w": 280,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "范文程",
+          "style": "round",
+          "text": "不杀之恩，\n范某谨记。\n今后任凭\n王帅差遣！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "upper-right",
+          "face": [
+            0.68,
+            0.3,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.725,
+            0.345
+          ]
+        },
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "半月后，徐敷奏亲至旅顺，\n密报：圣上将派钦差宣诏，\n封王不悔为辽东总兵官！",
+          "size": 21,
+          "max_w": 300,
+          "slot": "lower-left",
+          "align": "left"
+        },
+        {
+          "speaker": "王不悔",
+          "style": "round",
+          "text": "旅顺有我在\n绝不落入\n金人之手！",
+          "size": 26,
+          "max_w": 170,
+          "slot": "bottom-right",
+          "face": [
+            0.69,
+            0.79,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.735,
+            0.835
+          ]
+        }
+      ]
+    }
+  ]
+}

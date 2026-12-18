@@ -1,0 +1,71 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "帐内众将议论纷纷：\n有人主战，有人主守。\n王不悔敲案而定。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 280,
+      "x": 24,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "孙德彪",
+      "text": "那我们\n如何应对？",
+      "style": "bare",
+      "size": 26,
+      "max_w": 167,
+      "x": 893,
+      "y": 6,
+      "w": 195,
+      "h": 163,
+      "align": "center"
+    },
+    {
+      "speaker": "王不悔",
+      "text": "要在旅顺\n造战船，\n就让他们\n造不成！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 920,
+      "y": 900,
+      "face": [
+        761,
+        983,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          805,
+          1044
+        ]
+      }
+    },
+    {
+      "speaker": "旁白",
+      "text": "暗中抬价收木料，\n散播流言乱其部署，\n再策反工匠头目。",
+      "style": "caption",
+      "size": 21,
+      "max_w": 280,
+      "x": 843,
+      "y": 1406,
+      "align": "left"
+    }
+  ]
+}

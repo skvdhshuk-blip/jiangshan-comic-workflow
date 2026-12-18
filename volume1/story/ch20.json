@@ -1,0 +1,211 @@
+{
+  "no": 20,
+  "folder": "第二十章-暗礁阵",
+  "title": "暗礁阵",
+  "summary": "王不悔借獐子岛西暗礁群设伏：金军百余艘战船闯入水道撞礁自乱，宁军擂鼓火攻，又以铁蒺藜铁链破了金州援军，随即直取旗舰。",
+  "pages": [
+    {
+      "page": "P01",
+      "title_cn": "雾锁礁群 · 渔船暗伏",
+      "layout_id": "SB-004",
+      "layout_name": "顶部大格开场",
+      "layout_en": "A 3-panel Chinese historical manhua comic page, 1 wide panel on top and 2 panels below (top-bottom layout), clean black ink panel borders with narrow white gutters.",
+      "setting_en": "dawn over the reef waters west of Zhangzi Island: thick cold sea fog drifting over a grey winter sea, visibility only a few boat-lengths, dark jagged reefs and low fishing-boat hulls looming through the mist, broken white ice floes drifting between the hulls, pale dim morning light.",
+      "setting_cn": "黎明·獐子岛西暗礁海域·浓雾",
+      "panels": [
+        {
+          "pos": "top, wide establishing shot",
+          "desc": "Wide establishing shot through thick morning sea fog: a cluster of dark jagged reefs rises from the grey water, with broken white ice floes drifting along the rocks and between the hulls. A small fleet of low wooden boats disguised as fishing vessels glides quietly among the reefs, oars muffled, lanterns shuttered; on the prow of the leading boat stands Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, war robe worn and dusty, a plain dark sabre scabbard at his waist, one hand resting on the gunwale, his eyes fixed toward the fog bank on the right; more shadowy hulls fan out behind him into the mist. Cold, hushed, secretive mood, pale grey-blue dawn light from the upper right. Leave a clean pale fog area at the upper-left of the panel for a caption."
+        },
+        {
+          "pos": "bottom left, medium two-shot",
+          "desc": "Medium shot on the wet deck of the leading boat: on the right side of the panel Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, war robe worn and dusty, a plain dark sabre scabbard at his waist, leans forward with a calm, commanding face in the lower centre-right area, his right hand raised in a short chopping gesture toward the left; on the left side a dusty Ning scout in a worn grey-brown padded jacket and cloth cap crouches low by the rail with cupped hands to report, face in the lower-left area, breath misting in the cold air; coiled ropes, wet planking and a lashed wooden barrel in the foreground, pale fog and dim reef silhouettes behind, faint cold morning light from the upper right, tense hushed mood. Leave clean pale fog areas at the left edge and lower-left corner of the panel for two speech balloons."
+        },
+        {
+          "pos": "bottom right, wide shot",
+          "desc": "Wide shot over the reef channel: the disguised Ning boats slip apart into their prearranged hiding places among the black rocks, each hull sliding behind a reef with only its bow showing through the fog; in the right foreground Li Huaixin, a sturdy Chinese cavalry general in his thirties with a broad weathered face, thick dark eyebrows trimmed short, solid jaw with a trimmed beard, wearing steel lamellar armor over a dark red-brown padded coat and a steel helmet with a red tassel, stands on the gunwale of a neighbouring boat, one hand raised to signal, his eyes turned toward the far right where the fog begins to thicken over the open sea; a faint dark line of distant sails and a thread of pale ice along the rocks; cold grey-blue dawn, hushed waiting mood. Leave a clean pale fog bank at the lower-right corner of the panel."
+        }
+      ],
+      "leave": "the upper-left of panel 1, the left edge and lower-left corner of panel 2, and the lower-right corner of panel 3",
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "天色微明，獐子岛西海雾正浓。\n宁军精锐水师扮作渔船，悄然入阵。",
+          "size": 21,
+          "max_w": 380,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "宁军斥候",
+          "style": "round",
+          "text": "报！金军主力\n已过三山列岛，\n正朝这边驶来！",
+          "size": 26,
+          "max_w": 240,
+          "slot": "lower-left",
+          "face": [
+            0.11,
+            0.68,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.15,
+            0.72
+          ]
+        },
+        {
+          "speaker": "王不悔",
+          "style": "round",
+          "text": "传令，按计划布阵！\n没有我的信号，\n谁也不许擅自行动。",
+          "size": 26,
+          "max_w": 280,
+          "slot": "bottom-left",
+          "face": [
+            0.36,
+            0.78,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.4,
+            0.82
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P02",
+      "title_cn": "巨舰撞礁 · 雾中擂鼓",
+      "layout_id": "SB-027",
+      "layout_name": "动作分解",
+      "layout_en": "A 3-panel Chinese historical manhua comic page, 2 panels on top and 1 wide panel below (top-bottom layout), clean black ink panel borders with narrow white gutters.",
+      "setting_en": "thick cold sea fog over the reef channel west of Zhangzi Island at early morning: pale grey dawn light filtering through mist, black rock teeth breaking the water, broken white ice floes drifting between the hulls, the first orange glow and smoke rising from the Jin fleet.",
+      "setting_cn": "清晨·暗礁水道·金军入伏",
+      "panels": [
+        {
+          "pos": "top left, wide shot",
+          "desc": "Wide shot through thick fog: the Jin fleet emerges from the mist in three dense columns of dark wooden warships with towering masts like a forest and plain dark red war banners (empty cloth with no characters, no symbols, no patterns, no emblems), sails crowding the fog; on the deck of the great flagship at the right-centre of the panel Abatai, a tall Jin prince-general in his forties with a narrow face, deep-set eyes and a long mustache, wearing dark blue lamellar armor and a fur-trimmed helmet, stands tall with one hand resting on the hilt of his curved sabre, chin lifted, eyes fixed confidently ahead; black reef teeth show dimly beneath the fog in the lower-left foreground. Cold grey-blue dawn light, ominous advancing mood. Leave a clean pale fog area at the upper-left of the panel for a caption."
+        },
+        {
+          "pos": "top right, medium action shot",
+          "desc": "Medium action shot: the leading Jin warship strikes a hidden reef with a violent jolt, its bow pitching up and the hull heeling sharply to one side; on the tilted deck Jin sailors and gunners in dark short jackets and leather vests are thrown off balance, and one sailor in the centre-left foreground clings to the rail with his mouth wide open in alarm, pointing down at the black rock teeth breaking the water; behind the stricken vessel another warship crowds in too fast and smashes into its stern, sails tangling; spray, splintered planks and broken white ice floes fly around the hulls; pale fog and plain dark red banners (empty cloth, no writing) blurred in the background, cold grey dawn light. Chaotic, panicked mood. Leave clean pale fog at the upper-right of the panel for a speech balloon."
+        },
+        {
+          "pos": "bottom, wide dramatic shot",
+          "desc": "Wide dramatic shot across the fog-bound channel: on the left foreground Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, war robe worn and dusty, a plain dark sabre scabbard at his waist, stands at the prow of a hidden Ning warship, one arm raised high in command, his face in the left area of the panel, mouth open in a sharp shout; behind him Ning sailors beat a huge war drum on the deck while others swing heavy bed crossbows around on the gunwales, their long bolts wrapped in oil-soaked cloth aimed toward the right; the fog parts to reveal a row of swift Ning warships slipping out from behind black reefs, and beyond them the tangled Jin fleet crowded in the narrow channel; cold grey-blue dawn, a spark of urgency. Leave clean pale fog at the lower-left corner of the panel for a shout balloon."
+        }
+      ],
+      "leave": "the upper-left of panel 1, the upper-right of panel 2, and the lower-left corner of panel 3",
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "迷雾中，一百二十艘金军战船\n排成三列，直闯暗礁水道。",
+          "size": 21,
+          "max_w": 340,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "金军水兵",
+          "style": "shout",
+          "text": "撞礁了！\n小心\n暗礁！",
+          "size": 30,
+          "max_w": 200,
+          "bare_box": [
+            0.8672,
+            0.0114,
+            0.1305,
+            0.1074
+          ]
+        },
+        {
+          "speaker": "王不悔",
+          "style": "shout",
+          "text": "擂鼓！\n放箭！",
+          "size": 30,
+          "max_w": 180,
+          "bare_box": [
+            0.0,
+            0.8877,
+            0.1434,
+            0.1123
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P03",
+      "title_cn": "火船穿礁 · 主攻旗舰",
+      "layout_id": "SB-033",
+      "layout_name": "左右对峙",
+      "layout_en": "A 3-panel Chinese historical manhua comic page with one tall panel on the left and two panels stacked on the right, dramatic diagonal gutters, clean black ink panel borders with narrow white gutters.",
+      "setting_en": "morning sea battle in thick fog west of Zhangzi Island: orange firelight from burning warships glowing through grey mist, black reefs and churning water, thick smoke rolling over the waves, broken white ice floes stained with soot drifting between the hulls.",
+      "setting_cn": "清晨·暗礁水道·火攻白热化",
+      "panels": [
+        {
+          "pos": "left, tall panel, dramatic medium-wide shot",
+          "desc": "Tall panel: fire arrows streak through the fog into the crowded Jin fleet; two colliding warships burst into orange flames, black smoke billowing skyward. In the lower-left foreground Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, war robe worn and dusty, a plain dark sabre scabbard at his waist, stands on the prow of a swift Ning warship, gripping a plain single-edged long Chinese sabre with a simple dark iron disc guard and dark cloth-wrapped grip, the bare blade clean and unmarked, slashing it forward toward the right, face in the left-centre area fierce; behind him Ning sailors work bed crossbows while the boat glides between black reefs, more boats darting through the smoke. Orange firelight from the right against cold grey fog. Leave clean pale fog at the top-left for a caption and at the lower-left for a speech balloon."
+        },
+        {
+          "pos": "top right, wide shot",
+          "desc": "Wide shot across the south-western water: a second Jin fleet from Jinzhou rushes in along the channel and runs straight into hidden iron caltrops and heavy iron chains strung just beneath the surface, the leading ships lurching as their hulls are pierced, water spouting through jagged holes, masts leaning and warriors tumbling overboard into the churning sea, while broken white ice floes swirl around the sinking hulls; on the left foreground a Ning boat rides at anchor, and Li Huaixin, a sturdy Chinese cavalry general in his thirties with a broad weathered face, thick dark eyebrows trimmed short, solid jaw with a trimmed beard, wearing steel lamellar armor over a dark red-brown padded coat and a steel helmet with a red tassel, stands on its deck with his face in the centre-left of the panel, pointing urgently toward the disaster with one outstretched arm; thick fog and an orange glare on the horizon. Leave clean pale fog at the upper-right corner of the panel for a speech balloon."
+        },
+        {
+          "pos": "bottom right, close-up",
+          "desc": "Close-up: on the left side of the panel Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, war robe worn and dusty, a plain dark sabre scabbard at his waist, stands at the rail of his warship with a plain single-edged long Chinese sabre with a simple dark iron disc guard and dark cloth-wrapped grip, the bare blade clean and unmarked, resting low at his side; he looks back over his shoulder with a sharp, cold, confident smile, eyes narrowed, face in the centre-left area, the wind tugging loose strands of his hair; behind him the shattered Jin fleet burns in the fog and orange firelight glints on the water; a blurred black reef and the corner of a plain dark red banner (empty cloth, no writing) in the upper background. Leave clean pale smoke at the upper-right of the panel for a speech balloon."
+        }
+      ],
+      "leave": "the top-left and lower-left of panel 1, the upper-right corner of panel 2, and the upper-right of panel 3",
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "火箭破空，落在金军最乱处。\n战船如游鱼穿梭礁石之间。",
+          "size": 21,
+          "max_w": 320,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "李怀信",
+          "style": "round",
+          "text": "大人！金州方向\n又来了一支船队！",
+          "size": 26,
+          "max_w": 250,
+          "slot": "upper-right",
+          "face": [
+            0.65,
+            0.28,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.69,
+            0.32
+          ]
+        },
+        {
+          "speaker": "王不悔",
+          "style": "round",
+          "text": "传令——主攻旗舰！\n让阿巴泰看看，\n什么叫真正的水战之道！",
+          "size": 26,
+          "max_w": 330,
+          "slot": "lower-right",
+          "face": [
+            0.58,
+            0.63,
+            0.09,
+            0.09
+          ],
+          "tail_to": [
+            0.625,
+            0.675
+          ]
+        }
+      ]
+    }
+  ]
+}

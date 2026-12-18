@@ -1,0 +1,70 @@
+{
+  "page": {
+    "w": 1088,
+    "h": 1536
+  },
+  "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+  "defaults": {
+    "size": 26,
+    "min_size": 20,
+    "line_gap": 1.36,
+    "padding": 0.78,
+    "max_text_width": 230,
+    "width": 3
+  },
+  "keepout": [],
+  "bubbles": [
+    {
+      "speaker": "旁白",
+      "text": "远处马蹄声骤起——\n李怀信率援骑赶到！",
+      "style": "caption",
+      "size": 21,
+      "max_w": 260,
+      "x": 843,
+      "y": 18,
+      "align": "left"
+    },
+    {
+      "speaker": "李怀信",
+      "text": "不悔兄弟，\n我来助你！",
+      "style": "round",
+      "size": 26,
+      "max_w": 170,
+      "x": 24,
+      "y": 900,
+      "face": [
+        293,
+        1013,
+        87,
+        122
+      ],
+      "tail": {
+        "to": [
+          337,
+          1075
+        ]
+      }
+    },
+    {
+      "speaker": "王不悔",
+      "text": "杀！",
+      "style": "shout",
+      "size": 30,
+      "max_w": 160,
+      "x": 925,
+      "y": 1417,
+      "face": [
+        805,
+        1198,
+        97,
+        138
+      ],
+      "tail": {
+        "to": [
+          854,
+          1267
+        ]
+      }
+    }
+  ]
+}

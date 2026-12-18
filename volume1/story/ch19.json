@@ -1,0 +1,220 @@
+{
+  "no": 19,
+  "folder": "第十九章-夜间筹划",
+  "title": "夜间筹划",
+  "summary": "深夜中军帐，王不悔与李怀信在舆图前筹划：判定义州无忧，看破多铎必经西海要道；斥候来报金廷斥候船现身三山列岛，王不悔定下獐子岛西暗礁伏击之计，号角响起，十艘新战船待发。",
+  "pages": [
+    {
+      "page": "P01",
+      "title_cn": "灯下舆图 · 三路来攻",
+      "layout_id": "SB-004",
+      "layout_name": "顶部大格开场",
+      "layout_en": "A 3-panel Chinese historical manhua comic page, 1 wide panel on top and 2 panels below (top-bottom layout), clean black ink panel borders with narrow white gutters.",
+      "setting_en": "deep night inside the shabby Ning command tent on Pi Island: a rough wooden table spread with a large sea chart, a single oil lamp casting warm golden light, a charcoal brazier glowing faintly, cold blue winter night beyond the tent flap, smoke and shadows.",
+      "setting_cn": "深夜·皮岛中军帐·油灯舆图",
+      "panels": [
+        {
+          "pos": "top, wide establishing shot",
+          "desc": "Inside the shabby Ning command tent at deep night, a rough wooden table covered with a large hand-drawn sea chart dominates the lower center, a single oil lamp on the table casting warm golden light and long shadows, a charcoal brazier glowing faintly at the left; on the left Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, stands with his hands behind his back, frowning at the chart; on the right Li Huaixin, a sturdy Chinese cavalry general in his thirties with a broad weathered face, thick dark eyebrows trimmed short, solid jaw with a trimmed beard, wearing steel lamellar armor over a dark red-brown padded coat and a steel helmet with a red tassel, leans over the table pointing at the chart with one hand; hanging fur cloaks, stacked spears and a cold blue night beyond the tent flap. Tense, secretive mood. Leave a clean dark area at the upper-left of the panel for a caption."
+        },
+        {
+          "pos": "bottom left, close-up over the sea chart",
+          "desc": "Close shot over the sea chart: on the left Li Huaixin, a sturdy Chinese cavalry general in his thirties with a broad weathered face, thick dark eyebrows trimmed short, solid jaw with a trimmed beard, wearing steel lamellar armor over a dark red-brown padded coat and a steel helmet with a red tassel, his face in the lower-left area lit by the oil lamp, leans forward and points with a calloused finger at small ink marks of islands on the yellowed chart; on the right edge of the panel the lamplit sleeve and hand of Wang Buhui rest on the table; the chart shows crude coastlines, island dots and dashed sea routes drawn as abstract ink marks only, no readable writing and no characters; warm lamp light, deep shadows. Leave clean dark area at the left edge and lower-left for a speech balloon."
+        },
+        {
+          "pos": "bottom right, close-up",
+          "desc": "Close shot: on the right side of the panel Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, his face in the lower-right area lit from below by the oil lamp, leans over the table with one hand planted on the sea chart and the other tracing a route toward the left, eyes sharp and cold; the blurred edge of Li Huaixin's armored shoulder in the left foreground; warm lamp glow against deep blue shadows. Leave clean dark area at the right edge and lower-right for a speech balloon."
+        }
+      ],
+      "leave": "the upper-left of panel 1, the left edge and lower-left of panel 2, and the right edge and lower-right of panel 3",
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "深夜，油灯照亮案上海图。\n王不悔在舆图前来回踱步。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "李怀信",
+          "style": "round",
+          "text": "皮岛是最后堡垒，\n獐子岛有新船，\n长山岛是前哨。",
+          "size": 26,
+          "max_w": 260,
+          "slot": "lower-left",
+          "face": [
+            0.14,
+            0.72,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.18,
+            0.76
+          ]
+        },
+        {
+          "speaker": "王不悔",
+          "style": "round",
+          "text": "金廷分三路来攻：\n阿巴泰走中路，\n旅顺水师包抄。",
+          "size": 26,
+          "max_w": 260,
+          "slot": "bottom-right",
+          "face": [
+            0.74,
+            0.76,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.78,
+            0.8
+          ]
+        }
+      ]
+    },
+    {
+      "page": "P02",
+      "title_cn": "义州无忧 · 西海要道",
+      "layout_id": "SB-025",
+      "layout_name": "正反打",
+      "layout_en": "A 3-panel Chinese historical manhua comic page, 2 panels on top and 1 wide panel below (top-bottom layout), clean black ink panel borders with narrow white gutters.",
+      "setting_en": "deep night inside the shabby Ning command tent on Pi Island, lit by a single oil lamp on a rough table; warm golden lamp light against cold blue shadows, sea chart spread on the table, charcoal brazier glowing.",
+      "setting_cn": "深夜·中军帐·油灯下的对答",
+      "panels": [
+        {
+          "pos": "top left, medium two-shot",
+          "desc": "Inside the shabby Ning command tent at deep night, the oil lamp lighting a sea chart on the table: on the right side of the panel Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, leans forward and points toward the far right edge of the chart with an extended finger; on the far right edge Li Huaixin, a sturdy Chinese cavalry general in his thirties with a broad weathered face, thick dark eyebrows trimmed short, solid jaw with a trimmed beard, wearing steel lamellar armor over a dark red-brown padded coat and a steel helmet with a red tassel, looks up, frowning; hanging fur cloaks and the brazier glow behind. Leave a clean dark area at the upper-left of the panel for a caption."
+        },
+        {
+          "pos": "top right, close-up",
+          "desc": "Close-up: on the left side of the panel Li Huaixin, a sturdy Chinese cavalry general in his thirties with a broad weathered face, thick dark eyebrows trimmed short, solid jaw with a trimmed beard, wearing steel lamellar armor over a dark red-brown padded coat and a steel helmet with a red tassel, his face lit by the oil lamp from below, looks toward the left with a questioning frown, one hand raised toward the chart; the tent wall and deep blue shadows behind. Leave a clean pale area at the upper-right of the panel for a speech balloon."
+        },
+        {
+          "pos": "bottom, wide medium shot",
+          "desc": "Wide medium shot inside the tent: on the right side of the panel Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, his face in the lower-right area, smiles faintly with confident cold eyes, one hand pointing at a sea route on the chart; the sea chart with abstract ink marks of islands and routes fills the lower left, the oil lamp burning at the left edge; cold night beyond the tent flap. Leave clean pale smoke at the upper-right of the panel for a speech balloon and a clean dark area at the bottom-left corner for a caption."
+        }
+      ],
+      "leave": "the upper-left of panel 1, the upper-right of panel 2, the upper-right of panel 3, and the bottom-left corner of panel 3",
+      "bubbles": [
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "油灯下，两人俯看海图。\n暗礁浅滩，尽在胸中。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "top-left",
+          "align": "left"
+        },
+        {
+          "speaker": "李怀信",
+          "style": "round",
+          "text": "义州在我东面，\n金军若从那里\n登陆……",
+          "size": 26,
+          "max_w": 240,
+          "bare_box": [
+            0.8258,
+            0.0212,
+            0.1742,
+            0.0872
+          ]
+        },
+        {
+          "speaker": "王不悔",
+          "style": "round",
+          "text": "不，义州不会有事。\n多铎若来策应，\n必经西海要道。",
+          "size": 26,
+          "max_w": 300,
+          "bare_box": [
+            0.7996,
+            0.515,
+            0.1994,
+            0.1009
+          ]
+        },
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "这片海域，阿哈玛最为熟悉。\n借他之力，三路水师便各自分散。",
+          "size": 21,
+          "max_w": 380,
+          "slot": "bottom-left",
+          "align": "left"
+        }
+      ]
+    },
+    {
+      "page": "P03",
+      "title_cn": "暗礁待敌 · 号角催舟",
+      "layout_id": "SB-023",
+      "layout_name": "由远到近",
+      "layout_en": "A 3-panel Chinese historical manhua comic page with three panels stacked vertically from top to bottom, progressing from a report inside the tent to a closer planning shot to a dramatic wide night scene, clean black ink panel borders with narrow white gutters. The top panel is a wide strip, the middle panel is a medium strip, and the bottom panel is the largest.",
+      "setting_en": "deep night on Pi Island: inside the shabby command tent lit by a single oil lamp, then outside at the Zhangzi Island shipyard, torchlight blazing orange across timber slipways, cold dark blue winter night sky with a thin crescent moon breaking through torn clouds.",
+      "setting_cn": "深夜·中军帐急报→獐子岛船场火把通明",
+      "panels": [
+        {
+          "pos": "top strip, medium shot",
+          "desc": "Inside the command tent at night: on the left side of the panel a dusty Ning scout in a worn grey-brown padded jacket and cloth cap kneels on one knee, face in the upper-left area, clasping his hands in urgent report toward the right; on the right side of the panel Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, stands beside the table looking sharply down at the scout, and Li Huaixin, a sturdy Chinese cavalry general in his thirties with a broad weathered face, thick dark eyebrows trimmed short, solid jaw with a trimmed beard, wearing steel lamellar armor over a dark red-brown padded coat and a steel helmet with a red tassel, half-rises behind him; oil lamp glow, sea chart on the table. Leave clean dark area at the upper-left corner for a speech balloon."
+        },
+        {
+          "pos": "middle strip, medium close shot",
+          "desc": "Inside the command tent: in the center of the panel Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, leans over the sea chart with one finger tracing a curved dashed route around a cluster of reef dots, eyes sharp with a cold smile; at the right edge the lamplit armored shoulder and hand of Li Huaixin, a sturdy Chinese cavalry general in his thirties with a broad weathered face, thick dark eyebrows trimmed short, solid jaw with a trimmed beard, wearing steel lamellar armor over a dark red-brown padded coat and a steel helmet with a red tassel, watch the chart; oil lamp light, abstract ink marks only on the chart, no writing; the left side of the panel is clean dark tent shadow. Leave clean dark area at the left side for a speech balloon."
+        },
+        {
+          "pos": "bottom, wide night scene",
+          "desc": "Night at the Zhangzi Island shipyard: ten new wooden warships lined up along timber slipways and a stone quay, torches blazing along the waterfront casting orange light on freshly caulked hulls, craftsmen and sailors hauling crates and supplies up gangplanks, smoke rising; in the left foreground the dark silhouettes of Wang Buhui, a handsome Chinese warrior in his late twenties with a sharp square jawline, sword-shaped eyebrows, narrow sharp eyes with slightly upturned outer corners, high nose bridge, black hair in a topknot with loose strands, wearing a worn dark grey-brown rough cloth war robe tied with a cloth sash, and Li Huaixin, a sturdy Chinese cavalry general in his thirties with a broad weathered face, thick dark eyebrows trimmed short, solid jaw with a trimmed beard, wearing steel lamellar armor over a dark red-brown padded coat and a steel helmet with a red tassel, stand looking out over the warships; above, a thin crescent moon emerges from torn dark clouds over the cold dark blue sea. Epic, ominous mood. Leave clean dark area at the bottom-left corner for a caption."
+        }
+      ],
+      "leave": "the upper-left corner of panel 1, the left side of panel 2, and the bottom-left corner of panel 3",
+      "bubbles": [
+        {
+          "speaker": "宁军斥候",
+          "style": "round",
+          "text": "报！金廷斥候船\n出现在三山列岛！",
+          "size": 26,
+          "max_w": 260,
+          "slot": "top-left",
+          "face": [
+            0.09,
+            0.16,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.13,
+            0.2
+          ]
+        },
+        {
+          "speaker": "王不悔",
+          "style": "round",
+          "text": "不必在长山岛设伏。\n阿巴泰必走最近航道，\n正好经过獐子岛\n西面的暗礁群。",
+          "size": 26,
+          "max_w": 300,
+          "slot": "mid-left",
+          "face": [
+            0.4,
+            0.44,
+            0.08,
+            0.08
+          ],
+          "tail_to": [
+            0.44,
+            0.48
+          ]
+        },
+        {
+          "speaker": "旁白",
+          "style": "caption",
+          "text": "号角长鸣，行动开始。\n獐子岛船场火光通明，\n十艘新战船正待启航。",
+          "size": 21,
+          "max_w": 300,
+          "slot": "bottom-left",
+          "align": "left"
+        }
+      ]
+    }
+  ]
+}
