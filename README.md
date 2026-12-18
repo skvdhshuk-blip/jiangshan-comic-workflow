@@ -156,7 +156,7 @@ python3 pipeline/make_pdf.py --out "江山坤舆复-第一卷-皮岛起家.pdf" 
 ## 许可与致谢
 
 - 本项目脚本与文档：[MIT](LICENSE) © 2026 skwang-uk
-- 内置技能 `skills/yemo-comic-generator/`：**夜秣漫画生成器 v2.2.0**，[MIT](skills/yemo-comic-generator/LICENSE) © 2026 夜秣，原样收录以保持流水线可复现。
+- 内置技能 `skills/yemo-comic-generator/`：**夜秣漫画生成器 v2.2.0**，[MIT](skills/yemo-comic-generator/LICENSE) © 2026 夜秣，原样收录以保持流水线可复现（第三方声明见 [NOTICE](NOTICE)）。
 
 ---
 
